@@ -2,37 +2,37 @@ Decision Rules for Austropotamobius fulcisianus
 ============================================================
 Total leaves: 9
 
-Rule 1: NON-NATIVE
-  IF Isothermality (bio2 / bio7) (× 100) [max] (°C) <= 35.25 AND Precip. of driest month [min] (kg/m²) <= 23.0 AND Mean temp. of warmest quarter [max] (°C) <= 25.2
-  Samples: 1 (native: 0.0%, non-native: 100.0%)
-
-Rule 2: NATIVE
-  IF Isothermality (bio2 / bio7) (× 100) [max] (°C) <= 35.25 AND Precip. of driest month [min] (kg/m²) <= 23.0 AND Mean temp. of warmest quarter [max] (°C) > 25.2
+Rule 1: NATIVE
+  IF Isothermality (bio2 / bio7) (× 100) [max] (°C) <= 35.25 AND Precip. of driest month [min] (kg/m²) <= 23.0 AND Sediment transportation index – a metric for describing the erosion and deposition of sediments (Mojaddadi et al., 2017) (–) <= 11.08
   Samples: 1 (native: 100.0%, non-native: 0.0%)
+
+Rule 2: NON-NATIVE
+  IF Isothermality (bio2 / bio7) (× 100) [max] (°C) <= 35.25 AND Precip. of driest month [min] (kg/m²) <= 23.0 AND Sediment transportation index – a metric for describing the erosion and deposition of sediments (Mojaddadi et al., 2017) (–) > 11.08
+  Samples: 1 (native: 0.0%, non-native: 100.0%)
 
 Rule 3: NON-NATIVE
   IF Isothermality (bio2 / bio7) (× 100) [max] (°C) <= 35.25 AND Precip. of driest month [min] (kg/m²) > 23.0 AND Temp. seasonality (SD × 100) [min] (°C/100) <= 539.45
   Samples: 1 (native: 0.0%, non-native: 100.0%)
 
-Rule 4: NATIVE
-  IF Isothermality (bio2 / bio7) (× 100) [max] (°C) <= 35.25 AND Precip. of driest month [min] (kg/m²) > 23.0 AND Temp. seasonality (SD × 100) [min] (°C/100) > 539.45 AND Dist. to basin outlet [max] (m) <= 2599408.0 AND Tree cover, needleleaved, evergreen   (%) <= 0.978
+Rule 4: NON-NATIVE
+  IF Isothermality (bio2 / bio7) (× 100) [max] (°C) <= 35.25 AND Precip. of driest month [min] (kg/m²) > 23.0 AND Temp. seasonality (SD × 100) [min] (°C/100) > 539.45 AND Soil pH in H2O and KCl solution, multiplied by 10 (pH in H2O x 10) [max] (pH) <= 58.0
+  Samples: 1 (native: 0.0%, non-native: 100.0%)
+
+Rule 5: NATIVE
+  IF Isothermality (bio2 / bio7) (× 100) [max] (°C) <= 35.25 AND Precip. of driest month [min] (kg/m²) > 23.0 AND Temp. seasonality (SD × 100) [min] (°C/100) > 539.45 AND Soil pH in H2O and KCl solution, multiplied by 10 (pH in H2O x 10) [max] (pH) > 58.0 AND Dist. to basin outlet [max] (m) <= 2570031.0
   Samples: 1 (native: 99.4%, non-native: 0.6%)
 
-Rule 5: NON-NATIVE
-  IF Isothermality (bio2 / bio7) (× 100) [max] (°C) <= 35.25 AND Precip. of driest month [min] (kg/m²) > 23.0 AND Temp. seasonality (SD × 100) [min] (°C/100) > 539.45 AND Dist. to basin outlet [max] (m) <= 2599408.0 AND Tree cover, needleleaved, evergreen   (%) > 0.978
-  Samples: 1 (native: 0.0%, non-native: 100.0%)
-
 Rule 6: NON-NATIVE
-  IF Isothermality (bio2 / bio7) (× 100) [max] (°C) <= 35.25 AND Precip. of driest month [min] (kg/m²) > 23.0 AND Temp. seasonality (SD × 100) [min] (°C/100) > 539.45 AND Dist. to basin outlet [max] (m) > 2599408.0
+  IF Isothermality (bio2 / bio7) (× 100) [max] (°C) <= 35.25 AND Precip. of driest month [min] (kg/m²) > 23.0 AND Temp. seasonality (SD × 100) [min] (°C/100) > 539.45 AND Soil pH in H2O and KCl solution, multiplied by 10 (pH in H2O x 10) [max] (pH) > 58.0 AND Dist. to basin outlet [max] (m) > 2570031.0
   Samples: 1 (native: 0.0%, non-native: 100.0%)
 
-Rule 7: NON-NATIVE
-  IF Isothermality (bio2 / bio7) (× 100) [max] (°C) > 35.25 AND Isothermality (bio2 / bio7) (× 100) [max] (°C) <= 35.45 AND Cation exchange capacity of the fine earth fraction  (< 2 mm) [max] (cmolc/kg) <= 21.5
-  Samples: 1 (native: 0.0%, non-native: 100.0%)
-
-Rule 8: NATIVE
-  IF Isothermality (bio2 / bio7) (× 100) [max] (°C) > 35.25 AND Isothermality (bio2 / bio7) (× 100) [max] (°C) <= 35.45 AND Cation exchange capacity of the fine earth fraction  (< 2 mm) [max] (cmolc/kg) > 21.5
+Rule 7: NATIVE
+  IF Isothermality (bio2 / bio7) (× 100) [max] (°C) > 35.25 AND Isothermality (bio2 / bio7) (× 100) [max] (°C) <= 35.45 AND Bulk density of the fine earth fraction (< 2 mm) [max] (kg/m³) <= 1502.0
   Samples: 1 (native: 100.0%, non-native: 0.0%)
+
+Rule 8: NON-NATIVE
+  IF Isothermality (bio2 / bio7) (× 100) [max] (°C) > 35.25 AND Isothermality (bio2 / bio7) (× 100) [max] (°C) <= 35.45 AND Bulk density of the fine earth fraction (< 2 mm) [max] (kg/m³) > 1502.0
+  Samples: 1 (native: 0.0%, non-native: 100.0%)
 
 Rule 9: NON-NATIVE
   IF Isothermality (bio2 / bio7) (× 100) [max] (°C) > 35.25 AND Isothermality (bio2 / bio7) (× 100) [max] (°C) > 35.45

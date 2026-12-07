@@ -1,193 +1,193 @@
 {
   "Pontastacus leptodactylus": {
     "species": "Pontastacus leptodactylus",
-    "n_native": 885,
-    "n_invasive": 820,
-    "n_features": 201,
+    "n_native": 863,
+    "n_invasive": 794,
+    "n_features": 200,
     "max_depth": 5,
     "actual_depth": 5,
-    "n_leaves": "28",
+    "n_leaves": "18",
     "cv_scores": {
-      "accuracy_mean": 0.829325513196481,
-      "accuracy_std": 0.027283761524018808,
-      "f1_mean": 0.8218480203977683,
-      "f1_std": 0.02727768224678694,
-      "roc_auc_mean": 0.8515157778696432,
-      "roc_auc_std": 0.01851355394335582
+      "accuracy_mean": 0.9559421977941979,
+      "accuracy_std": 0.0157159725143461,
+      "f1_mean": 0.9531692741918754,
+      "f1_std": 0.016876094195127207,
+      "roc_auc_mean": 0.965361082546826,
+      "roc_auc_std": 0.010299083693292113
     },
     "classification_report": {
       "native": {
-        "precision": 0.8729817007534983,
-        "recall": 0.9163841807909604,
-        "f1-score": 0.8941565600882029,
-        "support": 885.0
+        "precision": 0.9556541019955654,
+        "recall": 0.9988412514484357,
+        "f1-score": 0.976770538243626,
+        "support": 863.0
       },
       "invasive": {
-        "precision": 0.904639175257732,
-        "recall": 0.8560975609756097,
-        "f1-score": 0.8796992481203008,
-        "support": 820.0
+        "precision": 0.9986754966887417,
+        "recall": 0.9496221662468514,
+        "f1-score": 0.973531310522918,
+        "support": 794.0
       },
-      "accuracy": 0.8873900293255131,
+      "accuracy": 0.9752564876282438,
       "macro avg": {
-        "precision": 0.8888104380056152,
-        "recall": 0.8862408708832851,
-        "f1-score": 0.8869279041042518,
-        "support": 1705.0
+        "precision": 0.9771647993421535,
+        "recall": 0.9742317088476435,
+        "f1-score": 0.975150924383272,
+        "support": 1657.0
       },
       "weighted avg": {
-        "precision": 0.8882069964094934,
-        "recall": 0.8873900293255131,
-        "f1-score": 0.8872034833646371,
-        "support": 1705.0
+        "precision": 0.9762690611907265,
+        "recall": 0.9752564876282438,
+        "f1-score": 0.9752183675675595,
+        "support": 1657.0
       }
     },
     "top_features": [
       {
-        "variable": "l_CLI19",
-        "importance": 0.46418809213812423,
-        "cumulative": 0.46418809213812423,
+        "variable": "l_CLI14",
+        "importance": 0.5851764994278816,
+        "cumulative": 0.5851764994278816,
         "rank": 1
       },
       {
-        "variable": "l_TOP109",
-        "importance": 0.15471640146357357,
-        "cumulative": 0.6189044936016979,
+        "variable": "l_CLI18",
+        "importance": 0.2268582447502247,
+        "cumulative": 0.8120347441781064,
         "rank": 2
       },
       {
-        "variable": "l_CLI14",
-        "importance": 0.14400136914349715,
-        "cumulative": 0.762905862745195,
+        "variable": "l_TOP109",
+        "importance": 0.08994665126317083,
+        "cumulative": 0.9019813954412772,
         "rank": 3
       },
       {
         "variable": "l_TOP102",
-        "importance": 0.03964789524453501,
-        "cumulative": 0.80255375798973,
+        "importance": 0.03965084155958715,
+        "cumulative": 0.9416322370008643,
         "rank": 4
       },
       {
-        "variable": "l_CLI1",
-        "importance": 0.03349725433848315,
-        "cumulative": 0.8360510123282132,
+        "variable": "l_SOL6",
+        "importance": 0.017292818831602108,
+        "cumulative": 0.9589250558324665,
         "rank": 5
       },
       {
-        "variable": "l_CLI57",
-        "importance": 0.029738058606232156,
-        "cumulative": 0.8657890709344453,
+        "variable": "l_TOP69",
+        "importance": 0.009920348632173408,
+        "cumulative": 0.9688454044646398,
         "rank": 6
       },
       {
-        "variable": "l_TOP144",
-        "importance": 0.01994092105742614,
-        "cumulative": 0.8857299919918715,
+        "variable": "l_SOL23",
+        "importance": 0.0062970333965319284,
+        "cumulative": 0.9751424378611718,
         "rank": 7
       },
       {
-        "variable": "l_TOP97",
-        "importance": 0.013901653791794182,
-        "cumulative": 0.8996316457836657,
+        "variable": "l_CLI38",
+        "importance": 0.006007669921223164,
+        "cumulative": 0.981150107782395,
         "rank": 8
       },
       {
-        "variable": "l_SOL35",
-        "importance": 0.01246870888504397,
-        "cumulative": 0.9121003546687096,
+        "variable": "l_TOP116",
+        "importance": 0.005393757146064034,
+        "cumulative": 0.986543864928459,
         "rank": 9
       },
       {
-        "variable": "l_LAC7",
-        "importance": 0.011936491331628753,
-        "cumulative": 0.9240368460003384,
+        "variable": "l_SOL17",
+        "importance": 0.00527344795007753,
+        "cumulative": 0.9918173128785366,
         "rank": 10
       },
       {
-        "variable": "l_TOP7",
-        "importance": 0.011487862914183182,
-        "cumulative": 0.9355247089145216,
+        "variable": "l_TOP103",
+        "importance": 0.003197527232627384,
+        "cumulative": 0.9950148401111639,
         "rank": 11
       },
       {
-        "variable": "l_TOP24",
-        "importance": 0.010991818420883728,
-        "cumulative": 0.9465165273354053,
+        "variable": "l_CLI20",
+        "importance": 0.0020333396395888054,
+        "cumulative": 0.9970481797507528,
         "rank": 12
       },
       {
-        "variable": "l_TOP67",
-        "importance": 0.009036868295762248,
-        "cumulative": 0.9555533956311675,
+        "variable": "l_TOP19",
+        "importance": 0.0017455521509167923,
+        "cumulative": 0.9987937319016695,
         "rank": 13
       },
       {
-        "variable": "l_TOP16",
-        "importance": 0.008823595135997573,
-        "cumulative": 0.9643769907671651,
+        "variable": "l_CLI73",
+        "importance": 0.001206268098330145,
+        "cumulative": 0.9999999999999997,
         "rank": 14
       },
       {
-        "variable": "l_LAC10",
-        "importance": 0.00802514420002526,
-        "cumulative": 0.9724021349671904,
+        "variable": "l_CLI8",
+        "importance": 1.5130671546304995e-16,
+        "cumulative": 0.9999999999999998,
         "rank": 15
       },
       {
-        "variable": "l_SOL42",
-        "importance": 0.0069186620764596874,
-        "cumulative": 0.97932079704365,
+        "variable": "l_TOP56",
+        "importance": 1.2301358980735769e-18,
+        "cumulative": 0.9999999999999998,
         "rank": 16
       },
       {
-        "variable": "l_SOL18",
-        "importance": 0.006474488628952247,
-        "cumulative": 0.9857952856726023,
+        "variable": "l_CLI24",
+        "importance": 0.0,
+        "cumulative": 0.9999999999999998,
         "rank": 17
       },
       {
-        "variable": "l_TOP127",
-        "importance": 0.005810901955516739,
-        "cumulative": 0.991606187628119,
+        "variable": "l_CLI21",
+        "importance": 0.0,
+        "cumulative": 0.9999999999999998,
         "rank": 18
       },
       {
-        "variable": "l_TOP35",
-        "importance": 0.004618578103188789,
-        "cumulative": 0.9962247657313078,
+        "variable": "l_CLI12",
+        "importance": 0.0,
+        "cumulative": 0.9999999999999998,
         "rank": 19
       },
       {
-        "variable": "l_CLI38",
-        "importance": 0.002827130356747634,
-        "cumulative": 0.9990518960880554,
+        "variable": "l_CLI16",
+        "importance": 0.0,
+        "cumulative": 0.9999999999999998,
         "rank": 20
       }
     ],
-    "n_rules": 28
+    "n_rules": 18
   },
   "Austropotamobius fulcisianus": {
     "species": "Austropotamobius fulcisianus",
-    "n_native": 227,
+    "n_native": 226,
     "n_invasive": 629,
     "n_features": 186,
     "max_depth": 5,
     "actual_depth": 5,
     "n_leaves": "9",
     "cv_scores": {
-      "accuracy_mean": 0.9766285869713043,
-      "accuracy_std": 0.009797765984874503,
-      "f1_mean": 0.9840499590935264,
-      "f1_std": 0.006725105705374917,
-      "roc_auc_mean": 0.9711819952457633,
-      "roc_auc_std": 0.015662210822837627
+      "accuracy_mean": 0.9707602339181287,
+      "accuracy_std": 0.013838783118361656,
+      "f1_mean": 0.9801006970134953,
+      "f1_std": 0.009565936927572906,
+      "roc_auc_mean": 0.9618754083275822,
+      "roc_auc_std": 0.019521394034918624
     },
     "classification_report": {
       "native": {
-        "precision": 0.9826839826839827,
+        "precision": 0.9826086956521739,
         "recall": 1.0,
-        "f1-score": 0.9912663755458515,
-        "support": 227.0
+        "f1-score": 0.9912280701754386,
+        "support": 226.0
       },
       "invasive": {
         "precision": 1.0,
@@ -195,139 +195,139 @@
         "f1-score": 0.9968102073365231,
         "support": 629.0
       },
-      "accuracy": 0.9953271028037384,
+      "accuracy": 0.9953216374269006,
       "macro avg": {
-        "precision": 0.9913419913419914,
+        "precision": 0.991304347826087,
         "recall": 0.9968203497615262,
-        "f1-score": 0.9940382914411874,
-        "support": 856.0
+        "f1-score": 0.9940191387559809,
+        "support": 855.0
       },
       "weighted avg": {
-        "precision": 0.9954080187725048,
-        "recall": 0.9953271028037384,
-        "f1-score": 0.9953400556817539,
-        "support": 856.0
+        "precision": 0.9954030002542589,
+        "recall": 0.9953216374269006,
+        "f1-score": 0.9953346950576867,
+        "support": 855.0
       }
     },
     "top_features": [
       {
         "variable": "l_CLI10",
-        "importance": 0.9042357352270204,
-        "cumulative": 0.9042357352270204,
+        "importance": 0.9071264321505217,
+        "cumulative": 0.9071264321505217,
         "rank": 1
       },
       {
         "variable": "l_CLI53",
-        "importance": 0.052271356414830786,
-        "cumulative": 0.9565070916418512,
+        "importance": 0.04937300824847634,
+        "cumulative": 0.956499440398998,
         "rank": 2
       },
       {
         "variable": "l_CLI13",
-        "importance": 0.015620172844714886,
-        "cumulative": 0.9721272644865661,
+        "importance": 0.01562014488755077,
+        "cumulative": 0.9721195852865488,
         "rank": 3
       },
       {
-        "variable": "l_SOL30",
-        "importance": 0.010543124559023372,
-        "cumulative": 0.9826703890455895,
+        "variable": "l_SOL26",
+        "importance": 0.010570634291268005,
+        "cumulative": 0.9826902195778169,
         "rank": 4
       },
       {
-        "variable": "l_CLI38",
-        "importance": 0.007837484255764615,
-        "cumulative": 0.990507873301354,
+        "variable": "l_TOP140",
+        "importance": 0.00781766364517985,
+        "cumulative": 0.9905078832229968,
         "rank": 5
       },
       {
-        "variable": "l_TOP30",
-        "importance": 0.006317970651359075,
-        "cumulative": 0.9968258439527131,
+        "variable": "l_SOL42",
+        "importance": 0.006317963452907987,
+        "cumulative": 0.9968258466759048,
         "rank": 6
       },
       {
-        "variable": "l_LAC7",
-        "importance": 0.0031741560472869136,
-        "cumulative": 1.0,
+        "variable": "l_TOP30",
+        "importance": 0.003174153324095372,
+        "cumulative": 1.0000000000000002,
         "rank": 7
-      },
-      {
-        "variable": "l_CLI25",
-        "importance": 0.0,
-        "cumulative": 1.0,
-        "rank": 8
-      },
-      {
-        "variable": "l_CLI22",
-        "importance": 0.0,
-        "cumulative": 1.0,
-        "rank": 9
       },
       {
         "variable": "l_CLI12",
         "importance": 0.0,
-        "cumulative": 1.0,
+        "cumulative": 1.0000000000000002,
+        "rank": 8
+      },
+      {
+        "variable": "l_CLI18",
+        "importance": 0.0,
+        "cumulative": 1.0000000000000002,
+        "rank": 9
+      },
+      {
+        "variable": "l_CLI16",
+        "importance": 0.0,
+        "cumulative": 1.0000000000000002,
         "rank": 10
       },
       {
         "variable": "l_CLI29",
         "importance": 0.0,
-        "cumulative": 1.0,
+        "cumulative": 1.0000000000000002,
         "rank": 11
       },
       {
-        "variable": "l_CLI28",
+        "variable": "l_CLI3",
         "importance": 0.0,
-        "cumulative": 1.0,
+        "cumulative": 1.0000000000000002,
         "rank": 12
       },
       {
         "variable": "l_CLI34",
         "importance": 0.0,
-        "cumulative": 1.0,
+        "cumulative": 1.0000000000000002,
         "rank": 13
       },
       {
         "variable": "l_CLI32",
         "importance": 0.0,
-        "cumulative": 1.0,
+        "cumulative": 1.0000000000000002,
         "rank": 14
+      },
+      {
+        "variable": "l_CLI38",
+        "importance": 0.0,
+        "cumulative": 1.0000000000000002,
+        "rank": 15
       },
       {
         "variable": "l_CLI42",
         "importance": 0.0,
-        "cumulative": 1.0,
-        "rank": 15
+        "cumulative": 1.0000000000000002,
+        "rank": 16
       },
       {
         "variable": "l_CLI44",
         "importance": 0.0,
-        "cumulative": 1.0,
-        "rank": 16
-      },
-      {
-        "variable": "l_CLI5",
-        "importance": 0.0,
-        "cumulative": 1.0,
+        "cumulative": 1.0000000000000002,
         "rank": 17
       },
       {
         "variable": "l_CLI36",
         "importance": 0.0,
-        "cumulative": 1.0,
+        "cumulative": 1.0000000000000002,
         "rank": 18
+      },
+      {
+        "variable": "l_CLI5",
+        "importance": 0.0,
+        "cumulative": 1.0000000000000002,
+        "rank": 19
       },
       {
         "variable": "l_CLI52",
         "importance": 0.0,
-        "cumulative": 1.0,
-        "rank": 19
-      },
-      {
-        "variable": "l_CLI56",
-        "importance": 0.0,
-        "cumulative": 1.0,
+        "cumulative": 1.0000000000000002,
         "rank": 20
       }
     ],
@@ -336,168 +336,168 @@
   "Austropotamobius pallipes": {
     "species": "Austropotamobius pallipes",
     "n_native": 2790,
-    "n_invasive": 231,
-    "n_features": 271,
+    "n_invasive": 227,
+    "n_features": 269,
     "max_depth": 5,
     "actual_depth": 5,
-    "n_leaves": "10",
+    "n_leaves": "13",
     "cv_scores": {
-      "accuracy_mean": 0.9960281320124788,
-      "accuracy_std": 0.0016874539398360727,
-      "f1_mean": 0.9737923540017117,
-      "f1_std": 0.0116205314558204,
-      "roc_auc_mean": 0.9839328048169922,
-      "roc_auc_std": 0.014240010653368369
+      "accuracy_mean": 0.9946997902320627,
+      "accuracy_std": 0.003971954290085222,
+      "f1_mean": 0.9642408885691738,
+      "f1_std": 0.0270860826063969,
+      "roc_auc_mean": 0.9771372915692691,
+      "roc_auc_std": 0.022955292497880555
     },
     "classification_report": {
       "native": {
         "precision": 1.0,
-        "recall": 1.0,
-        "f1-score": 1.0,
+        "recall": 0.9992831541218637,
+        "f1-score": 0.9996414485478666,
         "support": 2790.0
       },
       "invasive": {
-        "precision": 1.0,
+        "precision": 0.9912663755458515,
         "recall": 1.0,
-        "f1-score": 1.0,
-        "support": 231.0
+        "f1-score": 0.9956140350877193,
+        "support": 227.0
       },
-      "accuracy": 1.0,
+      "accuracy": 0.9993370898243288,
       "macro avg": {
-        "precision": 1.0,
-        "recall": 1.0,
-        "f1-score": 1.0,
-        "support": 3021.0
+        "precision": 0.9956331877729258,
+        "recall": 0.9996415770609319,
+        "f1-score": 0.997627741817793,
+        "support": 3017.0
       },
       "weighted avg": {
-        "precision": 1.0,
-        "recall": 1.0,
-        "f1-score": 1.0,
-        "support": 3021.0
+        "precision": 0.9993428794328499,
+        "recall": 0.9993370898243288,
+        "f1-score": 0.9993384247310111,
+        "support": 3017.0
       }
     },
     "top_features": [
       {
-        "variable": "l_CLI13",
-        "importance": 0.9132119336458183,
-        "cumulative": 0.9132119336458183,
+        "variable": "l_CLI5",
+        "importance": 0.918451242790119,
+        "cumulative": 0.918451242790119,
         "rank": 1
       },
       {
-        "variable": "l_TOP109",
-        "importance": 0.03454951793216178,
-        "cumulative": 0.9477614515779801,
+        "variable": "l_SOL18",
+        "importance": 0.03831779423533349,
+        "cumulative": 0.9567690370254525,
         "rank": 2
       },
       {
-        "variable": "l_SOL18",
-        "importance": 0.018432540884559687,
-        "cumulative": 0.9661939924625398,
+        "variable": "u_CLI63",
+        "importance": 0.017488436035872922,
+        "cumulative": 0.9742574730613254,
         "rank": 3
       },
       {
-        "variable": "l_CLI69",
-        "importance": 0.017164254121431965,
-        "cumulative": 0.9833582465839718,
+        "variable": "l_TOP109",
+        "importance": 0.017178062998195243,
+        "cumulative": 0.9914355360595206,
         "rank": 4
       },
       {
-        "variable": "l_CLI10",
-        "importance": 0.011856233606047966,
-        "cumulative": 0.9952144801900197,
+        "variable": "u_TOP43",
+        "importance": 0.006416330042845066,
+        "cumulative": 0.9978518661023656,
         "rank": 5
       },
       {
-        "variable": "l_SOL23",
-        "importance": 0.003352891869237215,
-        "cumulative": 0.9985673720592569,
+        "variable": "l_SOL27",
+        "importance": 0.001431567335662921,
+        "cumulative": 0.9992834334380286,
         "rank": 6
       },
       {
-        "variable": "l_CLI33",
-        "importance": 0.0014326279407428464,
-        "cumulative": 0.9999999999999998,
+        "variable": "u_TOP103",
+        "importance": 0.0007165665619666684,
+        "cumulative": 0.9999999999999952,
         "rank": 7
       },
       {
-        "variable": "l_TOP112",
-        "importance": 2.4895910249170184e-16,
-        "cumulative": 1.0,
+        "variable": "l_TOP72",
+        "importance": 2.8098256824288295e-15,
+        "cumulative": 0.999999999999998,
         "rank": 8
       },
       {
-        "variable": "l_TOP47",
-        "importance": 2.0185873175002853e-17,
-        "cumulative": 1.0,
+        "variable": "l_TOP63",
+        "importance": 1.3011832106462924e-15,
+        "cumulative": 0.9999999999999993,
         "rank": 9
       },
       {
-        "variable": "l_TOP83",
-        "importance": 0.0,
-        "cumulative": 1.0,
+        "variable": "u_LAC6",
+        "importance": 4.648107610246757e-16,
+        "cumulative": 0.9999999999999998,
         "rank": 10
       },
       {
-        "variable": "l_TOP76",
-        "importance": 0.0,
-        "cumulative": 1.0,
+        "variable": "l_CLI53",
+        "importance": 1.0249427960866479e-16,
+        "cumulative": 0.9999999999999999,
         "rank": 11
       },
       {
-        "variable": "l_TOP75",
-        "importance": 0.0,
-        "cumulative": 1.0,
+        "variable": "l_TOP19",
+        "importance": 1.861189551337453e-17,
+        "cumulative": 0.9999999999999999,
         "rank": 12
       },
       {
-        "variable": "l_TOP73",
+        "variable": "l_TOP67",
         "importance": 0.0,
-        "cumulative": 1.0,
+        "cumulative": 0.9999999999999999,
         "rank": 13
       },
       {
-        "variable": "l_TOP72",
+        "variable": "l_TOP68",
         "importance": 0.0,
-        "cumulative": 1.0,
+        "cumulative": 0.9999999999999999,
         "rank": 14
       },
       {
-        "variable": "l_TOP71",
+        "variable": "l_TOP66",
         "importance": 0.0,
-        "cumulative": 1.0,
+        "cumulative": 0.9999999999999999,
         "rank": 15
       },
       {
-        "variable": "l_TOP70",
+        "variable": "u_CLI3",
         "importance": 0.0,
-        "cumulative": 1.0,
+        "cumulative": 0.9999999999999999,
         "rank": 16
       },
       {
-        "variable": "l_TOP7",
+        "variable": "u_CLI23",
         "importance": 0.0,
-        "cumulative": 1.0,
+        "cumulative": 0.9999999999999999,
         "rank": 17
       },
       {
         "variable": "l_TOP69",
         "importance": 0.0,
-        "cumulative": 1.0,
+        "cumulative": 0.9999999999999999,
         "rank": 18
       },
       {
-        "variable": "l_TOP68",
+        "variable": "l_TOP7",
         "importance": 0.0,
-        "cumulative": 1.0,
+        "cumulative": 0.9999999999999999,
         "rank": 19
       },
       {
-        "variable": "l_TOP67",
+        "variable": "l_TOP70",
         "importance": 0.0,
-        "cumulative": 1.0,
+        "cumulative": 0.9999999999999999,
         "rank": 20
       }
     ],
-    "n_rules": 10
+    "n_rules": 13
   }
 }

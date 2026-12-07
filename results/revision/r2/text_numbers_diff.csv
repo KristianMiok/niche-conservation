@@ -1,0 +1,187 @@
+key,where,what,value_r1,value_v1,changed
+n_P.lep,"2.2, Table 2, 4.6","records native / non-native, P.lep",885 / 820,863 / 794,True
+nvar_P.lep,Table 2,"variables, P.lep",201,200,True
+n_A.ful,"2.2, Table 2, 4.6","records native / non-native, A.ful",227 / 629,226 / 629,True
+nvar_A.ful,Table 2,"variables, A.ful",186,186,False
+n_A.pal,"2.2, Table 2, 4.6","records native / non-native, A.pal","2,790 / 231","2,790 / 227",True
+nvar_A.pal,Table 2,"variables, A.pal",271,269,True
+n_total,2.2,"records retained, total","5,582","5,529",True
+nvar_range,"2.2, 2.5",variables per species (all),186--271,186--269,True
+T2_base_P.lep,Table 2,"majority baseline, P.lep",0.519,0.521,True
+T2_dt_bacc_P.lep,Table 2,"DT BAcc, P.lep",0.829,0.955,True
+T2_rf_acc_P.lep,Table 2,"RF Acc, P.lep",0.836,0.970,True
+T2_rf_bacc_P.lep,"Table 2, 3.1","RF BAcc, P.lep",0.835,0.969,True
+T2_rec_P.lep,Table 2,"RF recall N / NN, P.lep",0.871 / 0.799,0.992 / 0.946,True
+T2_mcc_P.lep,Table 2,"RF MCC, P.lep",0.673,0.940,True
+T2_auc_P.lep,Table 2,"RF AUC, P.lep",0.900,0.996,True
+T2_sp100_P.lep,Table 2,"RF BAcc 100 km blocks, P.lep",0.823 ± 0.002,0.963 ± 0.002,True
+txt_mcc_P.lep,3.1,"RF MCC (2 dp), P.lep",0.67,0.94,True
+abs_bacc_P.lep,Abstract,"RF BAcc (2 dp), P.lep",0.83,0.97,True
+txt_base_pct_P.lep,3.1,"majority-class accuracy %, P.lep",51.9,52.1,True
+txt_rfacc_pct_P.lep,3.1,"RF accuracy %, P.lep",83.6,97.0,True
+T2_base_A.ful,Table 2,"majority baseline, A.ful",0.735,0.736,True
+T2_dt_bacc_A.ful,Table 2,"DT BAcc, A.ful",0.973,0.962,True
+T2_rf_acc_A.ful,Table 2,"RF Acc, A.ful",0.988,0.989,True
+T2_rf_bacc_A.ful,"Table 2, 3.1","RF BAcc, A.ful",0.986,0.987,True
+T2_rec_A.ful,Table 2,"RF recall N / NN, A.ful",0.982 / 0.990,0.982 / 0.992,True
+T2_mcc_A.ful,Table 2,"RF MCC, A.ful",0.970,0.973,True
+T2_auc_A.ful,Table 2,"RF AUC, A.ful",0.999,0.999,False
+T2_sp100_A.ful,Table 2,"RF BAcc 100 km blocks, A.ful",0.985 ± 0.001,0.984 ± 0.004,True
+txt_mcc_A.ful,3.1,"RF MCC (2 dp), A.ful",0.97,0.97,False
+abs_bacc_A.ful,Abstract,"RF BAcc (2 dp), A.ful",0.99,0.99,False
+txt_base_pct_A.ful,3.1,"majority-class accuracy %, A.ful",73.5,73.6,True
+txt_rfacc_pct_A.ful,3.1,"RF accuracy %, A.ful",98.8,98.9,True
+T2_base_A.pal,Table 2,"majority baseline, A.pal",0.924,0.925,True
+T2_dt_bacc_A.pal,Table 2,"DT BAcc, A.pal",0.984,0.977,True
+T2_rf_acc_A.pal,Table 2,"RF Acc, A.pal",0.997,0.996,True
+T2_rf_bacc_A.pal,"Table 2, 3.1","RF BAcc, A.pal",0.982,0.980,True
+T2_rec_A.pal,Table 2,"RF recall N / NN, A.pal",0.999 / 0.965,0.999 / 0.960,True
+T2_mcc_A.pal,Table 2,"RF MCC, A.pal",0.976,0.971,True
+T2_auc_A.pal,Table 2,"RF AUC, A.pal",1.000,1.000,False
+T2_sp100_A.pal,Table 2,"RF BAcc 100 km blocks, A.pal",0.972 ± 0.007,0.973 ± 0.002,True
+txt_mcc_A.pal,3.1,"RF MCC (2 dp), A.pal",0.98,0.97,True
+abs_bacc_A.pal,Abstract,"RF BAcc (2 dp), A.pal",0.98,0.98,False
+txt_base_pct_A.pal,3.1,"majority-class accuracy %, A.pal",92.4,92.5,True
+txt_rfacc_pct_A.pal,3.1,"RF accuracy %, A.pal",99.7,99.6,True
+txt_recall_native_Aful,3.1,recall native A.ful (2 dp),0.98,0.98,False
+txt_recall_nonnative_Apal,3.1,recall non-native A.pal (2 dp),0.97,0.96,True
+down_A.ful,3.1,"balanced subsamples RF BAcc mean (2 dp), A.ful",0.98,0.99,True
+down_ci_A.ful,3.1,"balanced subsamples 95% interval, A.ful",0.976--0.991,0.978--0.991,True
+down_A.pal,3.1,"balanced subsamples RF BAcc mean (2 dp), A.pal",0.98,0.98,False
+down_ci_A.pal,3.1,"balanced subsamples 95% interval, A.pal",0.974--0.987,0.978--0.989,True
+drop100_P.lep,3.1,"BAcc decrease (pp) under 100 km blocks, P.lep",1.2,0.6,True
+drop500_P.lep,3.1,"BAcc decrease (pp) under 500 km blocks, P.lep",8.1,3.3,True
+sp100_P.lep,3.1,"RF BAcc 100 km blocks (3 dp), P.lep",0.823,0.963,True
+drop100_A.ful,3.1,"BAcc decrease (pp) under 100 km blocks, A.ful",0.1,0.3,True
+drop500_A.ful,3.1,"BAcc decrease (pp) under 500 km blocks, A.ful",7.8,7.6,True
+sp100_A.ful,3.1,"RF BAcc 100 km blocks (3 dp), A.ful",0.985,0.984,True
+drop100_A.pal,3.1,"BAcc decrease (pp) under 100 km blocks, A.pal",1.1,0.7,True
+drop500_A.pal,3.1,"BAcc decrease (pp) under 500 km blocks, A.pal",3.6,3.3,True
+sp100_A.pal,3.1,"RF BAcc 100 km blocks (3 dp), A.pal",0.972,0.973,True
+sp250_all,4.6 (qualitative),"RF BAcc 250 km blocks, all species","0.793, 0.967, 0.945","0.962, 0.976, 0.948",True
+sp500_all,4.6 (qualitative),"RF BAcc 500 km blocks, all species","0.754, 0.909, 0.947","0.936, 0.911, 0.947",True
+unc_Plep,3.1,P.lep BAcc after removing records within 25-100 km of the other range,0.83--0.84  [boundary_buffer_25km: 0.833; boundary_buffer_50km: 0.838; boundary_buffer_100km: 0.826],0.97--0.98  [boundary_buffer_25km: 0.970; boundary_buffer_50km: 0.974; boundary_buffer_100km: 0.980],True
+unc_A.ful,3.1,"BAcc with least uncertain non-native records only, A.ful",nonnative_iberia_only: 0.990 (n 227/618),nonnative_iberia_only: 0.990 (n 226/618),True
+unc_A.pal,3.1,"BAcc with least uncertain non-native records only, A.pal",nonnative_ireland_only: 0.997 (n 2790/196),nonnative_ireland_only: 1.000 (n 2790/193),True
+T3_dt_climate_P.lep,Table 3,"DT Gini % Climate, P.lep",67.5,82.1,True
+T3_gini_climate_P.lep,Table 3,"RF Gini % Climate, P.lep",41.1,54.8,True
+T3_shap_climate_P.lep,Table 3,"RF SHAP % Climate, P.lep",48.7,57.7,True
+T3_perm_climate_P.lep,Table 3,"RF grouped permutation Climate (100 km), P.lep",0.231 (0.220),0.394 (0.389),True
+T3_dt_topography_P.lep,Table 3,"DT Gini % Topography, P.lep",27.9,15.0,True
+T3_gini_topography_P.lep,Table 3,"RF Gini % Topography, P.lep",32.7,18.7,True
+T3_shap_topography_P.lep,Table 3,"RF SHAP % Topography, P.lep",26.6,17.2,True
+T3_perm_topography_P.lep,Table 3,"RF grouped permutation Topography (100 km), P.lep",0.038 (0.030),0.032 (0.035),True
+T3_dt_soil_P.lep,Table 3,"DT Gini % Soil, P.lep",2.6,2.9,True
+T3_gini_soil_P.lep,Table 3,"RF Gini % Soil, P.lep",24.8,25.8,True
+T3_shap_soil_P.lep,Table 3,"RF SHAP % Soil, P.lep",23.7,24.5,True
+T3_perm_soil_P.lep,Table 3,"RF grouped permutation Soil (100 km), P.lep",-0.000 (-0.007),0.016 (0.016),True
+T3_dt_land_P.lep,Table 3,"DT Gini % Land cover, P.lep",2.0,0.0,True
+T3_gini_land_P.lep,Table 3,"RF Gini % Land cover, P.lep",1.4,0.7,True
+T3_shap_land_P.lep,Table 3,"RF SHAP % Land cover, P.lep",1.0,0.6,True
+T3_perm_land_P.lep,Table 3,"RF grouped permutation Land cover (100 km), P.lep",0.001 (0.001),0.001 (0.001),False
+T3_dt_climate_A.ful,Table 3,"DT Gini % Climate, A.ful",98.0,97.2,True
+T3_gini_climate_A.ful,Table 3,"RF Gini % Climate, A.ful",55.0,53.9,True
+T3_shap_climate_A.ful,Table 3,"RF SHAP % Climate, A.ful",57.5,57.3,True
+T3_perm_climate_A.ful,Table 3,"RF grouped permutation Climate (100 km), A.ful",0.448 (0.439),0.445 (0.446),True
+T3_dt_topography_A.ful,Table 3,"DT Gini % Topography, A.ful",0.6,1.1,True
+T3_gini_topography_A.ful,Table 3,"RF Gini % Topography, A.ful",18.5,18.0,True
+T3_shap_topography_A.ful,Table 3,"RF SHAP % Topography, A.ful",18.5,17.7,True
+T3_perm_topography_A.ful,Table 3,"RF grouped permutation Topography (100 km), A.ful",0.007 (0.005),0.007 (0.013),True
+T3_dt_soil_A.ful,Table 3,"DT Gini % Soil, A.ful",1.1,1.7,True
+T3_gini_soil_A.ful,Table 3,"RF Gini % Soil, A.ful",26.0,27.7,True
+T3_shap_soil_A.ful,Table 3,"RF SHAP % Soil, A.ful",23.5,24.6,True
+T3_perm_soil_A.ful,Table 3,"RF grouped permutation Soil (100 km), A.ful",0.016 (0.015),0.017 (0.014),True
+T3_dt_land_A.ful,Table 3,"DT Gini % Land cover, A.ful",0.3,0.0,True
+T3_gini_land_A.ful,Table 3,"RF Gini % Land cover, A.ful",0.5,0.4,True
+T3_shap_land_A.ful,Table 3,"RF SHAP % Land cover, A.ful",0.4,0.4,False
+T3_perm_land_A.ful,Table 3,"RF grouped permutation Land cover (100 km), A.ful",0.000 (0.000),0.000 (-0.000),True
+T3_dt_climate_A.pal,Table 3,"DT Gini % Climate, A.pal",94.4,93.6,True
+T3_gini_climate_A.pal,Table 3,"RF Gini % Climate, A.pal",51.7,51.3,True
+T3_shap_climate_A.pal,Table 3,"RF SHAP % Climate, A.pal",52.8,51.6,True
+T3_perm_climate_A.pal,Table 3,"RF grouped permutation Climate (100 km), A.pal",0.445 (0.427),0.439 (0.430),True
+T3_dt_topography_A.pal,Table 3,"DT Gini % Topography, A.pal",3.5,2.4,True
+T3_gini_topography_A.pal,Table 3,"RF Gini % Topography, A.pal",19.8,19.4,True
+T3_shap_topography_A.pal,Table 3,"RF SHAP % Topography, A.pal",22.2,23.9,True
+T3_perm_topography_A.pal,Table 3,"RF grouped permutation Topography (100 km), A.pal",0.035 (0.038),0.081 (0.061),True
+T3_dt_soil_A.pal,Table 3,"DT Gini % Soil, A.pal",2.2,4.0,True
+T3_gini_soil_A.pal,Table 3,"RF Gini % Soil, A.pal",27.9,28.9,True
+T3_shap_soil_A.pal,Table 3,"RF SHAP % Soil, A.pal",23.8,23.5,True
+T3_perm_soil_A.pal,Table 3,"RF grouped permutation Soil (100 km), A.pal",0.040 (0.041),0.027 (0.041),True
+T3_dt_land_A.pal,Table 3,"DT Gini % Land cover, A.pal",0.0,0.0,False
+T3_gini_land_A.pal,Table 3,"RF Gini % Land cover, A.pal",0.6,0.4,True
+T3_shap_land_A.pal,Table 3,"RF SHAP % Land cover, A.pal",1.1,1.0,True
+T3_perm_land_A.pal,Table 3,"RF grouped permutation Land cover (100 km), A.pal",-0.000 (0.002),-0.000 (0.001),True
+clim_gini_range,3.2,climate % of RF Gini (range),41.1--55.0,51.3--54.8,True
+clim_shap_range,3.2,climate % of RF SHAP (range),48.7--57.5,51.6--57.7,True
+topo_Plep,3.2,P.lep topography % Gini and SHAP,32.7 and 26.6,18.7 and 17.2,True
+soil_Austro_gini,3.2,Austro soil % Gini (range),26.0--27.9,27.7--28.9,True
+soil_Austro_shap,3.2,Austro soil % SHAP (range),23.5--23.8,23.5--24.6,True
+perm_climate,3.2,"grouped permutation drop, climate (2 dp)","0.23, 0.45, 0.44","0.39, 0.44, 0.44",True
+perm_topography,3.2,"grouped permutation drop, topography (2 dp)","0.04, 0.01, 0.03","0.03, 0.01, 0.08",True
+perm_soil_max,3.2,"grouped permutation drop, soil, max (2 dp)",0.04,0.03,True
+perm_rank,3.2,grouped permutation ranking stratified | 100 km (text: unchanged),P.lep: climate>topography>land>soil | climate>topography>land>soil; A.ful: climate>soil>topography>land | climate>soil>topography>land; A.pal: climate>soil>topography>land | climate>soil>topography>land,P.lep: climate>topography>soil>land | climate>topography>soil>land; A.ful: climate>soil>topography>land | climate>soil>topography>land; A.pal: climate>topography>soil>land | climate>topography>soil>land,True
+perm_var_Plep,3.2,P.lep single-variable permutation: topography vs climate %,46.9% vs 32.1%,49.0% vs 24.1%,True
+dt_clim,3.2,DT climate % (three species),"67.5, 98.0, 94.4","82.1, 97.2, 93.6",True
+dt_top_P.lep,3.2,"DT top variable and share, P.lep",l_CLI19; 46.4%,l_CLI14; 58.5%,True
+dt_top_A.ful,3.2,"DT top variable and share, A.ful",l_CLI10; 90.4%,l_CLI10; 90.7%,True
+dt_top_A.pal,3.2,"DT top variable and share, A.pal",l_CLI13; 91.3%,l_CLI5; 91.8%,True
+fold_sd_max,3.2,max domain-level SD across folds (pp),2.7,2.4,True
+fs_no_climate,3.2,"RF BAcc without climate, stratified","0.810, 0.963, 0.976","0.948, 0.971, 0.975",True
+fs_no_climate_sp100,3.2,"RF BAcc without climate, 100 km blocks","0.807, 0.946, 0.963","0.942, 0.951, 0.964",True
+fs_no_climate_no_cellstep,3.2,"RF BAcc without climate and cell-step, stratified","0.808, 0.939, 0.967","0.947, 0.949, 0.969",True
+fs_no_climate_no_cellstep_sp100,3.2,"RF BAcc without climate and cell-step, 100 km blocks","0.804, 0.909, 0.951","0.939, 0.916, 0.955",True
+fs_climate_only,3.2,"RF BAcc climate only, stratified","0.833, 0.986, 0.982","0.968, 0.987, 0.984",True
+abs_noclim_range,Abstract,"RF BAcc without climate and cell-step (range, 2 dp)",0.81--0.97,0.95--0.97,True
+noclim_soilshare_no_climate,3.2,"soil share % of importance, no_climate","P.lep 46.1, A.ful 56.1, A.pal 52.6","P.lep 56.9, A.ful 55.4, A.pal 53.0",True
+noclim_top_no_climate_P.lep,3.2,"leading variables, no_climate, P.lep","l_TOP109, l_SOL31, l_TOP102, l_SOL29, l_SOL30, l_SOL42","l_TOP109, l_SOL31, l_SOL30, l_SOL29, l_SOL21, l_TOP102",True
+noclim_top_no_climate_A.ful,3.2,"leading variables, no_climate, A.ful","l_TOP102, l_TOP30, l_SOL27, l_SOL26, l_TOP122, l_SOL25","l_TOP102, l_TOP30, l_SOL27, l_SOL25, l_TOP122, l_SOL3",True
+noclim_top_no_climate_A.pal,3.2,"leading variables, no_climate, A.pal","l_TOP102, l_TOP116, l_SOL26, l_SOL27, l_SOL35, l_SOL25","l_TOP102, l_TOP116, l_SOL26, l_SOL27, l_SOL25, l_SOL35",True
+noclim_soilshare_no_climate_no_cellstep,3.2,"soil share % of importance, no_climate_no_cellstep","P.lep 50.0, A.ful 62.0, A.pal 60.7","P.lep 60.0, A.ful 62.8, A.pal 59.7",True
+noclim_top_no_climate_no_cellstep_P.lep,3.2,"leading variables, no_climate_no_cellstep, P.lep","l_TOP109, l_SOL31, l_SOL29, l_SOL30, l_SOL42, l_SOL21","l_TOP109, l_SOL31, l_SOL29, l_SOL30, l_SOL23, l_SOL21",True
+noclim_top_no_climate_no_cellstep_A.ful,3.2,"leading variables, no_climate_no_cellstep, A.ful","l_TOP30, l_SOL27, l_SOL26, l_TOP122, l_SOL3, l_SOL25","l_TOP30, l_SOL26, l_SOL27, l_TOP122, l_SOL25, l_SOL3",True
+noclim_top_no_climate_no_cellstep_A.pal,3.2,"leading variables, no_climate_no_cellstep, A.pal","l_SOL25, l_TOP116, l_SOL26, l_SOL3, l_SOL27, l_SOL2","l_TOP116, l_SOL26, l_SOL27, l_SOL2, l_SOL3, l_SOL35",True
+T4_climate_P.lep,Table 4,"climate: D, I, equiv p, simil p (->/<-), exp, stab, unfill, P.lep",D 0.440; I 0.696; equiv 1.000; simil 0.042 / 0.131; exp 0.001; stab 0.999; unfill 0.016,D 0.327; I 0.521; equiv 1.000; simil 0.070 / 0.288; exp 0.130; stab 0.870; unfill 0.013,True
+pcvar_climate_P.lep,2.5,"PC1+PC2 variance %, climate, P.lep",50,51,True
+nvar_climate_P.lep,2.5,"variables, climate, P.lep",32,33,True
+T4_climate_A.ful,Table 4,"climate: D, I, equiv p, simil p (->/<-), exp, stab, unfill, A.ful",D 0.202; I 0.400; equiv 0.001; simil 0.269 / 0.154; exp 0.005; stab 0.995; unfill 0.325,D 0.215; I 0.414; equiv 0.001; simil 0.283 / 0.094; exp 0.006; stab 0.994; unfill 0.278,True
+pcvar_climate_A.ful,2.5,"PC1+PC2 variance %, climate, A.ful",49,50,True
+nvar_climate_A.ful,2.5,"variables, climate, A.ful",29,30,True
+T4_climate_A.pal,Table 4,"climate: D, I, equiv p, simil p (->/<-), exp, stab, unfill, A.pal",D 0.114; I 0.189; equiv 0.001; simil 0.516 / 0.334; exp 0.312; stab 0.688; unfill 0.645,D 0.105; I 0.174; equiv 0.001; simil 0.525 / 0.331; exp 0.388; stab 0.612; unfill 0.730,True
+pcvar_climate_A.pal,2.5,"PC1+PC2 variance %, climate, A.pal",45,46,True
+nvar_climate_A.pal,2.5,"variables, climate, A.pal",48,48,False
+T4_non_climate_P.lep,Table 4,"non_climate: D, I, equiv p, simil p (->/<-), exp, stab, unfill, P.lep",D 0.495; I 0.651; equiv 0.845; simil 0.002 / 0.059; exp 0.001; stab 0.999; unfill 0.042,D 0.465; I 0.598; equiv 0.876; simil 0.019 / 0.080; exp 0.002; stab 0.998; unfill 0.035,True
+pcvar_non_climate_P.lep,2.5,"PC1+PC2 variance %, non_climate, P.lep",25,26,True
+nvar_non_climate_P.lep,2.5,"variables, non_climate, P.lep",165,163,True
+T4_non_climate_A.ful,Table 4,"non_climate: D, I, equiv p, simil p (->/<-), exp, stab, unfill, A.ful",D 0.393; I 0.580; equiv 1.000; simil 0.111 / 0.219; exp 0.023; stab 0.977; unfill 0.055,D 0.398; I 0.581; equiv 1.000; simil 0.086 / 0.158; exp 0.026; stab 0.974; unfill 0.055,True
+pcvar_non_climate_A.ful,2.5,"PC1+PC2 variance %, non_climate, A.ful",29,29,False
+nvar_non_climate_A.ful,2.5,"variables, non_climate, A.ful",153,152,True
+T4_non_climate_A.pal,Table 4,"non_climate: D, I, equiv p, simil p (->/<-), exp, stab, unfill, A.pal",D 0.168; I 0.403; equiv 0.001; simil 0.212 / 0.096; exp 0.000; stab 1.000; unfill 0.219,D 0.221; I 0.329; equiv 0.001; simil 0.392 / 0.446; exp 0.247; stab 0.753; unfill 0.349,True
+pcvar_non_climate_A.pal,2.5,"PC1+PC2 variance %, non_climate, A.pal",23,23,False
+nvar_non_climate_A.pal,2.5,"variables, non_climate, A.pal",218,216,True
+T4_all_P.lep,Fig S6 / Table S4,"all: D, I, equiv p, simil p (->/<-), exp, stab, unfill, P.lep",D 0.610; I 0.775; equiv 0.946; simil 0.015 / 0.052; exp 0.001; stab 0.999; unfill 0.010,D 0.659; I 0.815; equiv 1.000; simil 0.019 / 0.025; exp 0.001; stab 0.999; unfill 0.013,True
+pcvar_all_P.lep,2.5,"PC1+PC2 variance %, all, P.lep",25,25,False
+nvar_all_P.lep,2.5,"variables, all, P.lep",201,200,True
+T4_all_A.ful,Fig S6 / Table S4,"all: D, I, equiv p, simil p (->/<-), exp, stab, unfill, A.ful",D 0.315; I 0.473; equiv 1.000; simil 0.322 / 0.419; exp 0.057; stab 0.943; unfill 0.112,D 0.315; I 0.469; equiv 1.000; simil 0.295 / 0.389; exp 0.076; stab 0.924; unfill 0.112,True
+pcvar_all_A.ful,2.5,"PC1+PC2 variance %, all, A.ful",27,27,False
+nvar_all_A.ful,2.5,"variables, all, A.ful",186,186,False
+T4_all_A.pal,Fig S6 / Table S4,"all: D, I, equiv p, simil p (->/<-), exp, stab, unfill, A.pal",D 0.163; I 0.251; equiv 0.001; simil 0.459 / 0.359; exp 0.300; stab 0.700; unfill 0.524,D 0.171; I 0.260; equiv 0.001; simil 0.446 / 0.361; exp 0.274; stab 0.726; unfill 0.529,True
+pcvar_all_A.pal,2.5,"PC1+PC2 variance %, all, A.pal",23,23,False
+nvar_all_A.pal,2.5,"variables, all, A.pal",271,269,True
+D_text,3.3,D climatic / non-climatic (2 dp),P.lep 0.44 / 0.49; A.ful 0.20 / 0.39; A.pal 0.11 / 0.17,P.lep 0.33 / 0.46; A.ful 0.22 / 0.40; A.pal 0.11 / 0.22,True
+stab_text,"Abstract, 3.3, 4.1-4.3","climatic stability P.lep, A.ful (3 dp)","0.999, 0.995","0.870, 0.994",True
+unfill_Aful,"3.3, 4.3",climatic unfilling A.ful (2 dp),0.33,0.28,True
+exp_Apal,"Abstract, 3.3, 4.1, 4.4",climatic expansion A.pal (2 dp),0.31,0.39,True
+unfill_Apal,3.3,climatic unfilling A.pal (2 dp),0.64,0.73,True
+exp_noncl_max,"3.3, 4.1",max non-climatic expansion (3 dp),0.023,0.247,True
+D_clim_range,4.1,climatic D range,0.11--0.44,0.11--0.33,True
+D_noncl_range,4.1,non-climatic D range,0.17--0.49,0.22--0.46,True
+equiv,3.3,equivalency p (low = rejected),climatic P.lep p=1.000; climatic A.ful p=0.001; climatic A.pal p=0.001; non-climatic P.lep p=0.845; non-climatic A.ful p=1.000; non-climatic A.pal p=0.001,climatic P.lep p=1.000; climatic A.ful p=0.001; climatic A.pal p=0.001; non-climatic P.lep p=0.876; non-climatic A.ful p=1.000; non-climatic A.pal p=0.001,True
+simil,3.3,similarity p (native->non-native / reverse),climatic P.lep 0.042/0.131; climatic A.ful 0.269/0.154; climatic A.pal 0.516/0.334; non-climatic P.lep 0.002/0.059; non-climatic A.ful 0.111/0.219; non-climatic A.pal 0.212/0.096,climatic P.lep 0.070/0.288; climatic A.ful 0.283/0.094; climatic A.pal 0.525/0.331; non-climatic P.lep 0.019/0.080; non-climatic A.ful 0.086/0.158; non-climatic A.pal 0.392/0.446,True
+pcvar_clim_range,"2.5, 4.6","PC1+2 variance %, climatic (range)",45--50,46--51,True
+pcvar_other_range,"2.5, 4.6","PC1+2 variance %, non-climatic and all (range)",23--29,23--29,False
+nvar_clim_range,2.5,climatic variables per species (range),29--48,30--48,True
+nvar_noncl_range,2.5,non-climatic variables per species (range),153--218,152--216,True
+sens_Dclim,3.3,climatic D at 50/100/200 km (range per species),P.lep 0.39--0.44; A.ful 0.20--0.27; A.pal 0.05--0.14,P.lep 0.26--0.41; A.ful 0.22--0.26; A.pal 0.05--0.13,True
+sens_exp_Apal_climate,"3.3, 4.4","A.pal expansion at 50/100/200 km, climate","50: 0.31, 100: 0.31, 200: 0.47","50: 0.29, 100: 0.39, 200: 0.41",True
+sens_exp_Apal_non_climate,"3.3, 4.4","A.pal expansion at 50/100/200 km, non_climate","50: 0.32, 100: 0.00, 200: 0.00","50: 0.26, 100: 0.25, 200: 0.00",True
+sens_rank,3.3,ranking of D (text: same as main),all/50: P.lep>A.ful>A.pal; all/100: P.lep>A.ful>A.pal; all/200: P.lep>A.ful>A.pal; climate/50: P.lep>A.ful>A.pal; climate/100: P.lep>A.ful>A.pal; climate/200: P.lep>A.ful>A.pal; non_climate/50: P.lep>A.ful>A.pal; non_climate/100: P.lep>A.ful>A.pal; non_climate/200: P.lep>A.ful>A.pal,all/50: P.lep>A.ful>A.pal; all/100: P.lep>A.ful>A.pal; all/200: P.lep>A.ful>A.pal; climate/50: A.ful>P.lep>A.pal; climate/100: P.lep>A.ful>A.pal; climate/200: P.lep>A.ful>A.pal; non_climate/50: A.ful>P.lep>A.pal; non_climate/100: P.lep>A.ful>A.pal; non_climate/200: P.lep>A.ful>A.pal,True

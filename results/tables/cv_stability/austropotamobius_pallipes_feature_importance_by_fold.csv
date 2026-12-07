@@ -1,1356 +1,1346 @@
 species,fold,variable,importance,type
-Austropotamobius pallipes,1,l_CLI1,0.00468360473139319,Climate
-Austropotamobius pallipes,1,l_CLI10,0.002400688639737076,Climate
-Austropotamobius pallipes,1,l_CLI12,0.00014109029850045473,Climate
-Austropotamobius pallipes,1,l_CLI13,0.06648896310861521,Climate
-Austropotamobius pallipes,1,l_CLI16,0.0015283456712163524,Climate
-Austropotamobius pallipes,1,l_CLI17,0.058416428708652914,Climate
-Austropotamobius pallipes,1,l_CLI2,0.013062150281660025,Climate
-Austropotamobius pallipes,1,l_CLI22,0.015876609033148324,Climate
-Austropotamobius pallipes,1,l_CLI24,0.00045459818648588756,Climate
-Austropotamobius pallipes,1,l_CLI25,0.06322867631523994,Climate
-Austropotamobius pallipes,1,l_CLI28,0.0005340731445368057,Climate
-Austropotamobius pallipes,1,l_CLI30,0.0006739611765542482,Climate
-Austropotamobius pallipes,1,l_CLI32,0.00010855190860156847,Climate
-Austropotamobius pallipes,1,l_CLI33,0.003629655433086065,Climate
-Austropotamobius pallipes,1,l_CLI36,0.0004122295173120455,Climate
-Austropotamobius pallipes,1,l_CLI39,0.046465841258783606,Climate
-Austropotamobius pallipes,1,l_CLI42,0.0032916126666585562,Climate
-Austropotamobius pallipes,1,l_CLI45,0.000797562378749373,Climate
-Austropotamobius pallipes,1,l_CLI5,0.07109087952730227,Climate
-Austropotamobius pallipes,1,l_CLI53,0.0015041892583384014,Climate
-Austropotamobius pallipes,1,l_CLI56,8.8323948391089e-05,Climate
-Austropotamobius pallipes,1,l_CLI57,0.0005131313143392535,Climate
-Austropotamobius pallipes,1,l_CLI60,0.0001952112655664751,Climate
-Austropotamobius pallipes,1,l_CLI61,0.0005660333002503149,Climate
-Austropotamobius pallipes,1,l_CLI65,0.0011052476650797707,Climate
-Austropotamobius pallipes,1,l_CLI69,0.0018624392221377364,Climate
-Austropotamobius pallipes,1,l_CLI72,6.892053229845741e-05,Climate
-Austropotamobius pallipes,1,l_CLI73,0.00013010207493438703,Climate
-Austropotamobius pallipes,1,l_CLI76,0.00015731145296989855,Climate
-Austropotamobius pallipes,1,l_CLI8,0.0006632058024421104,Climate
-Austropotamobius pallipes,1,l_LAC1,8.839681879000987e-05,Land Cover
-Austropotamobius pallipes,1,l_LAC10,0.00012109421675715268,Land Cover
-Austropotamobius pallipes,1,l_LAC11,3.1169589749707544e-06,Land Cover
-Austropotamobius pallipes,1,l_LAC12,6.470654683563819e-06,Land Cover
-Austropotamobius pallipes,1,l_LAC13,0.00013511473495232584,Land Cover
-Austropotamobius pallipes,1,l_LAC15,3.0354220134341653e-06,Land Cover
-Austropotamobius pallipes,1,l_LAC18,0.0,Land Cover
-Austropotamobius pallipes,1,l_LAC19,0.0002175444018412028,Land Cover
+Austropotamobius pallipes,1,l_CLI1,0.003775691287894169,Climate
+Austropotamobius pallipes,1,l_CLI10,0.003342682505986056,Climate
+Austropotamobius pallipes,1,l_CLI12,0.00011709751966996474,Climate
+Austropotamobius pallipes,1,l_CLI13,0.05950293645411266,Climate
+Austropotamobius pallipes,1,l_CLI16,0.000765923965540442,Climate
+Austropotamobius pallipes,1,l_CLI17,0.07157353844379921,Climate
+Austropotamobius pallipes,1,l_CLI2,0.012140599808652492,Climate
+Austropotamobius pallipes,1,l_CLI22,0.014745599867810856,Climate
+Austropotamobius pallipes,1,l_CLI24,0.00029451539948763565,Climate
+Austropotamobius pallipes,1,l_CLI25,0.06172973354505449,Climate
+Austropotamobius pallipes,1,l_CLI28,0.0005555558282771629,Climate
+Austropotamobius pallipes,1,l_CLI30,0.0002916683159904514,Climate
+Austropotamobius pallipes,1,l_CLI32,0.0002109931396190072,Climate
+Austropotamobius pallipes,1,l_CLI33,0.0023786752282841483,Climate
+Austropotamobius pallipes,1,l_CLI36,0.0001364163069859729,Climate
+Austropotamobius pallipes,1,l_CLI39,0.04436787040044204,Climate
+Austropotamobius pallipes,1,l_CLI42,0.002740297124972992,Climate
+Austropotamobius pallipes,1,l_CLI45,0.001053000579709766,Climate
+Austropotamobius pallipes,1,l_CLI5,0.08363762014584718,Climate
+Austropotamobius pallipes,1,l_CLI53,0.001279642937363429,Climate
+Austropotamobius pallipes,1,l_CLI56,0.00019449346499071852,Climate
+Austropotamobius pallipes,1,l_CLI57,0.0006221779279670257,Climate
+Austropotamobius pallipes,1,l_CLI60,8.924837854901593e-05,Climate
+Austropotamobius pallipes,1,l_CLI61,0.0004877711624402906,Climate
+Austropotamobius pallipes,1,l_CLI65,0.0008952915849563162,Climate
+Austropotamobius pallipes,1,l_CLI69,0.001222055906497797,Climate
+Austropotamobius pallipes,1,l_CLI72,0.0001859338689527138,Climate
+Austropotamobius pallipes,1,l_CLI73,0.0002884837912232034,Climate
+Austropotamobius pallipes,1,l_CLI76,0.00011054811700766877,Climate
+Austropotamobius pallipes,1,l_CLI8,0.0009796569632319432,Climate
+Austropotamobius pallipes,1,l_LAC1,5.2263132629909426e-05,Land Cover
+Austropotamobius pallipes,1,l_LAC10,0.00014040056453232442,Land Cover
+Austropotamobius pallipes,1,l_LAC11,4.789497194727782e-05,Land Cover
+Austropotamobius pallipes,1,l_LAC12,0.0,Land Cover
+Austropotamobius pallipes,1,l_LAC13,0.00011118980969007333,Land Cover
+Austropotamobius pallipes,1,l_LAC15,0.0,Land Cover
+Austropotamobius pallipes,1,l_LAC18,6.531741219242983e-06,Land Cover
+Austropotamobius pallipes,1,l_LAC19,0.00019542921772465452,Land Cover
 Austropotamobius pallipes,1,l_LAC20,0.0,Land Cover
-Austropotamobius pallipes,1,l_LAC21,3.379016506876714e-05,Land Cover
-Austropotamobius pallipes,1,l_LAC3,1.3039391642649823e-05,Land Cover
-Austropotamobius pallipes,1,l_LAC4,3.8724098555772e-05,Land Cover
-Austropotamobius pallipes,1,l_LAC5,2.898145406288729e-06,Land Cover
-Austropotamobius pallipes,1,l_LAC6,0.0006179279184626816,Land Cover
-Austropotamobius pallipes,1,l_LAC7,8.931439488543115e-05,Land Cover
-Austropotamobius pallipes,1,l_LAC9,0.00033606012017876663,Land Cover
-Austropotamobius pallipes,1,l_SOL1,0.008113761861221052,Soil
-Austropotamobius pallipes,1,l_SOL10,0.001070414645137692,Soil
-Austropotamobius pallipes,1,l_SOL11,0.0007430168895627217,Soil
-Austropotamobius pallipes,1,l_SOL12,0.00010560367331813912,Soil
-Austropotamobius pallipes,1,l_SOL13,0.0016001735963037278,Soil
-Austropotamobius pallipes,1,l_SOL14,0.0019566155913757623,Soil
-Austropotamobius pallipes,1,l_SOL15,0.001207049056599655,Soil
-Austropotamobius pallipes,1,l_SOL16,7.146579059552837e-05,Soil
-Austropotamobius pallipes,1,l_SOL17,0.0011996636151559814,Soil
-Austropotamobius pallipes,1,l_SOL18,0.0012294512907430743,Soil
-Austropotamobius pallipes,1,l_SOL19,0.0014514034409124322,Soil
-Austropotamobius pallipes,1,l_SOL2,0.016011208437909586,Soil
-Austropotamobius pallipes,1,l_SOL20,0.0001456299222899917,Soil
-Austropotamobius pallipes,1,l_SOL21,0.00018078075175683166,Soil
-Austropotamobius pallipes,1,l_SOL22,0.00039229865817023795,Soil
-Austropotamobius pallipes,1,l_SOL23,0.00033756157206872914,Soil
-Austropotamobius pallipes,1,l_SOL24,0.00022654764206501388,Soil
-Austropotamobius pallipes,1,l_SOL25,0.03121729886618135,Soil
-Austropotamobius pallipes,1,l_SOL26,0.040915925655921045,Soil
-Austropotamobius pallipes,1,l_SOL27,0.04221636172213766,Soil
-Austropotamobius pallipes,1,l_SOL28,0.00012758980923816647,Soil
-Austropotamobius pallipes,1,l_SOL29,0.0002143600525803821,Soil
-Austropotamobius pallipes,1,l_SOL3,0.022763439168246385,Soil
-Austropotamobius pallipes,1,l_SOL30,0.00014528038230615748,Soil
-Austropotamobius pallipes,1,l_SOL31,0.0003110857378676824,Soil
-Austropotamobius pallipes,1,l_SOL32,0.00014787852678085477,Soil
-Austropotamobius pallipes,1,l_SOL33,0.016790198771926845,Soil
-Austropotamobius pallipes,1,l_SOL34,0.013405151740472373,Soil
-Austropotamobius pallipes,1,l_SOL35,0.019068647614426483,Soil
-Austropotamobius pallipes,1,l_SOL36,8.244270748792708e-05,Soil
-Austropotamobius pallipes,1,l_SOL37,0.017286891186289774,Soil
-Austropotamobius pallipes,1,l_SOL38,0.006807105278367014,Soil
-Austropotamobius pallipes,1,l_SOL39,0.019405472242698424,Soil
-Austropotamobius pallipes,1,l_SOL4,0.00016791990427282027,Soil
-Austropotamobius pallipes,1,l_SOL40,0.0004063731465856383,Soil
-Austropotamobius pallipes,1,l_SOL41,0.0002802732308660151,Soil
-Austropotamobius pallipes,1,l_SOL42,0.0001822388848303901,Soil
-Austropotamobius pallipes,1,l_SOL43,0.0003504032420266635,Soil
-Austropotamobius pallipes,1,l_SOL44,0.0002335689056576008,Soil
-Austropotamobius pallipes,1,l_SOL45,7.657942098871484e-05,Soil
-Austropotamobius pallipes,1,l_SOL46,1.306485628698141e-05,Soil
-Austropotamobius pallipes,1,l_SOL47,0.00011193189862696204,Soil
-Austropotamobius pallipes,1,l_SOL48,6.575468637792805e-05,Soil
-Austropotamobius pallipes,1,l_SOL5,5.401507444215678e-05,Soil
-Austropotamobius pallipes,1,l_SOL53,0.00032874637742810124,Soil
-Austropotamobius pallipes,1,l_SOL54,1.8110876257994832e-05,Soil
-Austropotamobius pallipes,1,l_SOL55,0.0003684627055694478,Soil
-Austropotamobius pallipes,1,l_SOL56,0.0006973196774457683,Soil
-Austropotamobius pallipes,1,l_SOL57,0.0018703460334357578,Soil
-Austropotamobius pallipes,1,l_SOL58,0.001964288395425928,Soil
-Austropotamobius pallipes,1,l_SOL59,0.002965868358129807,Soil
-Austropotamobius pallipes,1,l_SOL6,6.659385740397097e-05,Soil
-Austropotamobius pallipes,1,l_SOL60,0.00016771566312139458,Soil
-Austropotamobius pallipes,1,l_SOL7,0.0001409309550066484,Soil
-Austropotamobius pallipes,1,l_SOL8,0.00013834680151586802,Soil
-Austropotamobius pallipes,1,l_SOL9,0.00013668192391450923,Soil
-Austropotamobius pallipes,1,l_TOP1,0.00030854067984972453,Topography
-Austropotamobius pallipes,1,l_TOP10,0.0017445418204240287,Topography
-Austropotamobius pallipes,1,l_TOP101,0.011860390241650325,Topography
-Austropotamobius pallipes,1,l_TOP102,0.06196869660583659,Topography
-Austropotamobius pallipes,1,l_TOP103,0.0001711133165921122,Topography
-Austropotamobius pallipes,1,l_TOP104,0.0007165300209078609,Topography
-Austropotamobius pallipes,1,l_TOP105,0.0002376755383745366,Topography
-Austropotamobius pallipes,1,l_TOP106,0.00010639725049264379,Topography
-Austropotamobius pallipes,1,l_TOP107,0.00012107725267151283,Topography
-Austropotamobius pallipes,1,l_TOP108,0.0005470910123002835,Topography
-Austropotamobius pallipes,1,l_TOP109,0.012732488029066213,Topography
-Austropotamobius pallipes,1,l_TOP111,0.0001618804176959916,Topography
-Austropotamobius pallipes,1,l_TOP112,0.00019335166501244471,Topography
-Austropotamobius pallipes,1,l_TOP116,0.033310851833858054,Topography
-Austropotamobius pallipes,1,l_TOP118,0.0005243794709416986,Topography
-Austropotamobius pallipes,1,l_TOP12,0.0007894968238619944,Topography
-Austropotamobius pallipes,1,l_TOP125,0.0002408490170353626,Topography
-Austropotamobius pallipes,1,l_TOP126,0.00011016929012571033,Topography
-Austropotamobius pallipes,1,l_TOP127,5.074758446398004e-05,Topography
-Austropotamobius pallipes,1,l_TOP128,0.0008484898371786013,Topography
-Austropotamobius pallipes,1,l_TOP13,9.847566967546315e-05,Topography
-Austropotamobius pallipes,1,l_TOP132,0.00022665550637549465,Topography
-Austropotamobius pallipes,1,l_TOP133,3.0616379776543045e-05,Topography
-Austropotamobius pallipes,1,l_TOP134,0.0005896741180145077,Topography
-Austropotamobius pallipes,1,l_TOP135,0.00103782711775755,Topography
-Austropotamobius pallipes,1,l_TOP136,0.0015548875679966708,Topography
-Austropotamobius pallipes,1,l_TOP137,0.00020394749651285834,Topography
-Austropotamobius pallipes,1,l_TOP138,0.0008424283346370832,Topography
-Austropotamobius pallipes,1,l_TOP139,0.0009978203942112131,Topography
-Austropotamobius pallipes,1,l_TOP14,0.0003217671012984178,Topography
-Austropotamobius pallipes,1,l_TOP140,0.0006901112057489983,Topography
-Austropotamobius pallipes,1,l_TOP141,0.0003300719906440124,Topography
-Austropotamobius pallipes,1,l_TOP142,0.0015916245404112403,Topography
-Austropotamobius pallipes,1,l_TOP143,0.0004700090075183591,Topography
-Austropotamobius pallipes,1,l_TOP144,0.0003645977574641994,Topography
-Austropotamobius pallipes,1,l_TOP15,0.0017199416206984805,Topography
-Austropotamobius pallipes,1,l_TOP16,0.00012708883783809274,Topography
-Austropotamobius pallipes,1,l_TOP18,9.375790812938663e-05,Topography
-Austropotamobius pallipes,1,l_TOP19,0.00018765734840824516,Topography
-Austropotamobius pallipes,1,l_TOP2,0.00026740097753629604,Topography
-Austropotamobius pallipes,1,l_TOP20,9.220472725594164e-05,Topography
-Austropotamobius pallipes,1,l_TOP22,0.0008501976872669481,Topography
-Austropotamobius pallipes,1,l_TOP23,0.0007362659008768819,Topography
-Austropotamobius pallipes,1,l_TOP26,0.00018312526742831665,Topography
-Austropotamobius pallipes,1,l_TOP27,7.185538285242402e-05,Topography
-Austropotamobius pallipes,1,l_TOP28,0.00018294307469984955,Topography
-Austropotamobius pallipes,1,l_TOP32,0.00010239273188039826,Topography
-Austropotamobius pallipes,1,l_TOP38,4.417722356540134e-05,Topography
-Austropotamobius pallipes,1,l_TOP39,8.424478013719184e-05,Topography
-Austropotamobius pallipes,1,l_TOP4,0.0009784203275324142,Topography
-Austropotamobius pallipes,1,l_TOP40,8.148891113019853e-05,Topography
+Austropotamobius pallipes,1,l_LAC21,6.371510968207364e-05,Land Cover
+Austropotamobius pallipes,1,l_LAC3,2.5706444075522656e-05,Land Cover
+Austropotamobius pallipes,1,l_LAC4,3.875336139777521e-05,Land Cover
+Austropotamobius pallipes,1,l_LAC6,0.0004599871281408231,Land Cover
+Austropotamobius pallipes,1,l_LAC7,5.8759337739893525e-05,Land Cover
+Austropotamobius pallipes,1,l_LAC9,4.4160226845332e-05,Land Cover
+Austropotamobius pallipes,1,l_SOL1,0.014618514511750936,Soil
+Austropotamobius pallipes,1,l_SOL10,0.00014562839021400534,Soil
+Austropotamobius pallipes,1,l_SOL11,0.0006113243540655298,Soil
+Austropotamobius pallipes,1,l_SOL12,8.010507225973557e-05,Soil
+Austropotamobius pallipes,1,l_SOL13,0.0019724265722279506,Soil
+Austropotamobius pallipes,1,l_SOL14,0.0009149512272647386,Soil
+Austropotamobius pallipes,1,l_SOL15,0.0016379551399715096,Soil
+Austropotamobius pallipes,1,l_SOL16,9.477925534844922e-05,Soil
+Austropotamobius pallipes,1,l_SOL17,0.0012500641015576316,Soil
+Austropotamobius pallipes,1,l_SOL18,0.001407945584097366,Soil
+Austropotamobius pallipes,1,l_SOL19,0.0010047102986537441,Soil
+Austropotamobius pallipes,1,l_SOL2,0.02061295174515036,Soil
+Austropotamobius pallipes,1,l_SOL20,8.712058329919621e-05,Soil
+Austropotamobius pallipes,1,l_SOL21,0.00027185764138756906,Soil
+Austropotamobius pallipes,1,l_SOL22,0.0007060508384959006,Soil
+Austropotamobius pallipes,1,l_SOL23,0.0011783899043914193,Soil
+Austropotamobius pallipes,1,l_SOL24,0.0001558902059878314,Soil
+Austropotamobius pallipes,1,l_SOL25,0.03629924422149837,Soil
+Austropotamobius pallipes,1,l_SOL26,0.03209191601515756,Soil
+Austropotamobius pallipes,1,l_SOL27,0.025614946164647465,Soil
+Austropotamobius pallipes,1,l_SOL28,0.00019962385317071171,Soil
+Austropotamobius pallipes,1,l_SOL29,0.00020421192487719454,Soil
+Austropotamobius pallipes,1,l_SOL3,0.02972747114368688,Soil
+Austropotamobius pallipes,1,l_SOL30,0.0002907145560756376,Soil
+Austropotamobius pallipes,1,l_SOL31,0.00033146827708171106,Soil
+Austropotamobius pallipes,1,l_SOL32,9.074289220232059e-05,Soil
+Austropotamobius pallipes,1,l_SOL33,0.013100776666955869,Soil
+Austropotamobius pallipes,1,l_SOL34,0.017322140789223603,Soil
+Austropotamobius pallipes,1,l_SOL35,0.03035667561353536,Soil
+Austropotamobius pallipes,1,l_SOL36,0.00016261945736451214,Soil
+Austropotamobius pallipes,1,l_SOL37,0.00928409965529754,Soil
+Austropotamobius pallipes,1,l_SOL38,0.0012373680298784686,Soil
+Austropotamobius pallipes,1,l_SOL39,0.016865297930396844,Soil
+Austropotamobius pallipes,1,l_SOL4,0.00022087281507512658,Soil
+Austropotamobius pallipes,1,l_SOL40,0.00028699531767745234,Soil
+Austropotamobius pallipes,1,l_SOL41,0.00016053976064302975,Soil
+Austropotamobius pallipes,1,l_SOL42,7.679992336048122e-05,Soil
+Austropotamobius pallipes,1,l_SOL43,0.000170184828915056,Soil
+Austropotamobius pallipes,1,l_SOL44,0.0001502618502809379,Soil
+Austropotamobius pallipes,1,l_SOL45,7.008816749236223e-05,Soil
+Austropotamobius pallipes,1,l_SOL46,9.47420904075744e-06,Soil
+Austropotamobius pallipes,1,l_SOL47,5.199159296570767e-05,Soil
+Austropotamobius pallipes,1,l_SOL48,2.0503543895328196e-05,Soil
+Austropotamobius pallipes,1,l_SOL5,4.475945025815201e-05,Soil
+Austropotamobius pallipes,1,l_SOL53,0.0001380612277985803,Soil
+Austropotamobius pallipes,1,l_SOL54,5.78065612891097e-05,Soil
+Austropotamobius pallipes,1,l_SOL55,0.0003186307367774799,Soil
+Austropotamobius pallipes,1,l_SOL56,0.000583466236386481,Soil
+Austropotamobius pallipes,1,l_SOL57,0.0017380622651886801,Soil
+Austropotamobius pallipes,1,l_SOL58,0.001023136300100988,Soil
+Austropotamobius pallipes,1,l_SOL59,0.002533643267979993,Soil
+Austropotamobius pallipes,1,l_SOL6,4.0380997918372546e-05,Soil
+Austropotamobius pallipes,1,l_SOL60,9.501595586125272e-05,Soil
+Austropotamobius pallipes,1,l_SOL7,0.0001566141062207595,Soil
+Austropotamobius pallipes,1,l_SOL8,0.0001258635085424113,Soil
+Austropotamobius pallipes,1,l_SOL9,0.0006725917359758968,Soil
+Austropotamobius pallipes,1,l_TOP1,0.0003961991988823835,Topography
+Austropotamobius pallipes,1,l_TOP10,0.0008807600154215645,Topography
+Austropotamobius pallipes,1,l_TOP101,0.02197365564819232,Topography
+Austropotamobius pallipes,1,l_TOP102,0.04910690081877731,Topography
+Austropotamobius pallipes,1,l_TOP103,0.00023232770861250757,Topography
+Austropotamobius pallipes,1,l_TOP104,0.0011764496418755778,Topography
+Austropotamobius pallipes,1,l_TOP105,0.00031896680537845567,Topography
+Austropotamobius pallipes,1,l_TOP106,4.573311156840748e-05,Topography
+Austropotamobius pallipes,1,l_TOP107,0.0002593509775442638,Topography
+Austropotamobius pallipes,1,l_TOP108,0.0008638575976556413,Topography
+Austropotamobius pallipes,1,l_TOP109,0.017683745084872596,Topography
+Austropotamobius pallipes,1,l_TOP11,0.005781851070033211,Topography
+Austropotamobius pallipes,1,l_TOP111,0.0001436246195061105,Topography
+Austropotamobius pallipes,1,l_TOP112,8.448686930702494e-05,Topography
+Austropotamobius pallipes,1,l_TOP116,0.03362430095891924,Topography
+Austropotamobius pallipes,1,l_TOP118,0.0002645028867402355,Topography
+Austropotamobius pallipes,1,l_TOP12,0.00041130199916835356,Topography
+Austropotamobius pallipes,1,l_TOP125,0.00019598874302869014,Topography
+Austropotamobius pallipes,1,l_TOP126,0.00011592218961440651,Topography
+Austropotamobius pallipes,1,l_TOP127,0.00016603434828342913,Topography
+Austropotamobius pallipes,1,l_TOP128,0.0005007313288739479,Topography
+Austropotamobius pallipes,1,l_TOP13,6.646526459070936e-05,Topography
+Austropotamobius pallipes,1,l_TOP132,0.00016956553085459102,Topography
+Austropotamobius pallipes,1,l_TOP133,0.00011185316490076386,Topography
+Austropotamobius pallipes,1,l_TOP134,0.0006278442783479832,Topography
+Austropotamobius pallipes,1,l_TOP135,0.0018650777564535677,Topography
+Austropotamobius pallipes,1,l_TOP136,0.0012799357846068067,Topography
+Austropotamobius pallipes,1,l_TOP137,0.00015665718257635918,Topography
+Austropotamobius pallipes,1,l_TOP138,0.0013843581715997117,Topography
+Austropotamobius pallipes,1,l_TOP139,0.0005501333216525609,Topography
+Austropotamobius pallipes,1,l_TOP14,0.0001771324700511967,Topography
+Austropotamobius pallipes,1,l_TOP140,0.00038937414979826033,Topography
+Austropotamobius pallipes,1,l_TOP141,0.00012814580045585375,Topography
+Austropotamobius pallipes,1,l_TOP142,0.00047771334570851975,Topography
+Austropotamobius pallipes,1,l_TOP143,0.00023449467835562096,Topography
+Austropotamobius pallipes,1,l_TOP144,0.00031230024581050336,Topography
+Austropotamobius pallipes,1,l_TOP16,0.0003606978787564403,Topography
+Austropotamobius pallipes,1,l_TOP18,5.6920379497775704e-05,Topography
+Austropotamobius pallipes,1,l_TOP19,0.00012947929167722244,Topography
+Austropotamobius pallipes,1,l_TOP2,0.00013393256315648408,Topography
+Austropotamobius pallipes,1,l_TOP20,0.00017164662121454282,Topography
+Austropotamobius pallipes,1,l_TOP22,0.00030119275513300293,Topography
+Austropotamobius pallipes,1,l_TOP23,0.0005235414066103592,Topography
+Austropotamobius pallipes,1,l_TOP26,4.7760871466539214e-05,Topography
+Austropotamobius pallipes,1,l_TOP27,2.437731092837047e-05,Topography
+Austropotamobius pallipes,1,l_TOP28,5.9436437848822443e-05,Topography
+Austropotamobius pallipes,1,l_TOP32,0.00015530509968151158,Topography
+Austropotamobius pallipes,1,l_TOP38,3.249431836933504e-05,Topography
+Austropotamobius pallipes,1,l_TOP39,6.070633479811911e-05,Topography
+Austropotamobius pallipes,1,l_TOP4,0.00013146525426061467,Topography
+Austropotamobius pallipes,1,l_TOP40,0.00011652339030171622,Topography
 Austropotamobius pallipes,1,l_TOP41,0.0,Topography
-Austropotamobius pallipes,1,l_TOP42,0.0006798594101059994,Topography
-Austropotamobius pallipes,1,l_TOP43,0.0013437069664285046,Topography
-Austropotamobius pallipes,1,l_TOP44,0.0029505041094501296,Topography
-Austropotamobius pallipes,1,l_TOP45,6.549788120061893e-06,Topography
-Austropotamobius pallipes,1,l_TOP46,0.002555120257611751,Topography
-Austropotamobius pallipes,1,l_TOP47,0.0009961130604120734,Topography
-Austropotamobius pallipes,1,l_TOP48,0.0008334530553066869,Topography
-Austropotamobius pallipes,1,l_TOP49,0.0002652861146410249,Topography
-Austropotamobius pallipes,1,l_TOP50,0.000534588969041286,Topography
-Austropotamobius pallipes,1,l_TOP51,0.0002925062900839258,Topography
-Austropotamobius pallipes,1,l_TOP52,0.0004296834750976337,Topography
-Austropotamobius pallipes,1,l_TOP56,0.004867470619304546,Topography
-Austropotamobius pallipes,1,l_TOP59,0.007076386666871598,Topography
-Austropotamobius pallipes,1,l_TOP6,6.86359833638977e-05,Topography
-Austropotamobius pallipes,1,l_TOP61,0.0012614031320098574,Topography
-Austropotamobius pallipes,1,l_TOP62,0.002066298692617648,Topography
-Austropotamobius pallipes,1,l_TOP63,0.0017088171110889888,Topography
-Austropotamobius pallipes,1,l_TOP64,0.00025351282591250484,Topography
-Austropotamobius pallipes,1,l_TOP65,0.00011085163426395935,Topography
-Austropotamobius pallipes,1,l_TOP66,0.00045239334461296847,Topography
-Austropotamobius pallipes,1,l_TOP67,0.0005085320596977306,Topography
-Austropotamobius pallipes,1,l_TOP68,0.0005592311843203794,Topography
-Austropotamobius pallipes,1,l_TOP69,0.0012427906000082565,Topography
-Austropotamobius pallipes,1,l_TOP7,0.004365869644066542,Topography
-Austropotamobius pallipes,1,l_TOP70,0.00033951921410672143,Topography
-Austropotamobius pallipes,1,l_TOP71,0.004700148353847686,Topography
-Austropotamobius pallipes,1,l_TOP72,0.0010036192351759387,Topography
-Austropotamobius pallipes,1,l_TOP73,0.0006017780480368589,Topography
-Austropotamobius pallipes,1,l_TOP74,0.0018844174035153806,Topography
-Austropotamobius pallipes,1,l_TOP75,0.003076242293681783,Topography
-Austropotamobius pallipes,1,l_TOP76,0.0002369170478233656,Topography
-Austropotamobius pallipes,1,l_TOP83,0.0019514264556924044,Topography
-Austropotamobius pallipes,1,l_TOP85,0.000250917502897331,Topography
-Austropotamobius pallipes,1,l_TOP86,0.0016781378896772714,Topography
-Austropotamobius pallipes,1,l_TOP87,0.003962762664839791,Topography
-Austropotamobius pallipes,1,l_TOP88,0.00028066537061927505,Topography
-Austropotamobius pallipes,1,l_TOP89,0.00011391048753034026,Topography
-Austropotamobius pallipes,1,l_TOP9,2.320958315352689e-05,Topography
-Austropotamobius pallipes,1,l_TOP90,0.00047964274502924816,Topography
-Austropotamobius pallipes,1,l_TOP91,0.004153430717673474,Topography
-Austropotamobius pallipes,1,l_TOP92,0.00016857661578317356,Topography
-Austropotamobius pallipes,1,l_TOP93,0.0024164554641501338,Topography
-Austropotamobius pallipes,1,l_TOP97,0.0027106796877845213,Topography
-Austropotamobius pallipes,1,u_CLI11,0.0005436062370369066,Climate
-Austropotamobius pallipes,1,u_CLI15,0.02643003105117639,Climate
-Austropotamobius pallipes,1,u_CLI19,0.009695894259588724,Climate
-Austropotamobius pallipes,1,u_CLI23,0.0012295106380890918,Climate
-Austropotamobius pallipes,1,u_CLI27,0.024449113981903352,Climate
-Austropotamobius pallipes,1,u_CLI3,0.0007149406138320558,Climate
-Austropotamobius pallipes,1,u_CLI31,0.0001335097667163105,Climate
-Austropotamobius pallipes,1,u_CLI35,0.0015398990033420345,Climate
-Austropotamobius pallipes,1,u_CLI39,0.014566626903544372,Climate
-Austropotamobius pallipes,1,u_CLI43,0.002524808022488593,Climate
-Austropotamobius pallipes,1,u_CLI47,0.00025712129919375334,Climate
-Austropotamobius pallipes,1,u_CLI55,0.000455805770935152,Climate
-Austropotamobius pallipes,1,u_CLI59,0.00017084112668851138,Climate
-Austropotamobius pallipes,1,u_CLI63,0.00033105654839780594,Climate
-Austropotamobius pallipes,1,u_CLI67,0.0004653849562980379,Climate
-Austropotamobius pallipes,1,u_CLI7,0.01664926255336108,Climate
-Austropotamobius pallipes,1,u_CLI71,0.0008268467118522829,Climate
-Austropotamobius pallipes,1,u_CLI75,9.624252189933346e-05,Climate
-Austropotamobius pallipes,1,u_LAC1,7.928090050510728e-05,Land Cover
-Austropotamobius pallipes,1,u_LAC10,9.980359361535783e-05,Land Cover
-Austropotamobius pallipes,1,u_LAC11,0.0,Land Cover
-Austropotamobius pallipes,1,u_LAC12,4.073098942195538e-05,Land Cover
-Austropotamobius pallipes,1,u_LAC13,0.00023492830511047513,Land Cover
-Austropotamobius pallipes,1,u_LAC15,2.4245360685151884e-05,Land Cover
-Austropotamobius pallipes,1,u_LAC18,0.00037416156819145046,Land Cover
-Austropotamobius pallipes,1,u_LAC19,0.0008395029324078018,Land Cover
-Austropotamobius pallipes,1,u_LAC2,0.0003282811078199563,Land Cover
-Austropotamobius pallipes,1,u_LAC20,2.7417820892072716e-05,Land Cover
-Austropotamobius pallipes,1,u_LAC21,3.58448246625382e-05,Land Cover
+Austropotamobius pallipes,1,l_TOP42,0.0002752337451804772,Topography
+Austropotamobius pallipes,1,l_TOP43,0.0006286121124036277,Topography
+Austropotamobius pallipes,1,l_TOP44,0.0004766047650267679,Topography
+Austropotamobius pallipes,1,l_TOP45,0.0,Topography
+Austropotamobius pallipes,1,l_TOP46,0.001109807155208136,Topography
+Austropotamobius pallipes,1,l_TOP47,0.0009611605023822402,Topography
+Austropotamobius pallipes,1,l_TOP48,0.0011752688352825484,Topography
+Austropotamobius pallipes,1,l_TOP49,0.0005011009319360155,Topography
+Austropotamobius pallipes,1,l_TOP50,0.000707368671145305,Topography
+Austropotamobius pallipes,1,l_TOP51,0.002649149408629602,Topography
+Austropotamobius pallipes,1,l_TOP52,0.0028017835256196506,Topography
+Austropotamobius pallipes,1,l_TOP56,0.008186667546280044,Topography
+Austropotamobius pallipes,1,l_TOP59,0.00535880245406169,Topography
+Austropotamobius pallipes,1,l_TOP6,8.250789491258886e-05,Topography
+Austropotamobius pallipes,1,l_TOP61,0.0007645524258621416,Topography
+Austropotamobius pallipes,1,l_TOP62,0.0015801585563503023,Topography
+Austropotamobius pallipes,1,l_TOP63,0.0010321750092314827,Topography
+Austropotamobius pallipes,1,l_TOP64,0.00013077711841437466,Topography
+Austropotamobius pallipes,1,l_TOP65,0.00011461785800390611,Topography
+Austropotamobius pallipes,1,l_TOP66,0.00209743560484805,Topography
+Austropotamobius pallipes,1,l_TOP67,0.0015674517669115632,Topography
+Austropotamobius pallipes,1,l_TOP68,0.0009854252772006397,Topography
+Austropotamobius pallipes,1,l_TOP69,0.00011791275469709202,Topography
+Austropotamobius pallipes,1,l_TOP7,0.0012418208530625425,Topography
+Austropotamobius pallipes,1,l_TOP70,0.0014921991652693525,Topography
+Austropotamobius pallipes,1,l_TOP71,0.0035480828571114666,Topography
+Austropotamobius pallipes,1,l_TOP72,0.0014426060623735843,Topography
+Austropotamobius pallipes,1,l_TOP73,0.0001936976702187763,Topography
+Austropotamobius pallipes,1,l_TOP74,0.0009934203796983017,Topography
+Austropotamobius pallipes,1,l_TOP75,0.004353071569167512,Topography
+Austropotamobius pallipes,1,l_TOP76,0.0011809086325522032,Topography
+Austropotamobius pallipes,1,l_TOP83,0.0013257837454581243,Topography
+Austropotamobius pallipes,1,l_TOP85,2.0192376026422235e-05,Topography
+Austropotamobius pallipes,1,l_TOP86,0.0005744502815829984,Topography
+Austropotamobius pallipes,1,l_TOP87,0.004279894011806492,Topography
+Austropotamobius pallipes,1,l_TOP88,0.0006030588165621161,Topography
+Austropotamobius pallipes,1,l_TOP89,7.322833380332363e-05,Topography
+Austropotamobius pallipes,1,l_TOP9,4.21319958963736e-05,Topography
+Austropotamobius pallipes,1,l_TOP90,0.0011668616009584921,Topography
+Austropotamobius pallipes,1,l_TOP91,0.0010661686311509053,Topography
+Austropotamobius pallipes,1,l_TOP92,0.0003653862264362142,Topography
+Austropotamobius pallipes,1,l_TOP93,0.002386539492324226,Topography
+Austropotamobius pallipes,1,l_TOP97,0.0025016881573193526,Topography
+Austropotamobius pallipes,1,u_CLI11,0.00042946232231462825,Climate
+Austropotamobius pallipes,1,u_CLI15,0.030808678641330783,Climate
+Austropotamobius pallipes,1,u_CLI19,0.017784632504032404,Climate
+Austropotamobius pallipes,1,u_CLI23,0.0017778934845956483,Climate
+Austropotamobius pallipes,1,u_CLI27,0.028648535758312967,Climate
+Austropotamobius pallipes,1,u_CLI3,0.0009711391352150542,Climate
+Austropotamobius pallipes,1,u_CLI31,0.00011398137857084925,Climate
+Austropotamobius pallipes,1,u_CLI35,0.0015395914218210773,Climate
+Austropotamobius pallipes,1,u_CLI39,0.011727620630623874,Climate
+Austropotamobius pallipes,1,u_CLI43,0.0017600327437432986,Climate
+Austropotamobius pallipes,1,u_CLI47,0.00013036532895546607,Climate
+Austropotamobius pallipes,1,u_CLI55,0.0004082787984026654,Climate
+Austropotamobius pallipes,1,u_CLI59,0.00014443731854519817,Climate
+Austropotamobius pallipes,1,u_CLI63,0.0002685283573021611,Climate
+Austropotamobius pallipes,1,u_CLI67,0.00029059962434700975,Climate
+Austropotamobius pallipes,1,u_CLI7,0.014780974170476925,Climate
+Austropotamobius pallipes,1,u_CLI71,0.0002944395756037217,Climate
+Austropotamobius pallipes,1,u_CLI75,0.0002844464281716584,Climate
+Austropotamobius pallipes,1,u_LAC1,1.5185287974414252e-05,Land Cover
+Austropotamobius pallipes,1,u_LAC10,8.509613288395548e-05,Land Cover
+Austropotamobius pallipes,1,u_LAC11,1.1756831123311138e-05,Land Cover
+Austropotamobius pallipes,1,u_LAC12,3.0767302107326764e-05,Land Cover
+Austropotamobius pallipes,1,u_LAC13,0.0003855967605135015,Land Cover
+Austropotamobius pallipes,1,u_LAC15,1.211087426157796e-05,Land Cover
+Austropotamobius pallipes,1,u_LAC18,9.656379936429928e-05,Land Cover
+Austropotamobius pallipes,1,u_LAC19,5.047957282131315e-05,Land Cover
+Austropotamobius pallipes,1,u_LAC20,3.260875113275614e-05,Land Cover
+Austropotamobius pallipes,1,u_LAC21,8.708933869899417e-07,Land Cover
 Austropotamobius pallipes,1,u_LAC22,0.0,Land Cover
-Austropotamobius pallipes,1,u_LAC3,0.00011964498583607022,Land Cover
-Austropotamobius pallipes,1,u_LAC4,0.00029458778558457386,Land Cover
-Austropotamobius pallipes,1,u_LAC6,0.000680190272723543,Land Cover
-Austropotamobius pallipes,1,u_LAC7,7.752289578553071e-05,Land Cover
-Austropotamobius pallipes,1,u_LAC8,6.883633574058808e-05,Land Cover
-Austropotamobius pallipes,1,u_LAC9,0.0011564176636453202,Land Cover
-Austropotamobius pallipes,1,u_SOL11,9.708253702581657e-05,Soil
-Austropotamobius pallipes,1,u_SOL15,0.0005458318603592499,Soil
-Austropotamobius pallipes,1,u_SOL19,0.0008130778801757947,Soil
-Austropotamobius pallipes,1,u_SOL23,0.0004136775710329237,Soil
-Austropotamobius pallipes,1,u_SOL27,0.0057984131346772135,Soil
-Austropotamobius pallipes,1,u_SOL3,0.0080147299449797,Soil
-Austropotamobius pallipes,1,u_SOL31,2.0335157386795004e-05,Soil
-Austropotamobius pallipes,1,u_SOL35,0.007770104782359431,Soil
-Austropotamobius pallipes,1,u_SOL39,0.006816319616639906,Soil
-Austropotamobius pallipes,1,u_SOL43,0.0001160780983060005,Soil
-Austropotamobius pallipes,1,u_SOL47,6.554332379917888e-05,Soil
-Austropotamobius pallipes,1,u_SOL55,6.0399040318282074e-05,Soil
-Austropotamobius pallipes,1,u_SOL59,0.0017460697840412996,Soil
-Austropotamobius pallipes,1,u_SOL7,0.0001316944200874306,Soil
-Austropotamobius pallipes,1,u_TOP103,0.0005219943697330463,Topography
-Austropotamobius pallipes,1,u_TOP110,8.438320831797264e-05,Topography
-Austropotamobius pallipes,1,u_TOP112,9.26854236961687e-05,Topography
-Austropotamobius pallipes,1,u_TOP113,0.00037910356295437267,Topography
-Austropotamobius pallipes,1,u_TOP126,0.00032399892468462903,Topography
-Austropotamobius pallipes,1,u_TOP135,0.00018185146572122948,Topography
-Austropotamobius pallipes,1,u_TOP139,0.0003309262743603418,Topography
-Austropotamobius pallipes,1,u_TOP143,0.0005007091809665503,Topography
-Austropotamobius pallipes,1,u_TOP15,0.0003888504592469192,Topography
-Austropotamobius pallipes,1,u_TOP19,0.00011263919235373532,Topography
-Austropotamobius pallipes,1,u_TOP23,0.00017263008562333316,Topography
-Austropotamobius pallipes,1,u_TOP27,6.037365955748562e-05,Topography
-Austropotamobius pallipes,1,u_TOP31,0.0021401382849251774,Topography
-Austropotamobius pallipes,1,u_TOP35,0.00019426745652327283,Topography
-Austropotamobius pallipes,1,u_TOP39,0.00011772250897706421,Topography
-Austropotamobius pallipes,1,u_TOP43,0.00013923635699761544,Topography
-Austropotamobius pallipes,1,u_TOP47,0.0001780206889155028,Topography
-Austropotamobius pallipes,1,u_TOP51,0.00022867433723243474,Topography
-Austropotamobius pallipes,1,u_TOP55,0.0070909255043003225,Topography
-Austropotamobius pallipes,1,u_TOP59,0.0003276723540192148,Topography
-Austropotamobius pallipes,1,u_TOP67,8.323523174643564e-05,Topography
-Austropotamobius pallipes,1,u_TOP7,0.00027079204832416585,Topography
-Austropotamobius pallipes,1,u_TOP79,0.0009028178925651693,Topography
-Austropotamobius pallipes,1,u_TOP83,0.0002451626500959723,Topography
-Austropotamobius pallipes,2,l_CLI1,0.005244175761730958,Climate
-Austropotamobius pallipes,2,l_CLI10,0.003451771455053076,Climate
-Austropotamobius pallipes,2,l_CLI12,3.471275029599956e-05,Climate
-Austropotamobius pallipes,2,l_CLI13,0.08128859062616979,Climate
-Austropotamobius pallipes,2,l_CLI16,0.0008167522645697374,Climate
-Austropotamobius pallipes,2,l_CLI17,0.04697117771016717,Climate
-Austropotamobius pallipes,2,l_CLI2,0.010882389068810295,Climate
-Austropotamobius pallipes,2,l_CLI22,0.018315785936168047,Climate
-Austropotamobius pallipes,2,l_CLI24,0.00011449769753695251,Climate
-Austropotamobius pallipes,2,l_CLI25,0.05129494262806289,Climate
-Austropotamobius pallipes,2,l_CLI28,0.00016698117495351356,Climate
-Austropotamobius pallipes,2,l_CLI30,0.00031037037084333106,Climate
-Austropotamobius pallipes,2,l_CLI32,0.00046027992011540657,Climate
-Austropotamobius pallipes,2,l_CLI33,0.002297024878533599,Climate
-Austropotamobius pallipes,2,l_CLI36,0.00040975129272467645,Climate
-Austropotamobius pallipes,2,l_CLI39,0.04744632067682204,Climate
-Austropotamobius pallipes,2,l_CLI42,0.005547403869040997,Climate
-Austropotamobius pallipes,2,l_CLI45,0.0010753925714976898,Climate
-Austropotamobius pallipes,2,l_CLI5,0.07473478480660177,Climate
-Austropotamobius pallipes,2,l_CLI53,0.0013216086468639452,Climate
-Austropotamobius pallipes,2,l_CLI56,0.00013832393266812576,Climate
-Austropotamobius pallipes,2,l_CLI57,0.0006193870344903947,Climate
-Austropotamobius pallipes,2,l_CLI60,5.753362130651773e-05,Climate
-Austropotamobius pallipes,2,l_CLI61,0.0009825625669041746,Climate
-Austropotamobius pallipes,2,l_CLI65,0.0011071681713826639,Climate
-Austropotamobius pallipes,2,l_CLI69,0.0007051321336715106,Climate
-Austropotamobius pallipes,2,l_CLI72,5.631026781822014e-05,Climate
-Austropotamobius pallipes,2,l_CLI73,0.0004861770638835599,Climate
-Austropotamobius pallipes,2,l_CLI76,6.402028458563376e-05,Climate
-Austropotamobius pallipes,2,l_CLI8,0.0017184041266548324,Climate
-Austropotamobius pallipes,2,l_LAC1,6.174496610606383e-05,Land Cover
-Austropotamobius pallipes,2,l_LAC10,2.067405036082178e-05,Land Cover
-Austropotamobius pallipes,2,l_LAC11,2.842435041171826e-05,Land Cover
-Austropotamobius pallipes,2,l_LAC12,2.5562458497248706e-05,Land Cover
-Austropotamobius pallipes,2,l_LAC13,9.607575899568494e-05,Land Cover
+Austropotamobius pallipes,1,u_LAC3,0.00011832062740064845,Land Cover
+Austropotamobius pallipes,1,u_LAC4,0.00012255888070179317,Land Cover
+Austropotamobius pallipes,1,u_LAC6,0.0005455803034542738,Land Cover
+Austropotamobius pallipes,1,u_LAC7,4.907053127227859e-05,Land Cover
+Austropotamobius pallipes,1,u_LAC8,0.00028696749233000327,Land Cover
+Austropotamobius pallipes,1,u_LAC9,0.00033585413099675946,Land Cover
+Austropotamobius pallipes,1,u_SOL11,0.00039271123969557075,Soil
+Austropotamobius pallipes,1,u_SOL15,0.00047838391489498955,Soil
+Austropotamobius pallipes,1,u_SOL19,0.0004521804311798508,Soil
+Austropotamobius pallipes,1,u_SOL23,0.00041673999812379874,Soil
+Austropotamobius pallipes,1,u_SOL27,0.005758854805366321,Soil
+Austropotamobius pallipes,1,u_SOL3,0.004769917280030453,Soil
+Austropotamobius pallipes,1,u_SOL31,6.72669376860685e-05,Soil
+Austropotamobius pallipes,1,u_SOL35,0.008216316336544318,Soil
+Austropotamobius pallipes,1,u_SOL39,0.0031801445719110083,Soil
+Austropotamobius pallipes,1,u_SOL43,0.00010054373667667362,Soil
+Austropotamobius pallipes,1,u_SOL47,0.00010143774285307369,Soil
+Austropotamobius pallipes,1,u_SOL55,3.0290546951648187e-05,Soil
+Austropotamobius pallipes,1,u_SOL59,0.002639277186332542,Soil
+Austropotamobius pallipes,1,u_SOL7,0.00010843812231078454,Soil
+Austropotamobius pallipes,1,u_TOP103,0.0005454684437405967,Topography
+Austropotamobius pallipes,1,u_TOP110,9.344599233818204e-05,Topography
+Austropotamobius pallipes,1,u_TOP112,8.603084327185729e-05,Topography
+Austropotamobius pallipes,1,u_TOP113,9.383926734951001e-05,Topography
+Austropotamobius pallipes,1,u_TOP114,0.002282179479111017,Topography
+Austropotamobius pallipes,1,u_TOP126,7.810515939632296e-05,Topography
+Austropotamobius pallipes,1,u_TOP135,3.471057688489469e-05,Topography
+Austropotamobius pallipes,1,u_TOP139,0.00024473530892742536,Topography
+Austropotamobius pallipes,1,u_TOP143,0.0006025574846177455,Topography
+Austropotamobius pallipes,1,u_TOP15,0.0005727605309496488,Topography
+Austropotamobius pallipes,1,u_TOP19,0.00015255850718533563,Topography
+Austropotamobius pallipes,1,u_TOP23,4.1373269737597e-05,Topography
+Austropotamobius pallipes,1,u_TOP27,4.8699024309492396e-05,Topography
+Austropotamobius pallipes,1,u_TOP35,0.00010449072515046303,Topography
+Austropotamobius pallipes,1,u_TOP39,1.8517711889035045e-05,Topography
+Austropotamobius pallipes,1,u_TOP43,0.00026026242199791066,Topography
+Austropotamobius pallipes,1,u_TOP47,0.00011453063478107342,Topography
+Austropotamobius pallipes,1,u_TOP51,0.0004824035708577992,Topography
+Austropotamobius pallipes,1,u_TOP55,0.004668094069755083,Topography
+Austropotamobius pallipes,1,u_TOP59,0.00047613813040298786,Topography
+Austropotamobius pallipes,1,u_TOP67,0.0003226998193981676,Topography
+Austropotamobius pallipes,1,u_TOP7,0.0011070118163920807,Topography
+Austropotamobius pallipes,1,u_TOP79,0.000166612911043469,Topography
+Austropotamobius pallipes,1,u_TOP83,9.202020201813737e-05,Topography
+Austropotamobius pallipes,2,l_CLI1,0.007381108015363293,Climate
+Austropotamobius pallipes,2,l_CLI10,0.0024186060738506567,Climate
+Austropotamobius pallipes,2,l_CLI12,8.962900771127122e-05,Climate
+Austropotamobius pallipes,2,l_CLI13,0.07209417094516404,Climate
+Austropotamobius pallipes,2,l_CLI16,0.0010880027914385924,Climate
+Austropotamobius pallipes,2,l_CLI17,0.06131717521295077,Climate
+Austropotamobius pallipes,2,l_CLI2,0.011008953074681884,Climate
+Austropotamobius pallipes,2,l_CLI22,0.017862014889546786,Climate
+Austropotamobius pallipes,2,l_CLI24,5.666347808609441e-05,Climate
+Austropotamobius pallipes,2,l_CLI25,0.07942114635465788,Climate
+Austropotamobius pallipes,2,l_CLI28,0.000268892853705592,Climate
+Austropotamobius pallipes,2,l_CLI30,0.00022224231699671953,Climate
+Austropotamobius pallipes,2,l_CLI32,8.9335061801912e-05,Climate
+Austropotamobius pallipes,2,l_CLI33,0.00323972292162897,Climate
+Austropotamobius pallipes,2,l_CLI36,0.00011413434873304674,Climate
+Austropotamobius pallipes,2,l_CLI39,0.06270825943716347,Climate
+Austropotamobius pallipes,2,l_CLI42,0.004010426065802575,Climate
+Austropotamobius pallipes,2,l_CLI45,0.001047281725711039,Climate
+Austropotamobius pallipes,2,l_CLI5,0.05044647713002311,Climate
+Austropotamobius pallipes,2,l_CLI53,0.0011474493941416183,Climate
+Austropotamobius pallipes,2,l_CLI56,0.00013041014784568892,Climate
+Austropotamobius pallipes,2,l_CLI57,0.00040599211036297216,Climate
+Austropotamobius pallipes,2,l_CLI60,0.00013502986769973435,Climate
+Austropotamobius pallipes,2,l_CLI61,0.000816991316103207,Climate
+Austropotamobius pallipes,2,l_CLI65,0.000769472789267912,Climate
+Austropotamobius pallipes,2,l_CLI69,0.0013451769319057496,Climate
+Austropotamobius pallipes,2,l_CLI72,4.832964341747667e-05,Climate
+Austropotamobius pallipes,2,l_CLI73,0.00030751459731974336,Climate
+Austropotamobius pallipes,2,l_CLI76,9.253120947135141e-05,Climate
+Austropotamobius pallipes,2,l_CLI8,0.0011126461494873504,Climate
+Austropotamobius pallipes,2,l_LAC1,4.9437125007047514e-05,Land Cover
+Austropotamobius pallipes,2,l_LAC10,0.00010094075824347372,Land Cover
+Austropotamobius pallipes,2,l_LAC11,0.0,Land Cover
+Austropotamobius pallipes,2,l_LAC12,0.0,Land Cover
+Austropotamobius pallipes,2,l_LAC13,0.00022324960291850786,Land Cover
 Austropotamobius pallipes,2,l_LAC15,0.0,Land Cover
-Austropotamobius pallipes,2,l_LAC18,3.3040161234573103e-06,Land Cover
-Austropotamobius pallipes,2,l_LAC19,0.00018008142556156197,Land Cover
-Austropotamobius pallipes,2,l_LAC20,3.225218663371144e-06,Land Cover
-Austropotamobius pallipes,2,l_LAC21,0.00011678806399258835,Land Cover
-Austropotamobius pallipes,2,l_LAC3,6.241142419657573e-06,Land Cover
+Austropotamobius pallipes,2,l_LAC18,3.3068103254483844e-06,Land Cover
+Austropotamobius pallipes,2,l_LAC19,6.242179157961114e-05,Land Cover
+Austropotamobius pallipes,2,l_LAC20,0.0,Land Cover
+Austropotamobius pallipes,2,l_LAC21,8.762019491223875e-05,Land Cover
+Austropotamobius pallipes,2,l_LAC3,0.0,Land Cover
 Austropotamobius pallipes,2,l_LAC4,0.0,Land Cover
-Austropotamobius pallipes,2,l_LAC5,0.0,Land Cover
-Austropotamobius pallipes,2,l_LAC6,0.00034795639949719695,Land Cover
-Austropotamobius pallipes,2,l_LAC7,3.563428890974917e-05,Land Cover
-Austropotamobius pallipes,2,l_LAC9,0.00018771370799217744,Land Cover
-Austropotamobius pallipes,2,l_SOL1,0.01359288308526959,Soil
-Austropotamobius pallipes,2,l_SOL10,0.0002037907821320736,Soil
-Austropotamobius pallipes,2,l_SOL11,0.0019228609630563818,Soil
-Austropotamobius pallipes,2,l_SOL12,5.753018867789216e-05,Soil
-Austropotamobius pallipes,2,l_SOL13,0.0006322526697274174,Soil
-Austropotamobius pallipes,2,l_SOL14,0.0011455421598330418,Soil
-Austropotamobius pallipes,2,l_SOL15,0.002042804061714869,Soil
-Austropotamobius pallipes,2,l_SOL16,8.624249235250659e-05,Soil
-Austropotamobius pallipes,2,l_SOL17,0.0008728582422832275,Soil
-Austropotamobius pallipes,2,l_SOL18,0.0015592718994464426,Soil
-Austropotamobius pallipes,2,l_SOL19,0.001600704644097601,Soil
-Austropotamobius pallipes,2,l_SOL2,0.018894821048474876,Soil
-Austropotamobius pallipes,2,l_SOL20,9.172207083194663e-05,Soil
-Austropotamobius pallipes,2,l_SOL21,0.00038655376583918426,Soil
-Austropotamobius pallipes,2,l_SOL22,0.00047085009595972094,Soil
-Austropotamobius pallipes,2,l_SOL23,0.0005424421372883478,Soil
-Austropotamobius pallipes,2,l_SOL24,0.00011262823187460779,Soil
-Austropotamobius pallipes,2,l_SOL25,0.0296968462648726,Soil
-Austropotamobius pallipes,2,l_SOL26,0.047604710805582685,Soil
-Austropotamobius pallipes,2,l_SOL27,0.03438943916365774,Soil
-Austropotamobius pallipes,2,l_SOL28,0.00015509132149164973,Soil
-Austropotamobius pallipes,2,l_SOL29,8.055054560776988e-05,Soil
-Austropotamobius pallipes,2,l_SOL3,0.03171088670477091,Soil
-Austropotamobius pallipes,2,l_SOL30,0.00011709678255133168,Soil
-Austropotamobius pallipes,2,l_SOL31,0.00021054474895420658,Soil
-Austropotamobius pallipes,2,l_SOL32,5.348103326723682e-05,Soil
-Austropotamobius pallipes,2,l_SOL33,0.01704832531657914,Soil
-Austropotamobius pallipes,2,l_SOL34,0.0199878930426079,Soil
-Austropotamobius pallipes,2,l_SOL35,0.02332740465792002,Soil
-Austropotamobius pallipes,2,l_SOL36,2.4307423100776843e-05,Soil
-Austropotamobius pallipes,2,l_SOL37,0.02453020985334859,Soil
-Austropotamobius pallipes,2,l_SOL38,0.007144634386882097,Soil
-Austropotamobius pallipes,2,l_SOL39,0.013293764055581584,Soil
-Austropotamobius pallipes,2,l_SOL4,8.026211581600884e-05,Soil
-Austropotamobius pallipes,2,l_SOL40,0.0005073763229136275,Soil
-Austropotamobius pallipes,2,l_SOL41,0.00015637422488315984,Soil
-Austropotamobius pallipes,2,l_SOL42,0.00012841801245731222,Soil
-Austropotamobius pallipes,2,l_SOL43,0.00029369002913511526,Soil
-Austropotamobius pallipes,2,l_SOL44,0.0002158734696583669,Soil
-Austropotamobius pallipes,2,l_SOL45,2.4251222323559284e-05,Soil
-Austropotamobius pallipes,2,l_SOL46,3.5189062554176836e-05,Soil
-Austropotamobius pallipes,2,l_SOL47,0.00015483804382251002,Soil
-Austropotamobius pallipes,2,l_SOL48,3.2285454096664615e-05,Soil
-Austropotamobius pallipes,2,l_SOL5,7.836632887528977e-05,Soil
-Austropotamobius pallipes,2,l_SOL53,0.000325991866488096,Soil
-Austropotamobius pallipes,2,l_SOL54,0.0001216954779334476,Soil
-Austropotamobius pallipes,2,l_SOL55,0.00043440119022039754,Soil
-Austropotamobius pallipes,2,l_SOL56,0.0005292401552386632,Soil
-Austropotamobius pallipes,2,l_SOL57,0.0011185497826369112,Soil
-Austropotamobius pallipes,2,l_SOL58,0.002257884869291728,Soil
-Austropotamobius pallipes,2,l_SOL59,0.005680757996397173,Soil
-Austropotamobius pallipes,2,l_SOL6,2.9483824095928686e-05,Soil
-Austropotamobius pallipes,2,l_SOL60,7.582764405752504e-05,Soil
-Austropotamobius pallipes,2,l_SOL7,0.00016573513057863755,Soil
-Austropotamobius pallipes,2,l_SOL8,0.0001442368879452216,Soil
-Austropotamobius pallipes,2,l_SOL9,0.0013573618855730063,Soil
-Austropotamobius pallipes,2,l_TOP1,0.00043250796534781546,Topography
-Austropotamobius pallipes,2,l_TOP10,0.0015507000185260755,Topography
-Austropotamobius pallipes,2,l_TOP101,0.015664088085693365,Topography
-Austropotamobius pallipes,2,l_TOP102,0.05434827198457246,Topography
-Austropotamobius pallipes,2,l_TOP103,0.00020343628690060387,Topography
-Austropotamobius pallipes,2,l_TOP104,0.0010071524255971665,Topography
-Austropotamobius pallipes,2,l_TOP105,9.015257763296441e-05,Topography
-Austropotamobius pallipes,2,l_TOP106,3.0471915646885126e-05,Topography
-Austropotamobius pallipes,2,l_TOP107,0.00018610415192970884,Topography
-Austropotamobius pallipes,2,l_TOP108,0.0006618031070339619,Topography
-Austropotamobius pallipes,2,l_TOP109,0.010681453198155067,Topography
-Austropotamobius pallipes,2,l_TOP111,7.313054784913686e-05,Topography
-Austropotamobius pallipes,2,l_TOP112,0.00011922323946594361,Topography
-Austropotamobius pallipes,2,l_TOP116,0.031282693055833935,Topography
-Austropotamobius pallipes,2,l_TOP118,0.0003652004482147993,Topography
-Austropotamobius pallipes,2,l_TOP12,0.0030517826154118047,Topography
-Austropotamobius pallipes,2,l_TOP125,0.00015877779743147982,Topography
-Austropotamobius pallipes,2,l_TOP126,9.357882071219367e-05,Topography
-Austropotamobius pallipes,2,l_TOP127,6.890160700844115e-05,Topography
-Austropotamobius pallipes,2,l_TOP128,0.0007954617994703202,Topography
-Austropotamobius pallipes,2,l_TOP13,4.303650412478583e-05,Topography
-Austropotamobius pallipes,2,l_TOP132,0.0004035453248771377,Topography
-Austropotamobius pallipes,2,l_TOP133,4.183444248085929e-05,Topography
-Austropotamobius pallipes,2,l_TOP134,0.0010931395686806175,Topography
-Austropotamobius pallipes,2,l_TOP135,0.0007372058452196578,Topography
-Austropotamobius pallipes,2,l_TOP136,0.0003220197025626436,Topography
-Austropotamobius pallipes,2,l_TOP137,0.000298513038926245,Topography
-Austropotamobius pallipes,2,l_TOP138,0.0005176562025938203,Topography
-Austropotamobius pallipes,2,l_TOP139,0.00043160017185603827,Topography
-Austropotamobius pallipes,2,l_TOP14,0.00028073208457017894,Topography
-Austropotamobius pallipes,2,l_TOP140,0.00012665308393341836,Topography
-Austropotamobius pallipes,2,l_TOP141,0.00032161704322087323,Topography
-Austropotamobius pallipes,2,l_TOP142,0.0001313763380005979,Topography
-Austropotamobius pallipes,2,l_TOP143,0.0005381202143241234,Topography
-Austropotamobius pallipes,2,l_TOP144,0.00012690840517530643,Topography
-Austropotamobius pallipes,2,l_TOP15,0.002988092856661253,Topography
-Austropotamobius pallipes,2,l_TOP16,0.0005836355152902939,Topography
-Austropotamobius pallipes,2,l_TOP18,5.06428479791296e-05,Topography
-Austropotamobius pallipes,2,l_TOP19,0.00015416378562198838,Topography
-Austropotamobius pallipes,2,l_TOP2,0.00020492741196040599,Topography
-Austropotamobius pallipes,2,l_TOP20,9.646322534592172e-05,Topography
-Austropotamobius pallipes,2,l_TOP22,0.00017282170436663886,Topography
-Austropotamobius pallipes,2,l_TOP23,0.00023857924991437752,Topography
-Austropotamobius pallipes,2,l_TOP26,5.7658635921173795e-05,Topography
-Austropotamobius pallipes,2,l_TOP27,0.00013159932159047605,Topography
-Austropotamobius pallipes,2,l_TOP28,3.593347328183311e-05,Topography
-Austropotamobius pallipes,2,l_TOP32,8.456608839795275e-05,Topography
-Austropotamobius pallipes,2,l_TOP38,9.048047741418391e-05,Topography
-Austropotamobius pallipes,2,l_TOP39,3.0412936352926482e-05,Topography
-Austropotamobius pallipes,2,l_TOP4,0.00027040375888672766,Topography
-Austropotamobius pallipes,2,l_TOP40,6.995425579638685e-05,Topography
-Austropotamobius pallipes,2,l_TOP41,6.55436140967131e-06,Topography
-Austropotamobius pallipes,2,l_TOP42,0.0009859306894995634,Topography
-Austropotamobius pallipes,2,l_TOP43,0.003137995384059476,Topography
-Austropotamobius pallipes,2,l_TOP44,0.0047915651139467,Topography
+Austropotamobius pallipes,2,l_LAC6,0.0003926613076819239,Land Cover
+Austropotamobius pallipes,2,l_LAC7,0.0001901413862185812,Land Cover
+Austropotamobius pallipes,2,l_LAC9,6.965827894734781e-05,Land Cover
+Austropotamobius pallipes,2,l_SOL1,0.008631864755728698,Soil
+Austropotamobius pallipes,2,l_SOL10,0.00037626550130287066,Soil
+Austropotamobius pallipes,2,l_SOL11,0.0005745293187580519,Soil
+Austropotamobius pallipes,2,l_SOL12,8.05738946958421e-05,Soil
+Austropotamobius pallipes,2,l_SOL13,0.0010549517162284925,Soil
+Austropotamobius pallipes,2,l_SOL14,0.001865817175742551,Soil
+Austropotamobius pallipes,2,l_SOL15,0.003588794945105138,Soil
+Austropotamobius pallipes,2,l_SOL16,3.8031918034084437e-05,Soil
+Austropotamobius pallipes,2,l_SOL17,0.0008460292557299924,Soil
+Austropotamobius pallipes,2,l_SOL18,0.0014925362009357566,Soil
+Austropotamobius pallipes,2,l_SOL19,0.0013340815942801546,Soil
+Austropotamobius pallipes,2,l_SOL2,0.015086016384070675,Soil
+Austropotamobius pallipes,2,l_SOL20,0.00014564268186046417,Soil
+Austropotamobius pallipes,2,l_SOL21,0.0003839142827143227,Soil
+Austropotamobius pallipes,2,l_SOL22,0.0002093510310761001,Soil
+Austropotamobius pallipes,2,l_SOL23,0.0003390720343833713,Soil
+Austropotamobius pallipes,2,l_SOL24,0.00012430536105475774,Soil
+Austropotamobius pallipes,2,l_SOL25,0.034543031479731826,Soil
+Austropotamobius pallipes,2,l_SOL26,0.03388478754135185,Soil
+Austropotamobius pallipes,2,l_SOL27,0.0363853475904649,Soil
+Austropotamobius pallipes,2,l_SOL28,0.00022924933971728477,Soil
+Austropotamobius pallipes,2,l_SOL29,1.2248186124979275e-05,Soil
+Austropotamobius pallipes,2,l_SOL3,0.03370161944013839,Soil
+Austropotamobius pallipes,2,l_SOL30,0.00013543085365632596,Soil
+Austropotamobius pallipes,2,l_SOL31,0.00013953613477448105,Soil
+Austropotamobius pallipes,2,l_SOL32,4.957395568131605e-05,Soil
+Austropotamobius pallipes,2,l_SOL33,0.014558534511721012,Soil
+Austropotamobius pallipes,2,l_SOL34,0.025130946527349533,Soil
+Austropotamobius pallipes,2,l_SOL35,0.028365378671392355,Soil
+Austropotamobius pallipes,2,l_SOL36,9.232948279147229e-05,Soil
+Austropotamobius pallipes,2,l_SOL37,0.01338019361840622,Soil
+Austropotamobius pallipes,2,l_SOL38,0.002956016673010535,Soil
+Austropotamobius pallipes,2,l_SOL39,0.008510275986192362,Soil
+Austropotamobius pallipes,2,l_SOL4,0.0003480638303899398,Soil
+Austropotamobius pallipes,2,l_SOL40,0.00044122014171183116,Soil
+Austropotamobius pallipes,2,l_SOL41,0.0001331943382474571,Soil
+Austropotamobius pallipes,2,l_SOL42,0.00012050160339937012,Soil
+Austropotamobius pallipes,2,l_SOL43,0.0001505768354578487,Soil
+Austropotamobius pallipes,2,l_SOL44,0.00010796092517245011,Soil
+Austropotamobius pallipes,2,l_SOL45,5.04197619719954e-05,Soil
+Austropotamobius pallipes,2,l_SOL46,3.0975435981929806e-05,Soil
+Austropotamobius pallipes,2,l_SOL47,1.1240163011719792e-05,Soil
+Austropotamobius pallipes,2,l_SOL48,2.681027872478095e-05,Soil
+Austropotamobius pallipes,2,l_SOL5,7.822213003543738e-05,Soil
+Austropotamobius pallipes,2,l_SOL53,8.771227822654692e-05,Soil
+Austropotamobius pallipes,2,l_SOL54,7.601908855023293e-05,Soil
+Austropotamobius pallipes,2,l_SOL55,0.0003561806588306965,Soil
+Austropotamobius pallipes,2,l_SOL56,0.0004196534895499215,Soil
+Austropotamobius pallipes,2,l_SOL57,0.0008279300110854176,Soil
+Austropotamobius pallipes,2,l_SOL58,0.0005514609859721502,Soil
+Austropotamobius pallipes,2,l_SOL59,0.002550011333588683,Soil
+Austropotamobius pallipes,2,l_SOL6,5.164013679962655e-05,Soil
+Austropotamobius pallipes,2,l_SOL60,0.00019107998566137343,Soil
+Austropotamobius pallipes,2,l_SOL7,0.0001540429774749155,Soil
+Austropotamobius pallipes,2,l_SOL8,8.024612683932817e-05,Soil
+Austropotamobius pallipes,2,l_SOL9,0.0002200202832664523,Soil
+Austropotamobius pallipes,2,l_TOP1,0.00017190679253342982,Topography
+Austropotamobius pallipes,2,l_TOP10,0.0030139186902604985,Topography
+Austropotamobius pallipes,2,l_TOP101,0.015466372189547863,Topography
+Austropotamobius pallipes,2,l_TOP102,0.045111609250516126,Topography
+Austropotamobius pallipes,2,l_TOP103,0.00011850484069045691,Topography
+Austropotamobius pallipes,2,l_TOP104,0.0014080829144129487,Topography
+Austropotamobius pallipes,2,l_TOP105,0.00017503902310112484,Topography
+Austropotamobius pallipes,2,l_TOP106,3.055260202239504e-05,Topography
+Austropotamobius pallipes,2,l_TOP107,0.00014821051270950755,Topography
+Austropotamobius pallipes,2,l_TOP108,0.00031848042039960407,Topography
+Austropotamobius pallipes,2,l_TOP109,0.009247032342560354,Topography
+Austropotamobius pallipes,2,l_TOP11,0.0027231130492520327,Topography
+Austropotamobius pallipes,2,l_TOP111,9.294571379574525e-05,Topography
+Austropotamobius pallipes,2,l_TOP112,0.00014405655980459238,Topography
+Austropotamobius pallipes,2,l_TOP116,0.03308882637154991,Topography
+Austropotamobius pallipes,2,l_TOP118,0.00040165906509807923,Topography
+Austropotamobius pallipes,2,l_TOP12,0.0023097702889508147,Topography
+Austropotamobius pallipes,2,l_TOP125,0.00017832398495887583,Topography
+Austropotamobius pallipes,2,l_TOP126,0.00023521890573800005,Topography
+Austropotamobius pallipes,2,l_TOP127,3.427520848666836e-05,Topography
+Austropotamobius pallipes,2,l_TOP128,0.0010099106355569377,Topography
+Austropotamobius pallipes,2,l_TOP13,0.00010298171120048085,Topography
+Austropotamobius pallipes,2,l_TOP132,0.0002995236206194756,Topography
+Austropotamobius pallipes,2,l_TOP133,4.549363803674546e-05,Topography
+Austropotamobius pallipes,2,l_TOP134,0.00043523817423257396,Topography
+Austropotamobius pallipes,2,l_TOP135,0.0007523650523498004,Topography
+Austropotamobius pallipes,2,l_TOP136,0.000454806314740067,Topography
+Austropotamobius pallipes,2,l_TOP137,0.0006768219233605918,Topography
+Austropotamobius pallipes,2,l_TOP138,0.0003550020647239778,Topography
+Austropotamobius pallipes,2,l_TOP139,0.0015887401871488042,Topography
+Austropotamobius pallipes,2,l_TOP14,0.00044422018708603194,Topography
+Austropotamobius pallipes,2,l_TOP140,0.0005050542892247532,Topography
+Austropotamobius pallipes,2,l_TOP141,0.00018280017738292942,Topography
+Austropotamobius pallipes,2,l_TOP142,0.0014989011572355776,Topography
+Austropotamobius pallipes,2,l_TOP143,0.0005156472019417907,Topography
+Austropotamobius pallipes,2,l_TOP144,0.0004327344256602411,Topography
+Austropotamobius pallipes,2,l_TOP16,0.0007155379132861938,Topography
+Austropotamobius pallipes,2,l_TOP18,3.719907504924547e-05,Topography
+Austropotamobius pallipes,2,l_TOP19,0.00010874333813223322,Topography
+Austropotamobius pallipes,2,l_TOP2,0.00029720099752452605,Topography
+Austropotamobius pallipes,2,l_TOP20,3.610049419379234e-05,Topography
+Austropotamobius pallipes,2,l_TOP22,0.00036741896889830273,Topography
+Austropotamobius pallipes,2,l_TOP23,0.0005092401202895805,Topography
+Austropotamobius pallipes,2,l_TOP26,8.888955905451656e-05,Topography
+Austropotamobius pallipes,2,l_TOP27,8.788538179795072e-05,Topography
+Austropotamobius pallipes,2,l_TOP28,9.413176708025321e-05,Topography
+Austropotamobius pallipes,2,l_TOP32,0.00018791132546439526,Topography
+Austropotamobius pallipes,2,l_TOP38,0.0001298305280263215,Topography
+Austropotamobius pallipes,2,l_TOP39,9.706808855238857e-05,Topography
+Austropotamobius pallipes,2,l_TOP4,0.0007627480362172629,Topography
+Austropotamobius pallipes,2,l_TOP40,0.0001350040985773102,Topography
+Austropotamobius pallipes,2,l_TOP41,0.0,Topography
+Austropotamobius pallipes,2,l_TOP42,0.000580223458864485,Topography
+Austropotamobius pallipes,2,l_TOP43,0.0018216478180911888,Topography
+Austropotamobius pallipes,2,l_TOP44,0.0006663841442180764,Topography
 Austropotamobius pallipes,2,l_TOP45,0.0,Topography
-Austropotamobius pallipes,2,l_TOP46,0.0006247651915641471,Topography
-Austropotamobius pallipes,2,l_TOP47,0.0008565543121819392,Topography
-Austropotamobius pallipes,2,l_TOP48,0.001570849850744359,Topography
-Austropotamobius pallipes,2,l_TOP49,0.0012108588343710137,Topography
-Austropotamobius pallipes,2,l_TOP50,0.0002872658247007614,Topography
-Austropotamobius pallipes,2,l_TOP51,0.0007391689943126241,Topography
-Austropotamobius pallipes,2,l_TOP52,0.0012455177615748531,Topography
-Austropotamobius pallipes,2,l_TOP56,0.002872844034847569,Topography
-Austropotamobius pallipes,2,l_TOP59,0.004273554066426829,Topography
-Austropotamobius pallipes,2,l_TOP6,0.0002934362342855773,Topography
-Austropotamobius pallipes,2,l_TOP61,0.0005473200040643401,Topography
-Austropotamobius pallipes,2,l_TOP62,0.002992387196752614,Topography
-Austropotamobius pallipes,2,l_TOP63,0.00149236731287042,Topography
-Austropotamobius pallipes,2,l_TOP64,0.0001185364042442015,Topography
-Austropotamobius pallipes,2,l_TOP65,0.00018717349132283951,Topography
-Austropotamobius pallipes,2,l_TOP66,0.0018334555757860901,Topography
-Austropotamobius pallipes,2,l_TOP67,0.0013611264224275654,Topography
-Austropotamobius pallipes,2,l_TOP68,0.00014772143299687457,Topography
-Austropotamobius pallipes,2,l_TOP69,0.00016614911117261927,Topography
-Austropotamobius pallipes,2,l_TOP7,0.0012088996806687894,Topography
-Austropotamobius pallipes,2,l_TOP70,0.00042351786075512277,Topography
-Austropotamobius pallipes,2,l_TOP71,0.00221286561641068,Topography
-Austropotamobius pallipes,2,l_TOP72,0.00026389987058593445,Topography
-Austropotamobius pallipes,2,l_TOP73,0.00023995486344690413,Topography
-Austropotamobius pallipes,2,l_TOP74,0.0005695019334508557,Topography
-Austropotamobius pallipes,2,l_TOP75,0.004756501804233869,Topography
-Austropotamobius pallipes,2,l_TOP76,0.00014850370416880757,Topography
-Austropotamobius pallipes,2,l_TOP83,0.0013059279851309476,Topography
-Austropotamobius pallipes,2,l_TOP85,9.899553704399097e-05,Topography
-Austropotamobius pallipes,2,l_TOP86,0.0006101005302904533,Topography
-Austropotamobius pallipes,2,l_TOP87,0.005129559243604609,Topography
-Austropotamobius pallipes,2,l_TOP88,0.0009859339137943597,Topography
-Austropotamobius pallipes,2,l_TOP89,5.4352834314386076e-05,Topography
-Austropotamobius pallipes,2,l_TOP9,1.6207170499495209e-06,Topography
-Austropotamobius pallipes,2,l_TOP90,0.0008428951885234194,Topography
-Austropotamobius pallipes,2,l_TOP91,0.0003365800463394237,Topography
-Austropotamobius pallipes,2,l_TOP92,0.0013366832199022856,Topography
-Austropotamobius pallipes,2,l_TOP93,0.0036254324018046716,Topography
-Austropotamobius pallipes,2,l_TOP97,0.002546812245181901,Topography
-Austropotamobius pallipes,2,u_CLI11,0.0002658133870187639,Climate
-Austropotamobius pallipes,2,u_CLI15,0.01664465945228328,Climate
-Austropotamobius pallipes,2,u_CLI19,0.011675447292468786,Climate
-Austropotamobius pallipes,2,u_CLI23,0.003145752630398869,Climate
-Austropotamobius pallipes,2,u_CLI27,0.026675954109411,Climate
-Austropotamobius pallipes,2,u_CLI3,0.000846574982929162,Climate
-Austropotamobius pallipes,2,u_CLI31,0.0001029891659234172,Climate
-Austropotamobius pallipes,2,u_CLI35,0.0019349051678565668,Climate
-Austropotamobius pallipes,2,u_CLI39,0.014741977140989135,Climate
-Austropotamobius pallipes,2,u_CLI43,0.000805881342520936,Climate
-Austropotamobius pallipes,2,u_CLI47,0.000382892122575236,Climate
-Austropotamobius pallipes,2,u_CLI55,0.00042815719165709127,Climate
-Austropotamobius pallipes,2,u_CLI59,0.00026550165519154546,Climate
-Austropotamobius pallipes,2,u_CLI63,0.0006236415397321069,Climate
-Austropotamobius pallipes,2,u_CLI67,0.00026955935625769267,Climate
-Austropotamobius pallipes,2,u_CLI7,0.014550281066950718,Climate
-Austropotamobius pallipes,2,u_CLI71,0.00045498493522380353,Climate
-Austropotamobius pallipes,2,u_CLI75,0.0005025929102326374,Climate
-Austropotamobius pallipes,2,u_LAC1,0.00017564719051259221,Land Cover
-Austropotamobius pallipes,2,u_LAC10,0.00014230849411765438,Land Cover
-Austropotamobius pallipes,2,u_LAC11,1.5011100050982443e-05,Land Cover
-Austropotamobius pallipes,2,u_LAC12,2.6901881221761996e-05,Land Cover
-Austropotamobius pallipes,2,u_LAC13,0.0001975270370565652,Land Cover
-Austropotamobius pallipes,2,u_LAC15,1.942928686633937e-05,Land Cover
-Austropotamobius pallipes,2,u_LAC18,0.002344890641475233,Land Cover
-Austropotamobius pallipes,2,u_LAC19,8.298433860204487e-05,Land Cover
-Austropotamobius pallipes,2,u_LAC2,9.893138482795077e-06,Land Cover
-Austropotamobius pallipes,2,u_LAC20,5.5134069826914004e-05,Land Cover
-Austropotamobius pallipes,2,u_LAC21,0.00027366216054008723,Land Cover
-Austropotamobius pallipes,2,u_LAC22,0.0,Land Cover
-Austropotamobius pallipes,2,u_LAC3,0.00015830655990439624,Land Cover
-Austropotamobius pallipes,2,u_LAC4,7.607742963875996e-05,Land Cover
-Austropotamobius pallipes,2,u_LAC6,0.0005321133933503858,Land Cover
-Austropotamobius pallipes,2,u_LAC7,8.899744263852184e-05,Land Cover
-Austropotamobius pallipes,2,u_LAC8,0.00013515850508074952,Land Cover
-Austropotamobius pallipes,2,u_LAC9,0.0007548927674288911,Land Cover
-Austropotamobius pallipes,2,u_SOL11,0.0002264008451503287,Soil
-Austropotamobius pallipes,2,u_SOL15,0.00044767521664650626,Soil
-Austropotamobius pallipes,2,u_SOL19,0.0006895661216121808,Soil
-Austropotamobius pallipes,2,u_SOL23,0.00038358189350504293,Soil
-Austropotamobius pallipes,2,u_SOL27,0.008391304386095075,Soil
-Austropotamobius pallipes,2,u_SOL3,0.0039226435882632,Soil
-Austropotamobius pallipes,2,u_SOL31,0.00017546915963458914,Soil
-Austropotamobius pallipes,2,u_SOL35,0.008880225272437994,Soil
-Austropotamobius pallipes,2,u_SOL39,0.008087494603201852,Soil
-Austropotamobius pallipes,2,u_SOL43,8.198039362806054e-05,Soil
-Austropotamobius pallipes,2,u_SOL47,7.849641586060022e-05,Soil
-Austropotamobius pallipes,2,u_SOL55,4.7707827986218544e-05,Soil
-Austropotamobius pallipes,2,u_SOL59,0.0013633292339180105,Soil
-Austropotamobius pallipes,2,u_SOL7,7.5735284320859e-05,Soil
-Austropotamobius pallipes,2,u_TOP103,0.0002979541083852783,Topography
-Austropotamobius pallipes,2,u_TOP110,4.7031501703144785e-05,Topography
-Austropotamobius pallipes,2,u_TOP112,7.436609674582354e-05,Topography
-Austropotamobius pallipes,2,u_TOP113,0.0001195246731139086,Topography
-Austropotamobius pallipes,2,u_TOP126,6.133963690394783e-05,Topography
-Austropotamobius pallipes,2,u_TOP135,5.506732583634283e-05,Topography
-Austropotamobius pallipes,2,u_TOP139,0.0002968020593310599,Topography
-Austropotamobius pallipes,2,u_TOP143,0.0009792561837322741,Topography
-Austropotamobius pallipes,2,u_TOP15,0.00017418801506268857,Topography
-Austropotamobius pallipes,2,u_TOP19,0.00013141043881581983,Topography
-Austropotamobius pallipes,2,u_TOP23,0.000241249307019277,Topography
-Austropotamobius pallipes,2,u_TOP27,2.8118590871208143e-05,Topography
-Austropotamobius pallipes,2,u_TOP31,0.0011948920786789441,Topography
-Austropotamobius pallipes,2,u_TOP35,6.950926546045512e-05,Topography
-Austropotamobius pallipes,2,u_TOP39,7.01014080709411e-05,Topography
-Austropotamobius pallipes,2,u_TOP43,0.0003065056244242329,Topography
-Austropotamobius pallipes,2,u_TOP47,0.0001746545833951635,Topography
-Austropotamobius pallipes,2,u_TOP51,0.00017053571339922157,Topography
-Austropotamobius pallipes,2,u_TOP55,0.004365832370298975,Topography
-Austropotamobius pallipes,2,u_TOP59,0.0007095523036096011,Topography
-Austropotamobius pallipes,2,u_TOP67,0.00037609866690592236,Topography
-Austropotamobius pallipes,2,u_TOP7,0.0005391615523601833,Topography
-Austropotamobius pallipes,2,u_TOP79,0.00038174984409733307,Topography
-Austropotamobius pallipes,2,u_TOP83,0.00012397075698888007,Topography
-Austropotamobius pallipes,3,l_CLI1,0.00862642917669856,Climate
-Austropotamobius pallipes,3,l_CLI10,0.0035378082589632804,Climate
-Austropotamobius pallipes,3,l_CLI12,7.127785198124416e-05,Climate
-Austropotamobius pallipes,3,l_CLI13,0.06255894241318685,Climate
-Austropotamobius pallipes,3,l_CLI16,0.0005392819847873013,Climate
-Austropotamobius pallipes,3,l_CLI17,0.061958094953457554,Climate
-Austropotamobius pallipes,3,l_CLI2,0.008111645120048229,Climate
-Austropotamobius pallipes,3,l_CLI22,0.012351715688990097,Climate
-Austropotamobius pallipes,3,l_CLI24,0.00028912123415819477,Climate
-Austropotamobius pallipes,3,l_CLI25,0.08065870017647493,Climate
-Austropotamobius pallipes,3,l_CLI28,0.00022448686128177553,Climate
-Austropotamobius pallipes,3,l_CLI30,0.0003400022063615369,Climate
-Austropotamobius pallipes,3,l_CLI32,0.00010796126798237975,Climate
-Austropotamobius pallipes,3,l_CLI33,0.002192842471979038,Climate
-Austropotamobius pallipes,3,l_CLI36,0.0002840947711813256,Climate
-Austropotamobius pallipes,3,l_CLI39,0.05613883915162781,Climate
-Austropotamobius pallipes,3,l_CLI42,0.004486199622882175,Climate
-Austropotamobius pallipes,3,l_CLI45,0.0018232519251653331,Climate
-Austropotamobius pallipes,3,l_CLI5,0.09116513851193342,Climate
-Austropotamobius pallipes,3,l_CLI53,0.0020978121746466887,Climate
-Austropotamobius pallipes,3,l_CLI56,0.000134013936657349,Climate
-Austropotamobius pallipes,3,l_CLI57,0.0007338591515025483,Climate
-Austropotamobius pallipes,3,l_CLI60,0.0001455428877222569,Climate
-Austropotamobius pallipes,3,l_CLI61,0.001052253264097853,Climate
-Austropotamobius pallipes,3,l_CLI65,0.0021792499077984803,Climate
-Austropotamobius pallipes,3,l_CLI69,0.0026093676967617087,Climate
-Austropotamobius pallipes,3,l_CLI72,6.421185561067545e-05,Climate
-Austropotamobius pallipes,3,l_CLI73,0.0004161657697414901,Climate
-Austropotamobius pallipes,3,l_CLI76,8.982886511887367e-05,Climate
-Austropotamobius pallipes,3,l_CLI8,0.001653730810254572,Climate
-Austropotamobius pallipes,3,l_LAC1,5.118626193359695e-05,Land Cover
-Austropotamobius pallipes,3,l_LAC10,9.450766690086652e-05,Land Cover
-Austropotamobius pallipes,3,l_LAC11,2.3586972750814914e-05,Land Cover
-Austropotamobius pallipes,3,l_LAC12,0.0,Land Cover
-Austropotamobius pallipes,3,l_LAC13,0.00021303077483823766,Land Cover
+Austropotamobius pallipes,2,l_TOP46,0.0009800521227280006,Topography
+Austropotamobius pallipes,2,l_TOP47,0.0008740423518671858,Topography
+Austropotamobius pallipes,2,l_TOP48,0.0011310062720774124,Topography
+Austropotamobius pallipes,2,l_TOP49,0.0004064852188228405,Topography
+Austropotamobius pallipes,2,l_TOP50,0.0005097163892748466,Topography
+Austropotamobius pallipes,2,l_TOP51,0.0002782411727776043,Topography
+Austropotamobius pallipes,2,l_TOP52,0.0007682418151846995,Topography
+Austropotamobius pallipes,2,l_TOP56,0.0028191738538154284,Topography
+Austropotamobius pallipes,2,l_TOP59,0.004598880258135591,Topography
+Austropotamobius pallipes,2,l_TOP6,6.440726310772438e-05,Topography
+Austropotamobius pallipes,2,l_TOP61,0.0018300971208110135,Topography
+Austropotamobius pallipes,2,l_TOP62,0.0025445882004488333,Topography
+Austropotamobius pallipes,2,l_TOP63,0.002590812771523119,Topography
+Austropotamobius pallipes,2,l_TOP64,0.00028577230042860474,Topography
+Austropotamobius pallipes,2,l_TOP65,0.00016242110120541484,Topography
+Austropotamobius pallipes,2,l_TOP66,0.004004377378599302,Topography
+Austropotamobius pallipes,2,l_TOP67,0.001537907006444171,Topography
+Austropotamobius pallipes,2,l_TOP68,0.0009120789484928656,Topography
+Austropotamobius pallipes,2,l_TOP69,0.0014088850669471706,Topography
+Austropotamobius pallipes,2,l_TOP7,0.0010305869015167024,Topography
+Austropotamobius pallipes,2,l_TOP70,0.001494385406692207,Topography
+Austropotamobius pallipes,2,l_TOP71,0.006482145474659183,Topography
+Austropotamobius pallipes,2,l_TOP72,0.0003167131046060847,Topography
+Austropotamobius pallipes,2,l_TOP73,0.0005494460423889641,Topography
+Austropotamobius pallipes,2,l_TOP74,0.0013291654637712662,Topography
+Austropotamobius pallipes,2,l_TOP75,0.007275008606890044,Topography
+Austropotamobius pallipes,2,l_TOP76,0.00048535114867094233,Topography
+Austropotamobius pallipes,2,l_TOP83,0.00035597516089277883,Topography
+Austropotamobius pallipes,2,l_TOP85,0.0006028217006818009,Topography
+Austropotamobius pallipes,2,l_TOP86,0.003084695302001425,Topography
+Austropotamobius pallipes,2,l_TOP87,0.0052297693425343425,Topography
+Austropotamobius pallipes,2,l_TOP88,0.0006952593879037297,Topography
+Austropotamobius pallipes,2,l_TOP89,0.00013580198847434687,Topography
+Austropotamobius pallipes,2,l_TOP9,0.00010802935340740357,Topography
+Austropotamobius pallipes,2,l_TOP90,0.0011446564593710685,Topography
+Austropotamobius pallipes,2,l_TOP91,0.00582513939539777,Topography
+Austropotamobius pallipes,2,l_TOP92,0.0041836539692831605,Topography
+Austropotamobius pallipes,2,l_TOP93,0.00158502736139837,Topography
+Austropotamobius pallipes,2,l_TOP97,0.0014016307380887362,Topography
+Austropotamobius pallipes,2,u_CLI11,0.00031386453994675464,Climate
+Austropotamobius pallipes,2,u_CLI15,0.01485995417358586,Climate
+Austropotamobius pallipes,2,u_CLI19,0.01745779959274933,Climate
+Austropotamobius pallipes,2,u_CLI23,0.00355267033198103,Climate
+Austropotamobius pallipes,2,u_CLI27,0.029097939198568127,Climate
+Austropotamobius pallipes,2,u_CLI3,0.0018347988511115008,Climate
+Austropotamobius pallipes,2,u_CLI31,0.0003096860657695582,Climate
+Austropotamobius pallipes,2,u_CLI35,0.0021147499965598693,Climate
+Austropotamobius pallipes,2,u_CLI39,0.0067708972951943235,Climate
+Austropotamobius pallipes,2,u_CLI43,0.0017900508377638224,Climate
+Austropotamobius pallipes,2,u_CLI47,0.00037267568218563176,Climate
+Austropotamobius pallipes,2,u_CLI55,0.00016453132610989556,Climate
+Austropotamobius pallipes,2,u_CLI59,0.000334280890361736,Climate
+Austropotamobius pallipes,2,u_CLI63,0.0003395282695604672,Climate
+Austropotamobius pallipes,2,u_CLI67,0.00013124022970091237,Climate
+Austropotamobius pallipes,2,u_CLI7,0.020197476247534277,Climate
+Austropotamobius pallipes,2,u_CLI71,0.0005081297430884028,Climate
+Austropotamobius pallipes,2,u_CLI75,0.00013950623084132318,Climate
+Austropotamobius pallipes,2,u_LAC1,4.278673172178601e-05,Land Cover
+Austropotamobius pallipes,2,u_LAC10,0.00011449811505439654,Land Cover
+Austropotamobius pallipes,2,u_LAC11,1.3799008857433134e-05,Land Cover
+Austropotamobius pallipes,2,u_LAC12,3.3141379899650456e-06,Land Cover
+Austropotamobius pallipes,2,u_LAC13,0.0001285635897591354,Land Cover
+Austropotamobius pallipes,2,u_LAC15,3.0603887759110737e-06,Land Cover
+Austropotamobius pallipes,2,u_LAC18,0.00020324704378726414,Land Cover
+Austropotamobius pallipes,2,u_LAC19,0.000227476219876477,Land Cover
+Austropotamobius pallipes,2,u_LAC20,0.0,Land Cover
+Austropotamobius pallipes,2,u_LAC21,0.00021453225058837934,Land Cover
+Austropotamobius pallipes,2,u_LAC22,3.2049071347735412e-06,Land Cover
+Austropotamobius pallipes,2,u_LAC3,8.683067385635674e-05,Land Cover
+Austropotamobius pallipes,2,u_LAC4,0.00021859354259719165,Land Cover
+Austropotamobius pallipes,2,u_LAC6,0.000337251122287905,Land Cover
+Austropotamobius pallipes,2,u_LAC7,6.985965638034131e-05,Land Cover
+Austropotamobius pallipes,2,u_LAC8,4.044986079031229e-05,Land Cover
+Austropotamobius pallipes,2,u_LAC9,0.0005232875559811575,Land Cover
+Austropotamobius pallipes,2,u_SOL11,2.2150025635632817e-05,Soil
+Austropotamobius pallipes,2,u_SOL15,0.00032210252104674953,Soil
+Austropotamobius pallipes,2,u_SOL19,0.0008363997707612814,Soil
+Austropotamobius pallipes,2,u_SOL23,0.0002871671448728187,Soil
+Austropotamobius pallipes,2,u_SOL27,0.0045346483098018045,Soil
+Austropotamobius pallipes,2,u_SOL3,0.0064249131646116515,Soil
+Austropotamobius pallipes,2,u_SOL31,7.505013687852903e-05,Soil
+Austropotamobius pallipes,2,u_SOL35,0.005701596202473285,Soil
+Austropotamobius pallipes,2,u_SOL39,0.0022902598410842337,Soil
+Austropotamobius pallipes,2,u_SOL43,2.0050243772715514e-05,Soil
+Austropotamobius pallipes,2,u_SOL47,2.2512202404469464e-05,Soil
+Austropotamobius pallipes,2,u_SOL55,7.124197581321623e-06,Soil
+Austropotamobius pallipes,2,u_SOL59,0.0024741935849440055,Soil
+Austropotamobius pallipes,2,u_SOL7,0.00013230253948671484,Soil
+Austropotamobius pallipes,2,u_TOP103,0.0002697412295539865,Topography
+Austropotamobius pallipes,2,u_TOP110,3.850484085391639e-05,Topography
+Austropotamobius pallipes,2,u_TOP112,0.00014462774049713278,Topography
+Austropotamobius pallipes,2,u_TOP113,0.00014311594667705579,Topography
+Austropotamobius pallipes,2,u_TOP114,0.0010519141393978818,Topography
+Austropotamobius pallipes,2,u_TOP126,0.00019591376443520224,Topography
+Austropotamobius pallipes,2,u_TOP135,0.00017995458844066023,Topography
+Austropotamobius pallipes,2,u_TOP139,0.0004737630631729997,Topography
+Austropotamobius pallipes,2,u_TOP143,0.000549436506977518,Topography
+Austropotamobius pallipes,2,u_TOP15,0.0010426716918066207,Topography
+Austropotamobius pallipes,2,u_TOP19,5.1521402867378214e-05,Topography
+Austropotamobius pallipes,2,u_TOP23,8.588835084270153e-06,Topography
+Austropotamobius pallipes,2,u_TOP27,3.434097204104892e-05,Topography
+Austropotamobius pallipes,2,u_TOP35,0.00014695962491923084,Topography
+Austropotamobius pallipes,2,u_TOP39,7.667366797605536e-05,Topography
+Austropotamobius pallipes,2,u_TOP43,0.00016266300374657427,Topography
+Austropotamobius pallipes,2,u_TOP47,0.0001468257177225162,Topography
+Austropotamobius pallipes,2,u_TOP51,7.06202968026288e-05,Topography
+Austropotamobius pallipes,2,u_TOP55,0.008408082967927308,Topography
+Austropotamobius pallipes,2,u_TOP59,0.0003024187530877658,Topography
+Austropotamobius pallipes,2,u_TOP67,0.0005691813529805465,Topography
+Austropotamobius pallipes,2,u_TOP7,0.0003257090253770939,Topography
+Austropotamobius pallipes,2,u_TOP79,0.0004765174011032112,Topography
+Austropotamobius pallipes,2,u_TOP83,0.0003088117895836275,Topography
+Austropotamobius pallipes,3,l_CLI1,0.0029921057993106846,Climate
+Austropotamobius pallipes,3,l_CLI10,0.0029226249795860186,Climate
+Austropotamobius pallipes,3,l_CLI12,4.4913863561056114e-05,Climate
+Austropotamobius pallipes,3,l_CLI13,0.06665230509432386,Climate
+Austropotamobius pallipes,3,l_CLI16,0.0008889688442596586,Climate
+Austropotamobius pallipes,3,l_CLI17,0.05550438088634627,Climate
+Austropotamobius pallipes,3,l_CLI2,0.008602777050853123,Climate
+Austropotamobius pallipes,3,l_CLI22,0.026177807589832083,Climate
+Austropotamobius pallipes,3,l_CLI24,0.00021660601097555043,Climate
+Austropotamobius pallipes,3,l_CLI25,0.06908139835181697,Climate
+Austropotamobius pallipes,3,l_CLI28,0.0003182444497226816,Climate
+Austropotamobius pallipes,3,l_CLI30,0.0002803012314688348,Climate
+Austropotamobius pallipes,3,l_CLI32,0.00017054306203586315,Climate
+Austropotamobius pallipes,3,l_CLI33,0.0030640721571145793,Climate
+Austropotamobius pallipes,3,l_CLI36,0.000232675609515121,Climate
+Austropotamobius pallipes,3,l_CLI39,0.045713085439978325,Climate
+Austropotamobius pallipes,3,l_CLI42,0.006213528653335692,Climate
+Austropotamobius pallipes,3,l_CLI45,0.0013212041220592575,Climate
+Austropotamobius pallipes,3,l_CLI5,0.07772151800572773,Climate
+Austropotamobius pallipes,3,l_CLI53,0.0016113799122272085,Climate
+Austropotamobius pallipes,3,l_CLI56,0.00021887666859414826,Climate
+Austropotamobius pallipes,3,l_CLI57,0.0006636342021073719,Climate
+Austropotamobius pallipes,3,l_CLI60,0.0001446274003882886,Climate
+Austropotamobius pallipes,3,l_CLI61,0.0010902964560154914,Climate
+Austropotamobius pallipes,3,l_CLI65,0.002371993880897349,Climate
+Austropotamobius pallipes,3,l_CLI69,0.001996050540776822,Climate
+Austropotamobius pallipes,3,l_CLI72,0.0001923787395066788,Climate
+Austropotamobius pallipes,3,l_CLI73,0.0004383608535386226,Climate
+Austropotamobius pallipes,3,l_CLI76,9.389023116283444e-05,Climate
+Austropotamobius pallipes,3,l_CLI8,0.002160157228347643,Climate
+Austropotamobius pallipes,3,l_LAC1,6.375163615004904e-05,Land Cover
+Austropotamobius pallipes,3,l_LAC10,6.660870530161279e-05,Land Cover
+Austropotamobius pallipes,3,l_LAC11,1.638488094441766e-05,Land Cover
+Austropotamobius pallipes,3,l_LAC12,6.355222046958223e-06,Land Cover
+Austropotamobius pallipes,3,l_LAC13,0.00020088626395004555,Land Cover
 Austropotamobius pallipes,3,l_LAC15,0.0,Land Cover
 Austropotamobius pallipes,3,l_LAC18,0.0,Land Cover
-Austropotamobius pallipes,3,l_LAC19,0.0008377114607253279,Land Cover
+Austropotamobius pallipes,3,l_LAC19,0.0003726142405479229,Land Cover
 Austropotamobius pallipes,3,l_LAC20,0.0,Land Cover
-Austropotamobius pallipes,3,l_LAC21,9.727981238446001e-05,Land Cover
-Austropotamobius pallipes,3,l_LAC3,4.597913399675926e-05,Land Cover
+Austropotamobius pallipes,3,l_LAC21,4.9553040896538344e-05,Land Cover
+Austropotamobius pallipes,3,l_LAC3,0.0,Land Cover
 Austropotamobius pallipes,3,l_LAC4,0.0,Land Cover
-Austropotamobius pallipes,3,l_LAC5,0.0,Land Cover
-Austropotamobius pallipes,3,l_LAC6,0.0008224460582697628,Land Cover
-Austropotamobius pallipes,3,l_LAC7,6.397578398903542e-05,Land Cover
-Austropotamobius pallipes,3,l_LAC9,0.0006107995195745128,Land Cover
-Austropotamobius pallipes,3,l_SOL1,0.012333866450632001,Soil
-Austropotamobius pallipes,3,l_SOL10,4.4736664674260516e-05,Soil
-Austropotamobius pallipes,3,l_SOL11,0.00015385674313122643,Soil
-Austropotamobius pallipes,3,l_SOL12,0.0001309623293687438,Soil
-Austropotamobius pallipes,3,l_SOL13,0.0017979342112784292,Soil
-Austropotamobius pallipes,3,l_SOL14,0.0004886809768133146,Soil
-Austropotamobius pallipes,3,l_SOL15,0.0006165169953415633,Soil
-Austropotamobius pallipes,3,l_SOL16,0.00014055499324447518,Soil
-Austropotamobius pallipes,3,l_SOL17,0.0018557839769673605,Soil
-Austropotamobius pallipes,3,l_SOL18,0.001902243627571607,Soil
-Austropotamobius pallipes,3,l_SOL19,0.0014415339694738606,Soil
-Austropotamobius pallipes,3,l_SOL2,0.022551139767242344,Soil
-Austropotamobius pallipes,3,l_SOL20,0.00013729969569412968,Soil
-Austropotamobius pallipes,3,l_SOL21,0.0007913783951372689,Soil
-Austropotamobius pallipes,3,l_SOL22,0.00044791814614420167,Soil
-Austropotamobius pallipes,3,l_SOL23,0.0003173912713882155,Soil
-Austropotamobius pallipes,3,l_SOL24,0.00018466920182715348,Soil
-Austropotamobius pallipes,3,l_SOL25,0.01678283463224178,Soil
-Austropotamobius pallipes,3,l_SOL26,0.039535221516974244,Soil
-Austropotamobius pallipes,3,l_SOL27,0.032599209619182515,Soil
-Austropotamobius pallipes,3,l_SOL28,0.00013514277140329035,Soil
-Austropotamobius pallipes,3,l_SOL29,0.0003327086066805284,Soil
-Austropotamobius pallipes,3,l_SOL3,0.029461069389359502,Soil
-Austropotamobius pallipes,3,l_SOL30,0.00020175437395119632,Soil
-Austropotamobius pallipes,3,l_SOL31,0.0002930539430121279,Soil
-Austropotamobius pallipes,3,l_SOL32,8.277897620848833e-05,Soil
-Austropotamobius pallipes,3,l_SOL33,0.01433766009325928,Soil
-Austropotamobius pallipes,3,l_SOL34,0.01454832510168762,Soil
-Austropotamobius pallipes,3,l_SOL35,0.032182161534070546,Soil
-Austropotamobius pallipes,3,l_SOL36,0.00018911847275413808,Soil
-Austropotamobius pallipes,3,l_SOL37,0.008509287976157355,Soil
-Austropotamobius pallipes,3,l_SOL38,0.005478834970015481,Soil
-Austropotamobius pallipes,3,l_SOL39,0.009558019404867033,Soil
-Austropotamobius pallipes,3,l_SOL4,0.0003468092763820787,Soil
-Austropotamobius pallipes,3,l_SOL40,0.00024482151246149565,Soil
-Austropotamobius pallipes,3,l_SOL41,0.00033607796159279893,Soil
-Austropotamobius pallipes,3,l_SOL42,0.00034015208137564253,Soil
-Austropotamobius pallipes,3,l_SOL43,0.00032762586541078596,Soil
-Austropotamobius pallipes,3,l_SOL44,0.00017346973422917628,Soil
-Austropotamobius pallipes,3,l_SOL45,9.566869763294736e-05,Soil
-Austropotamobius pallipes,3,l_SOL46,1.8634866074687842e-05,Soil
-Austropotamobius pallipes,3,l_SOL47,0.00011243340066839173,Soil
-Austropotamobius pallipes,3,l_SOL48,6.029872246273078e-05,Soil
-Austropotamobius pallipes,3,l_SOL5,0.00014171702340619733,Soil
-Austropotamobius pallipes,3,l_SOL53,0.0004453534211859688,Soil
-Austropotamobius pallipes,3,l_SOL54,4.222244646672957e-05,Soil
-Austropotamobius pallipes,3,l_SOL55,0.000301616515976218,Soil
-Austropotamobius pallipes,3,l_SOL56,0.0005688719533415549,Soil
-Austropotamobius pallipes,3,l_SOL57,0.0010591475529013498,Soil
-Austropotamobius pallipes,3,l_SOL58,0.00047730348496692805,Soil
-Austropotamobius pallipes,3,l_SOL59,0.0015980469952291815,Soil
-Austropotamobius pallipes,3,l_SOL6,0.00012171719524680048,Soil
-Austropotamobius pallipes,3,l_SOL60,0.00011752618794869205,Soil
-Austropotamobius pallipes,3,l_SOL7,0.00019181413648352346,Soil
-Austropotamobius pallipes,3,l_SOL8,9.660588311248967e-05,Soil
-Austropotamobius pallipes,3,l_SOL9,0.0001899024084080179,Soil
-Austropotamobius pallipes,3,l_TOP1,8.52163746190718e-05,Topography
-Austropotamobius pallipes,3,l_TOP10,0.00131811919782127,Topography
-Austropotamobius pallipes,3,l_TOP101,0.009761975843616691,Topography
-Austropotamobius pallipes,3,l_TOP102,0.02629506749937737,Topography
-Austropotamobius pallipes,3,l_TOP103,0.00012156615509449356,Topography
-Austropotamobius pallipes,3,l_TOP104,0.0009010642968073399,Topography
-Austropotamobius pallipes,3,l_TOP105,2.144567240330061e-05,Topography
-Austropotamobius pallipes,3,l_TOP106,6.960368093756236e-05,Topography
-Austropotamobius pallipes,3,l_TOP107,0.0001242406648150445,Topography
-Austropotamobius pallipes,3,l_TOP108,0.0014448022414672908,Topography
-Austropotamobius pallipes,3,l_TOP109,0.01756016310630415,Topography
-Austropotamobius pallipes,3,l_TOP111,0.00011942918691401824,Topography
-Austropotamobius pallipes,3,l_TOP112,7.248892846967464e-05,Topography
-Austropotamobius pallipes,3,l_TOP116,0.03497785112925787,Topography
-Austropotamobius pallipes,3,l_TOP118,0.00034317784344181776,Topography
-Austropotamobius pallipes,3,l_TOP12,0.00237492004484211,Topography
-Austropotamobius pallipes,3,l_TOP125,0.0002494047531272045,Topography
-Austropotamobius pallipes,3,l_TOP126,0.0001656230328732111,Topography
-Austropotamobius pallipes,3,l_TOP127,0.00012548616972097223,Topography
-Austropotamobius pallipes,3,l_TOP128,0.001047469428461498,Topography
-Austropotamobius pallipes,3,l_TOP13,8.428032441406427e-05,Topography
-Austropotamobius pallipes,3,l_TOP132,0.0002499332508162454,Topography
-Austropotamobius pallipes,3,l_TOP133,0.00010132595755500805,Topography
-Austropotamobius pallipes,3,l_TOP134,0.0009036159418364719,Topography
-Austropotamobius pallipes,3,l_TOP135,0.000862298727996,Topography
-Austropotamobius pallipes,3,l_TOP136,0.001522533707403515,Topography
-Austropotamobius pallipes,3,l_TOP137,0.0002857987529117976,Topography
-Austropotamobius pallipes,3,l_TOP138,0.0007318591276597234,Topography
-Austropotamobius pallipes,3,l_TOP139,0.0010018727496214678,Topography
-Austropotamobius pallipes,3,l_TOP14,0.00027882026746256803,Topography
-Austropotamobius pallipes,3,l_TOP140,0.0005320447254852026,Topography
-Austropotamobius pallipes,3,l_TOP141,7.09563868048547e-05,Topography
-Austropotamobius pallipes,3,l_TOP142,0.0009872953127585487,Topography
-Austropotamobius pallipes,3,l_TOP143,0.0005516254638255803,Topography
-Austropotamobius pallipes,3,l_TOP144,0.0004703874249788848,Topography
-Austropotamobius pallipes,3,l_TOP15,0.003938059177206795,Topography
-Austropotamobius pallipes,3,l_TOP16,0.00022781401921850118,Topography
-Austropotamobius pallipes,3,l_TOP18,8.802147658867593e-05,Topography
-Austropotamobius pallipes,3,l_TOP19,0.00021807478085164776,Topography
-Austropotamobius pallipes,3,l_TOP2,0.00037227093505483164,Topography
-Austropotamobius pallipes,3,l_TOP20,4.313725837273775e-05,Topography
-Austropotamobius pallipes,3,l_TOP22,0.0008020574797505016,Topography
-Austropotamobius pallipes,3,l_TOP23,0.0003733174365009804,Topography
-Austropotamobius pallipes,3,l_TOP26,8.089967529986597e-05,Topography
-Austropotamobius pallipes,3,l_TOP27,0.00016307208574999773,Topography
-Austropotamobius pallipes,3,l_TOP28,6.68391558972644e-05,Topography
-Austropotamobius pallipes,3,l_TOP32,0.00012186249184069547,Topography
-Austropotamobius pallipes,3,l_TOP38,7.244161210639219e-05,Topography
-Austropotamobius pallipes,3,l_TOP39,4.5872156345004364e-05,Topography
-Austropotamobius pallipes,3,l_TOP4,0.0008119889739748232,Topography
-Austropotamobius pallipes,3,l_TOP40,0.00014481618970768362,Topography
+Austropotamobius pallipes,3,l_LAC6,0.00034368294991964175,Land Cover
+Austropotamobius pallipes,3,l_LAC7,3.47432861644477e-05,Land Cover
+Austropotamobius pallipes,3,l_LAC9,0.00021210469472976914,Land Cover
+Austropotamobius pallipes,3,l_SOL1,0.014061853768403876,Soil
+Austropotamobius pallipes,3,l_SOL10,0.0007622561468471199,Soil
+Austropotamobius pallipes,3,l_SOL11,0.0009687232142888154,Soil
+Austropotamobius pallipes,3,l_SOL12,4.60746381797288e-05,Soil
+Austropotamobius pallipes,3,l_SOL13,0.0013459828344381999,Soil
+Austropotamobius pallipes,3,l_SOL14,0.001810791978325495,Soil
+Austropotamobius pallipes,3,l_SOL15,0.0013560839678272206,Soil
+Austropotamobius pallipes,3,l_SOL16,6.071733262726834e-05,Soil
+Austropotamobius pallipes,3,l_SOL17,0.001221144877609689,Soil
+Austropotamobius pallipes,3,l_SOL18,0.0011564895604170627,Soil
+Austropotamobius pallipes,3,l_SOL19,0.0016684130384573004,Soil
+Austropotamobius pallipes,3,l_SOL2,0.024827404315048495,Soil
+Austropotamobius pallipes,3,l_SOL20,0.0002864262703838542,Soil
+Austropotamobius pallipes,3,l_SOL21,0.0004721959102038889,Soil
+Austropotamobius pallipes,3,l_SOL22,0.00039008884661915637,Soil
+Austropotamobius pallipes,3,l_SOL23,0.0007507787021671866,Soil
+Austropotamobius pallipes,3,l_SOL24,8.614879083942483e-05,Soil
+Austropotamobius pallipes,3,l_SOL25,0.02440694287293549,Soil
+Austropotamobius pallipes,3,l_SOL26,0.03189946635320706,Soil
+Austropotamobius pallipes,3,l_SOL27,0.03129318170184776,Soil
+Austropotamobius pallipes,3,l_SOL28,0.0001810939082438658,Soil
+Austropotamobius pallipes,3,l_SOL29,0.00028823815567962616,Soil
+Austropotamobius pallipes,3,l_SOL3,0.04438061978400039,Soil
+Austropotamobius pallipes,3,l_SOL30,0.00021231865254858548,Soil
+Austropotamobius pallipes,3,l_SOL31,0.00029197481404301417,Soil
+Austropotamobius pallipes,3,l_SOL32,6.13913376975973e-05,Soil
+Austropotamobius pallipes,3,l_SOL33,0.015489138884017428,Soil
+Austropotamobius pallipes,3,l_SOL34,0.007132060152096773,Soil
+Austropotamobius pallipes,3,l_SOL35,0.02213283300264731,Soil
+Austropotamobius pallipes,3,l_SOL36,0.00021889346410467663,Soil
+Austropotamobius pallipes,3,l_SOL37,0.01784412770523043,Soil
+Austropotamobius pallipes,3,l_SOL38,0.008019306282452213,Soil
+Austropotamobius pallipes,3,l_SOL39,0.011943600575835142,Soil
+Austropotamobius pallipes,3,l_SOL4,0.00012986724586950293,Soil
+Austropotamobius pallipes,3,l_SOL40,0.00019523494200693241,Soil
+Austropotamobius pallipes,3,l_SOL41,6.241148932379972e-05,Soil
+Austropotamobius pallipes,3,l_SOL42,0.00011164463913406881,Soil
+Austropotamobius pallipes,3,l_SOL43,0.00038879577910882405,Soil
+Austropotamobius pallipes,3,l_SOL44,0.00012754465293894615,Soil
+Austropotamobius pallipes,3,l_SOL45,0.00014979724351374944,Soil
+Austropotamobius pallipes,3,l_SOL46,1.5408617047161222e-05,Soil
+Austropotamobius pallipes,3,l_SOL47,0.00016213117536355737,Soil
+Austropotamobius pallipes,3,l_SOL48,1.6469985980051258e-05,Soil
+Austropotamobius pallipes,3,l_SOL5,0.00013348461527539138,Soil
+Austropotamobius pallipes,3,l_SOL53,0.00045013202631469023,Soil
+Austropotamobius pallipes,3,l_SOL54,1.6361313844193582e-05,Soil
+Austropotamobius pallipes,3,l_SOL55,0.00038915207228683405,Soil
+Austropotamobius pallipes,3,l_SOL56,0.0006277103966209234,Soil
+Austropotamobius pallipes,3,l_SOL57,0.0016693864539985444,Soil
+Austropotamobius pallipes,3,l_SOL58,0.0008971050493356884,Soil
+Austropotamobius pallipes,3,l_SOL59,0.001889691790441271,Soil
+Austropotamobius pallipes,3,l_SOL6,8.110459929240262e-05,Soil
+Austropotamobius pallipes,3,l_SOL60,4.0558955358929635e-05,Soil
+Austropotamobius pallipes,3,l_SOL7,0.0001532197742902677,Soil
+Austropotamobius pallipes,3,l_SOL8,3.663140470050937e-05,Soil
+Austropotamobius pallipes,3,l_SOL9,0.000242754871440588,Soil
+Austropotamobius pallipes,3,l_TOP1,0.0002634985601412391,Topography
+Austropotamobius pallipes,3,l_TOP10,0.001126728244598143,Topography
+Austropotamobius pallipes,3,l_TOP101,0.015521968109772978,Topography
+Austropotamobius pallipes,3,l_TOP102,0.04305997548919064,Topography
+Austropotamobius pallipes,3,l_TOP103,0.00010928769812664132,Topography
+Austropotamobius pallipes,3,l_TOP104,0.0012358198591877552,Topography
+Austropotamobius pallipes,3,l_TOP105,0.0002559697031781994,Topography
+Austropotamobius pallipes,3,l_TOP106,0.0005462456361512138,Topography
+Austropotamobius pallipes,3,l_TOP107,0.00014578592781023072,Topography
+Austropotamobius pallipes,3,l_TOP108,0.0004699244789454679,Topography
+Austropotamobius pallipes,3,l_TOP109,0.015903592595627097,Topography
+Austropotamobius pallipes,3,l_TOP11,0.001863138114218186,Topography
+Austropotamobius pallipes,3,l_TOP111,6.475162594180614e-05,Topography
+Austropotamobius pallipes,3,l_TOP112,6.349261047376463e-05,Topography
+Austropotamobius pallipes,3,l_TOP116,0.03496512347365509,Topography
+Austropotamobius pallipes,3,l_TOP118,0.0005091126434247902,Topography
+Austropotamobius pallipes,3,l_TOP12,0.0016159986504137775,Topography
+Austropotamobius pallipes,3,l_TOP125,0.0001381784019486436,Topography
+Austropotamobius pallipes,3,l_TOP126,0.0005305755563180302,Topography
+Austropotamobius pallipes,3,l_TOP127,6.122182758211349e-05,Topography
+Austropotamobius pallipes,3,l_TOP128,0.0006591294435872708,Topography
+Austropotamobius pallipes,3,l_TOP13,0.00012418924707023203,Topography
+Austropotamobius pallipes,3,l_TOP132,0.000268025982525453,Topography
+Austropotamobius pallipes,3,l_TOP133,7.960753807715774e-05,Topography
+Austropotamobius pallipes,3,l_TOP134,0.0007990457146622784,Topography
+Austropotamobius pallipes,3,l_TOP135,0.0014684178883218005,Topography
+Austropotamobius pallipes,3,l_TOP136,0.0010197688288323306,Topography
+Austropotamobius pallipes,3,l_TOP137,0.00011470376730144904,Topography
+Austropotamobius pallipes,3,l_TOP138,0.0004811100937658525,Topography
+Austropotamobius pallipes,3,l_TOP139,0.000686528498455318,Topography
+Austropotamobius pallipes,3,l_TOP14,0.0004511603064231943,Topography
+Austropotamobius pallipes,3,l_TOP140,0.0006961452388785266,Topography
+Austropotamobius pallipes,3,l_TOP141,0.00015607651282765269,Topography
+Austropotamobius pallipes,3,l_TOP142,0.0005672359243052208,Topography
+Austropotamobius pallipes,3,l_TOP143,0.0004973979147520071,Topography
+Austropotamobius pallipes,3,l_TOP144,0.0006311764378927321,Topography
+Austropotamobius pallipes,3,l_TOP16,0.000559114159686153,Topography
+Austropotamobius pallipes,3,l_TOP18,9.523536066516412e-05,Topography
+Austropotamobius pallipes,3,l_TOP19,3.976866235153462e-05,Topography
+Austropotamobius pallipes,3,l_TOP2,0.0003446282747326492,Topography
+Austropotamobius pallipes,3,l_TOP20,8.581475671476648e-05,Topography
+Austropotamobius pallipes,3,l_TOP22,0.0006728702906501357,Topography
+Austropotamobius pallipes,3,l_TOP23,0.0010578305219900107,Topography
+Austropotamobius pallipes,3,l_TOP26,4.054704617048615e-05,Topography
+Austropotamobius pallipes,3,l_TOP27,5.1141492108029264e-05,Topography
+Austropotamobius pallipes,3,l_TOP28,7.040036951077906e-05,Topography
+Austropotamobius pallipes,3,l_TOP32,7.869104474094189e-05,Topography
+Austropotamobius pallipes,3,l_TOP38,0.00013626695376386144,Topography
+Austropotamobius pallipes,3,l_TOP39,0.00013844072310101088,Topography
+Austropotamobius pallipes,3,l_TOP4,0.0004565953633347075,Topography
+Austropotamobius pallipes,3,l_TOP40,6.666259429173362e-05,Topography
 Austropotamobius pallipes,3,l_TOP41,0.0,Topography
-Austropotamobius pallipes,3,l_TOP42,0.0006714912793420025,Topography
-Austropotamobius pallipes,3,l_TOP43,0.0008393634825602072,Topography
-Austropotamobius pallipes,3,l_TOP44,0.0021008020559065334,Topography
+Austropotamobius pallipes,3,l_TOP42,0.0016195040161998417,Topography
+Austropotamobius pallipes,3,l_TOP43,0.002994555572363041,Topography
+Austropotamobius pallipes,3,l_TOP44,0.0025730955374837347,Topography
 Austropotamobius pallipes,3,l_TOP45,0.0,Topography
-Austropotamobius pallipes,3,l_TOP46,0.0010176068915911656,Topography
-Austropotamobius pallipes,3,l_TOP47,0.0009344497483752254,Topography
-Austropotamobius pallipes,3,l_TOP48,0.0009876287101901174,Topography
-Austropotamobius pallipes,3,l_TOP49,0.0006839930972426425,Topography
-Austropotamobius pallipes,3,l_TOP50,0.0021260886738741257,Topography
-Austropotamobius pallipes,3,l_TOP51,0.00031287514394742505,Topography
-Austropotamobius pallipes,3,l_TOP52,0.0019421111175278716,Topography
-Austropotamobius pallipes,3,l_TOP56,0.006571660833716617,Topography
-Austropotamobius pallipes,3,l_TOP59,0.006350198943923375,Topography
-Austropotamobius pallipes,3,l_TOP6,0.00016994138518605856,Topography
-Austropotamobius pallipes,3,l_TOP61,0.0016207817898093385,Topography
-Austropotamobius pallipes,3,l_TOP62,0.002524854811973731,Topography
-Austropotamobius pallipes,3,l_TOP63,0.001269695460353981,Topography
-Austropotamobius pallipes,3,l_TOP64,0.0003861700653371277,Topography
-Austropotamobius pallipes,3,l_TOP65,0.00015458615855027598,Topography
-Austropotamobius pallipes,3,l_TOP66,0.0013203231152814849,Topography
-Austropotamobius pallipes,3,l_TOP67,0.001270743848863647,Topography
-Austropotamobius pallipes,3,l_TOP68,0.001020958458867738,Topography
-Austropotamobius pallipes,3,l_TOP69,0.0009438416198285835,Topography
-Austropotamobius pallipes,3,l_TOP7,0.0008111352834722095,Topography
-Austropotamobius pallipes,3,l_TOP70,0.000809977270518787,Topography
-Austropotamobius pallipes,3,l_TOP71,0.002091236004169536,Topography
-Austropotamobius pallipes,3,l_TOP72,0.0016883663032402731,Topography
-Austropotamobius pallipes,3,l_TOP73,0.0006689519935487348,Topography
-Austropotamobius pallipes,3,l_TOP74,0.0021675858449815115,Topography
-Austropotamobius pallipes,3,l_TOP75,0.0024641779625612995,Topography
-Austropotamobius pallipes,3,l_TOP76,0.0001957812162680801,Topography
-Austropotamobius pallipes,3,l_TOP83,0.0011600575277747954,Topography
-Austropotamobius pallipes,3,l_TOP85,0.00012481951356565997,Topography
-Austropotamobius pallipes,3,l_TOP86,0.003446446650203886,Topography
-Austropotamobius pallipes,3,l_TOP87,0.003864386766846804,Topography
-Austropotamobius pallipes,3,l_TOP88,0.000276378305862176,Topography
-Austropotamobius pallipes,3,l_TOP89,0.00013077478784384084,Topography
-Austropotamobius pallipes,3,l_TOP9,3.328745488291719e-05,Topography
-Austropotamobius pallipes,3,l_TOP90,0.0012912621723206725,Topography
-Austropotamobius pallipes,3,l_TOP91,0.004237612898179291,Topography
-Austropotamobius pallipes,3,l_TOP92,0.002009107858319975,Topography
-Austropotamobius pallipes,3,l_TOP93,0.0013180938642597675,Topography
-Austropotamobius pallipes,3,l_TOP97,0.0011802753987666759,Topography
-Austropotamobius pallipes,3,u_CLI11,0.0008281207136587075,Climate
-Austropotamobius pallipes,3,u_CLI15,0.0203340735619561,Climate
-Austropotamobius pallipes,3,u_CLI19,0.01702613535860487,Climate
-Austropotamobius pallipes,3,u_CLI23,0.003141227463894113,Climate
-Austropotamobius pallipes,3,u_CLI27,0.03025471167288525,Climate
-Austropotamobius pallipes,3,u_CLI3,0.0011898347274107827,Climate
-Austropotamobius pallipes,3,u_CLI31,8.67416510495723e-05,Climate
-Austropotamobius pallipes,3,u_CLI35,0.0012961684977849225,Climate
-Austropotamobius pallipes,3,u_CLI39,0.008303809899649087,Climate
-Austropotamobius pallipes,3,u_CLI43,0.000980538207096889,Climate
-Austropotamobius pallipes,3,u_CLI47,0.00016152861491656363,Climate
-Austropotamobius pallipes,3,u_CLI55,0.00022548871416639015,Climate
-Austropotamobius pallipes,3,u_CLI59,0.0002216281880984453,Climate
-Austropotamobius pallipes,3,u_CLI63,0.0005148760903359672,Climate
-Austropotamobius pallipes,3,u_CLI67,0.0004197021499577056,Climate
-Austropotamobius pallipes,3,u_CLI7,0.022675921101695754,Climate
-Austropotamobius pallipes,3,u_CLI71,0.0007763263777398156,Climate
-Austropotamobius pallipes,3,u_CLI75,8.998630490133461e-05,Climate
-Austropotamobius pallipes,3,u_LAC1,2.8996171617690756e-05,Land Cover
-Austropotamobius pallipes,3,u_LAC10,7.297588518659358e-05,Land Cover
-Austropotamobius pallipes,3,u_LAC11,0.0,Land Cover
-Austropotamobius pallipes,3,u_LAC12,3.0758559966915304e-05,Land Cover
-Austropotamobius pallipes,3,u_LAC13,0.00011194789783560619,Land Cover
-Austropotamobius pallipes,3,u_LAC15,1.7651549315575473e-05,Land Cover
-Austropotamobius pallipes,3,u_LAC18,0.0009800567875176648,Land Cover
-Austropotamobius pallipes,3,u_LAC19,0.0006272951832107733,Land Cover
-Austropotamobius pallipes,3,u_LAC2,0.00024905891681854293,Land Cover
-Austropotamobius pallipes,3,u_LAC20,1.3032865852489502e-05,Land Cover
-Austropotamobius pallipes,3,u_LAC21,8.738954230013637e-05,Land Cover
+Austropotamobius pallipes,3,l_TOP46,0.0008909688457036176,Topography
+Austropotamobius pallipes,3,l_TOP47,0.0008145932962075099,Topography
+Austropotamobius pallipes,3,l_TOP48,0.0012870240552625585,Topography
+Austropotamobius pallipes,3,l_TOP49,0.00038631862083597423,Topography
+Austropotamobius pallipes,3,l_TOP50,0.0008966629315270018,Topography
+Austropotamobius pallipes,3,l_TOP51,0.00014736416782409762,Topography
+Austropotamobius pallipes,3,l_TOP52,0.0017894365506916535,Topography
+Austropotamobius pallipes,3,l_TOP56,0.003508804838956298,Topography
+Austropotamobius pallipes,3,l_TOP59,0.007851381154181132,Topography
+Austropotamobius pallipes,3,l_TOP6,8.162112336574272e-05,Topography
+Austropotamobius pallipes,3,l_TOP61,0.001377401608026335,Topography
+Austropotamobius pallipes,3,l_TOP62,0.0018350359252064736,Topography
+Austropotamobius pallipes,3,l_TOP63,0.0018091846897721146,Topography
+Austropotamobius pallipes,3,l_TOP64,9.656402753555686e-05,Topography
+Austropotamobius pallipes,3,l_TOP65,9.421794582653788e-05,Topography
+Austropotamobius pallipes,3,l_TOP66,0.0010269949886508752,Topography
+Austropotamobius pallipes,3,l_TOP67,0.0018758462357112392,Topography
+Austropotamobius pallipes,3,l_TOP68,0.0004772639841149183,Topography
+Austropotamobius pallipes,3,l_TOP69,0.0007561606108697641,Topography
+Austropotamobius pallipes,3,l_TOP7,0.0008157036452555017,Topography
+Austropotamobius pallipes,3,l_TOP70,0.001918489470771387,Topography
+Austropotamobius pallipes,3,l_TOP71,0.002746027741119195,Topography
+Austropotamobius pallipes,3,l_TOP72,9.864077713864867e-05,Topography
+Austropotamobius pallipes,3,l_TOP73,0.0009488377893039909,Topography
+Austropotamobius pallipes,3,l_TOP74,0.0015153376200346452,Topography
+Austropotamobius pallipes,3,l_TOP75,0.0021579345125470823,Topography
+Austropotamobius pallipes,3,l_TOP76,0.00011373156683802998,Topography
+Austropotamobius pallipes,3,l_TOP83,0.0008193414066578693,Topography
+Austropotamobius pallipes,3,l_TOP85,0.00014188599696159326,Topography
+Austropotamobius pallipes,3,l_TOP86,0.0009140382939692921,Topography
+Austropotamobius pallipes,3,l_TOP87,0.004259397283761079,Topography
+Austropotamobius pallipes,3,l_TOP88,0.0008212244049323209,Topography
+Austropotamobius pallipes,3,l_TOP89,6.578434578913545e-05,Topography
+Austropotamobius pallipes,3,l_TOP9,6.492076751256855e-05,Topography
+Austropotamobius pallipes,3,l_TOP90,0.0027335453785964866,Topography
+Austropotamobius pallipes,3,l_TOP91,0.002227205188711366,Topography
+Austropotamobius pallipes,3,l_TOP92,0.0009440315231612521,Topography
+Austropotamobius pallipes,3,l_TOP93,0.0018169425051454957,Topography
+Austropotamobius pallipes,3,l_TOP97,0.0015225155692485135,Topography
+Austropotamobius pallipes,3,u_CLI11,0.00024421670596265434,Climate
+Austropotamobius pallipes,3,u_CLI15,0.018767933689140974,Climate
+Austropotamobius pallipes,3,u_CLI19,0.02771619602415742,Climate
+Austropotamobius pallipes,3,u_CLI23,0.003776802450018184,Climate
+Austropotamobius pallipes,3,u_CLI27,0.022299020324915337,Climate
+Austropotamobius pallipes,3,u_CLI3,0.0007506307703365333,Climate
+Austropotamobius pallipes,3,u_CLI31,0.0001646864119198662,Climate
+Austropotamobius pallipes,3,u_CLI35,0.001322035892366717,Climate
+Austropotamobius pallipes,3,u_CLI39,0.0067221065418532466,Climate
+Austropotamobius pallipes,3,u_CLI43,0.0019901496438102413,Climate
+Austropotamobius pallipes,3,u_CLI47,0.00036703924919744777,Climate
+Austropotamobius pallipes,3,u_CLI55,0.00026456995108423533,Climate
+Austropotamobius pallipes,3,u_CLI59,0.00014774102029600626,Climate
+Austropotamobius pallipes,3,u_CLI63,0.0003056641598647805,Climate
+Austropotamobius pallipes,3,u_CLI67,0.0005583106545506845,Climate
+Austropotamobius pallipes,3,u_CLI7,0.02012378245976947,Climate
+Austropotamobius pallipes,3,u_CLI71,0.00038081918071445736,Climate
+Austropotamobius pallipes,3,u_CLI75,0.00019421398367292062,Climate
+Austropotamobius pallipes,3,u_LAC1,7.0453648303801e-05,Land Cover
+Austropotamobius pallipes,3,u_LAC10,0.00022738858344307952,Land Cover
+Austropotamobius pallipes,3,u_LAC11,0.00017105862820148806,Land Cover
+Austropotamobius pallipes,3,u_LAC12,5.556295088358369e-05,Land Cover
+Austropotamobius pallipes,3,u_LAC13,3.90551472691196e-05,Land Cover
+Austropotamobius pallipes,3,u_LAC15,5.160501428009507e-06,Land Cover
+Austropotamobius pallipes,3,u_LAC18,0.0003328135058376505,Land Cover
+Austropotamobius pallipes,3,u_LAC19,0.00033218989668563746,Land Cover
+Austropotamobius pallipes,3,u_LAC20,5.5483689804866856e-05,Land Cover
+Austropotamobius pallipes,3,u_LAC21,3.401978030871916e-05,Land Cover
 Austropotamobius pallipes,3,u_LAC22,0.0,Land Cover
-Austropotamobius pallipes,3,u_LAC3,0.00019766225933528258,Land Cover
-Austropotamobius pallipes,3,u_LAC4,0.00015287222017720735,Land Cover
-Austropotamobius pallipes,3,u_LAC6,0.0003950476921650266,Land Cover
-Austropotamobius pallipes,3,u_LAC7,0.00011491930722301987,Land Cover
-Austropotamobius pallipes,3,u_LAC8,8.074957260975102e-05,Land Cover
-Austropotamobius pallipes,3,u_LAC9,0.0006088202072367777,Land Cover
-Austropotamobius pallipes,3,u_SOL11,0.00025724695101883,Soil
-Austropotamobius pallipes,3,u_SOL15,0.0004897063305416104,Soil
-Austropotamobius pallipes,3,u_SOL19,0.0007766643084955446,Soil
-Austropotamobius pallipes,3,u_SOL23,0.00024115646113930311,Soil
-Austropotamobius pallipes,3,u_SOL27,0.007305743952681766,Soil
-Austropotamobius pallipes,3,u_SOL3,0.006839366534850109,Soil
-Austropotamobius pallipes,3,u_SOL31,0.0001445174243050648,Soil
-Austropotamobius pallipes,3,u_SOL35,0.0067882889428314405,Soil
-Austropotamobius pallipes,3,u_SOL39,0.004630651645754534,Soil
-Austropotamobius pallipes,3,u_SOL43,5.1944563970573166e-05,Soil
-Austropotamobius pallipes,3,u_SOL47,0.00011323653187916052,Soil
-Austropotamobius pallipes,3,u_SOL55,9.924949774164046e-05,Soil
-Austropotamobius pallipes,3,u_SOL59,0.003390500192542008,Soil
-Austropotamobius pallipes,3,u_SOL7,0.0001614711110753763,Soil
-Austropotamobius pallipes,3,u_TOP103,0.0003518109207086225,Topography
-Austropotamobius pallipes,3,u_TOP110,0.00010081281667842108,Topography
-Austropotamobius pallipes,3,u_TOP112,0.00013388617781060478,Topography
-Austropotamobius pallipes,3,u_TOP113,0.00038123806562785336,Topography
-Austropotamobius pallipes,3,u_TOP126,0.00028242152163081643,Topography
-Austropotamobius pallipes,3,u_TOP135,0.00014866055183161402,Topography
-Austropotamobius pallipes,3,u_TOP139,0.0001339351592177972,Topography
-Austropotamobius pallipes,3,u_TOP143,0.00011787981553276927,Topography
-Austropotamobius pallipes,3,u_TOP15,0.00020563239041752874,Topography
-Austropotamobius pallipes,3,u_TOP19,0.00011815296485947849,Topography
-Austropotamobius pallipes,3,u_TOP23,0.00035989782844217453,Topography
-Austropotamobius pallipes,3,u_TOP27,9.97033187679038e-05,Topography
-Austropotamobius pallipes,3,u_TOP31,0.0014120817977054663,Topography
-Austropotamobius pallipes,3,u_TOP35,0.00012530635867988822,Topography
-Austropotamobius pallipes,3,u_TOP39,0.00011541136041884592,Topography
-Austropotamobius pallipes,3,u_TOP43,0.00024363508023041093,Topography
-Austropotamobius pallipes,3,u_TOP47,0.00023448973363989094,Topography
-Austropotamobius pallipes,3,u_TOP51,0.00020004248601696882,Topography
-Austropotamobius pallipes,3,u_TOP55,0.004859079599922691,Topography
-Austropotamobius pallipes,3,u_TOP59,0.0001203291253126619,Topography
-Austropotamobius pallipes,3,u_TOP67,0.0004330754777494422,Topography
-Austropotamobius pallipes,3,u_TOP7,0.000428906371870982,Topography
-Austropotamobius pallipes,3,u_TOP79,0.00037237477780823435,Topography
-Austropotamobius pallipes,3,u_TOP83,0.00038738835477971197,Topography
-Austropotamobius pallipes,4,l_CLI1,0.0033095430072514684,Climate
-Austropotamobius pallipes,4,l_CLI10,0.004784249038630346,Climate
-Austropotamobius pallipes,4,l_CLI12,0.0001500481423733682,Climate
-Austropotamobius pallipes,4,l_CLI13,0.039874172421624665,Climate
-Austropotamobius pallipes,4,l_CLI16,0.0009420726014442825,Climate
-Austropotamobius pallipes,4,l_CLI17,0.05611879354891732,Climate
-Austropotamobius pallipes,4,l_CLI2,0.011294975345327503,Climate
-Austropotamobius pallipes,4,l_CLI22,0.014815038476041003,Climate
-Austropotamobius pallipes,4,l_CLI24,0.00028098225674416915,Climate
-Austropotamobius pallipes,4,l_CLI25,0.08153851537581161,Climate
-Austropotamobius pallipes,4,l_CLI28,0.0001544209277626091,Climate
-Austropotamobius pallipes,4,l_CLI30,0.00042983089957692887,Climate
-Austropotamobius pallipes,4,l_CLI32,0.0001283654235449768,Climate
-Austropotamobius pallipes,4,l_CLI33,0.002379809110192357,Climate
-Austropotamobius pallipes,4,l_CLI36,0.0003108231735735453,Climate
-Austropotamobius pallipes,4,l_CLI39,0.050029444792767386,Climate
-Austropotamobius pallipes,4,l_CLI42,0.004142320397954477,Climate
-Austropotamobius pallipes,4,l_CLI45,0.0003795215808520276,Climate
-Austropotamobius pallipes,4,l_CLI5,0.07779693487155416,Climate
-Austropotamobius pallipes,4,l_CLI53,0.001932658765405973,Climate
-Austropotamobius pallipes,4,l_CLI56,0.00019404691735504123,Climate
-Austropotamobius pallipes,4,l_CLI57,0.0008588671920090018,Climate
-Austropotamobius pallipes,4,l_CLI60,0.00015919777967572372,Climate
-Austropotamobius pallipes,4,l_CLI61,0.0006503323041857698,Climate
-Austropotamobius pallipes,4,l_CLI65,0.0014173750819781927,Climate
-Austropotamobius pallipes,4,l_CLI69,0.002361865128135961,Climate
-Austropotamobius pallipes,4,l_CLI72,0.00010817609467338537,Climate
-Austropotamobius pallipes,4,l_CLI73,0.0004116162023913895,Climate
-Austropotamobius pallipes,4,l_CLI76,0.00019015479564216998,Climate
-Austropotamobius pallipes,4,l_CLI8,0.0013180172105242494,Climate
-Austropotamobius pallipes,4,l_LAC1,4.082634662359265e-05,Land Cover
-Austropotamobius pallipes,4,l_LAC10,7.110644978583418e-05,Land Cover
-Austropotamobius pallipes,4,l_LAC11,1.55978028408476e-05,Land Cover
-Austropotamobius pallipes,4,l_LAC12,1.61978419374627e-05,Land Cover
-Austropotamobius pallipes,4,l_LAC13,1.7048495343905623e-05,Land Cover
+Austropotamobius pallipes,3,u_LAC3,0.00011104618915207351,Land Cover
+Austropotamobius pallipes,3,u_LAC4,0.00025751602467343626,Land Cover
+Austropotamobius pallipes,3,u_LAC6,0.0008908057375220901,Land Cover
+Austropotamobius pallipes,3,u_LAC7,2.0898776146566727e-05,Land Cover
+Austropotamobius pallipes,3,u_LAC8,0.0,Land Cover
+Austropotamobius pallipes,3,u_LAC9,0.0006988729081677843,Land Cover
+Austropotamobius pallipes,3,u_SOL11,0.000153641463645215,Soil
+Austropotamobius pallipes,3,u_SOL15,0.0003189420646386586,Soil
+Austropotamobius pallipes,3,u_SOL19,0.0006826003781458365,Soil
+Austropotamobius pallipes,3,u_SOL23,0.00017630402273677404,Soil
+Austropotamobius pallipes,3,u_SOL27,0.007696810551645632,Soil
+Austropotamobius pallipes,3,u_SOL3,0.00546097527315682,Soil
+Austropotamobius pallipes,3,u_SOL31,0.00019802207720070702,Soil
+Austropotamobius pallipes,3,u_SOL35,0.007520437664634225,Soil
+Austropotamobius pallipes,3,u_SOL39,0.0025607983316566375,Soil
+Austropotamobius pallipes,3,u_SOL43,2.7963302692896565e-05,Soil
+Austropotamobius pallipes,3,u_SOL47,0.00017256024204670005,Soil
+Austropotamobius pallipes,3,u_SOL55,5.105107650043277e-05,Soil
+Austropotamobius pallipes,3,u_SOL59,0.003434276089333317,Soil
+Austropotamobius pallipes,3,u_SOL7,0.00012398225796720754,Soil
+Austropotamobius pallipes,3,u_TOP103,0.0002561051196509652,Topography
+Austropotamobius pallipes,3,u_TOP110,0.00010635882134790992,Topography
+Austropotamobius pallipes,3,u_TOP112,0.00012630240981476132,Topography
+Austropotamobius pallipes,3,u_TOP113,0.00035993470103310403,Topography
+Austropotamobius pallipes,3,u_TOP114,0.0022119909214360052,Topography
+Austropotamobius pallipes,3,u_TOP126,0.00013645837948531085,Topography
+Austropotamobius pallipes,3,u_TOP135,0.0001922890711692276,Topography
+Austropotamobius pallipes,3,u_TOP139,0.0002955571261830368,Topography
+Austropotamobius pallipes,3,u_TOP143,0.0006014917267448144,Topography
+Austropotamobius pallipes,3,u_TOP15,0.00033109761464368624,Topography
+Austropotamobius pallipes,3,u_TOP19,0.00011540086814092068,Topography
+Austropotamobius pallipes,3,u_TOP23,0.00014346250992920478,Topography
+Austropotamobius pallipes,3,u_TOP27,5.7892037462014096e-05,Topography
+Austropotamobius pallipes,3,u_TOP35,0.0001981119749481295,Topography
+Austropotamobius pallipes,3,u_TOP39,8.788101904607806e-05,Topography
+Austropotamobius pallipes,3,u_TOP43,0.00039583615486936147,Topography
+Austropotamobius pallipes,3,u_TOP47,0.00015177379910582894,Topography
+Austropotamobius pallipes,3,u_TOP51,0.0004287883913645058,Topography
+Austropotamobius pallipes,3,u_TOP55,0.005981295757109695,Topography
+Austropotamobius pallipes,3,u_TOP59,0.00031379638981776057,Topography
+Austropotamobius pallipes,3,u_TOP67,0.00035130384181797104,Topography
+Austropotamobius pallipes,3,u_TOP7,0.0010346723998144623,Topography
+Austropotamobius pallipes,3,u_TOP79,0.00040788716463549036,Topography
+Austropotamobius pallipes,3,u_TOP83,0.000337296082206669,Topography
+Austropotamobius pallipes,4,l_CLI1,0.0037771848498929757,Climate
+Austropotamobius pallipes,4,l_CLI10,0.004130580829807946,Climate
+Austropotamobius pallipes,4,l_CLI12,8.916020991864629e-05,Climate
+Austropotamobius pallipes,4,l_CLI13,0.055785493747110754,Climate
+Austropotamobius pallipes,4,l_CLI16,0.0007412360168993722,Climate
+Austropotamobius pallipes,4,l_CLI17,0.06491976459072898,Climate
+Austropotamobius pallipes,4,l_CLI2,0.015978514833910024,Climate
+Austropotamobius pallipes,4,l_CLI22,0.012027044031305561,Climate
+Austropotamobius pallipes,4,l_CLI24,0.0001932993666229404,Climate
+Austropotamobius pallipes,4,l_CLI25,0.08495314438805761,Climate
+Austropotamobius pallipes,4,l_CLI28,0.00034838367479080517,Climate
+Austropotamobius pallipes,4,l_CLI30,0.0004019004000455961,Climate
+Austropotamobius pallipes,4,l_CLI32,4.8146055053767354e-05,Climate
+Austropotamobius pallipes,4,l_CLI33,0.0033622022917975426,Climate
+Austropotamobius pallipes,4,l_CLI36,0.00022250241917888062,Climate
+Austropotamobius pallipes,4,l_CLI39,0.06013259073832472,Climate
+Austropotamobius pallipes,4,l_CLI42,0.003291939256837241,Climate
+Austropotamobius pallipes,4,l_CLI45,0.0006614772261933887,Climate
+Austropotamobius pallipes,4,l_CLI5,0.06872074401254287,Climate
+Austropotamobius pallipes,4,l_CLI53,0.002233894091490374,Climate
+Austropotamobius pallipes,4,l_CLI56,7.337534364293477e-05,Climate
+Austropotamobius pallipes,4,l_CLI57,0.0004907409971185391,Climate
+Austropotamobius pallipes,4,l_CLI60,7.653269557076546e-05,Climate
+Austropotamobius pallipes,4,l_CLI61,0.0011731143373934622,Climate
+Austropotamobius pallipes,4,l_CLI65,0.0018835773826324804,Climate
+Austropotamobius pallipes,4,l_CLI69,0.0023033074162194214,Climate
+Austropotamobius pallipes,4,l_CLI72,3.5071452008419175e-05,Climate
+Austropotamobius pallipes,4,l_CLI73,0.0003781521787481684,Climate
+Austropotamobius pallipes,4,l_CLI76,6.869937941538058e-05,Climate
+Austropotamobius pallipes,4,l_CLI8,0.0018014372272253212,Climate
+Austropotamobius pallipes,4,l_LAC1,2.646605867108439e-05,Land Cover
+Austropotamobius pallipes,4,l_LAC10,6.159307408489191e-05,Land Cover
+Austropotamobius pallipes,4,l_LAC11,1.2934154424749176e-05,Land Cover
+Austropotamobius pallipes,4,l_LAC12,6.455701039105893e-06,Land Cover
+Austropotamobius pallipes,4,l_LAC13,0.00020698693230888362,Land Cover
 Austropotamobius pallipes,4,l_LAC15,0.0,Land Cover
-Austropotamobius pallipes,4,l_LAC18,3.3093505744724916e-06,Land Cover
-Austropotamobius pallipes,4,l_LAC19,0.0011666303607534177,Land Cover
+Austropotamobius pallipes,4,l_LAC18,0.0,Land Cover
+Austropotamobius pallipes,4,l_LAC19,0.0005522706780034099,Land Cover
 Austropotamobius pallipes,4,l_LAC20,0.0,Land Cover
-Austropotamobius pallipes,4,l_LAC21,5.1122065210228604e-05,Land Cover
-Austropotamobius pallipes,4,l_LAC3,1.2674884650135908e-05,Land Cover
-Austropotamobius pallipes,4,l_LAC4,6.612606310375772e-06,Land Cover
-Austropotamobius pallipes,4,l_LAC5,3.3029051914998677e-06,Land Cover
-Austropotamobius pallipes,4,l_LAC6,0.00038356112927906145,Land Cover
-Austropotamobius pallipes,4,l_LAC7,8.094515634089342e-05,Land Cover
-Austropotamobius pallipes,4,l_LAC9,0.00043932443639143584,Land Cover
-Austropotamobius pallipes,4,l_SOL1,0.017346752946038563,Soil
-Austropotamobius pallipes,4,l_SOL10,0.00025585157082278544,Soil
-Austropotamobius pallipes,4,l_SOL11,0.0007903909695103706,Soil
-Austropotamobius pallipes,4,l_SOL12,5.055843631096787e-05,Soil
-Austropotamobius pallipes,4,l_SOL13,0.0008943448550779151,Soil
-Austropotamobius pallipes,4,l_SOL14,0.0013497139430445329,Soil
-Austropotamobius pallipes,4,l_SOL15,0.0013589719901126221,Soil
-Austropotamobius pallipes,4,l_SOL16,0.00010052612149234623,Soil
-Austropotamobius pallipes,4,l_SOL17,0.0014246672136004794,Soil
-Austropotamobius pallipes,4,l_SOL18,0.0013870750284841252,Soil
-Austropotamobius pallipes,4,l_SOL19,0.001833652957102455,Soil
-Austropotamobius pallipes,4,l_SOL2,0.019624676705992515,Soil
-Austropotamobius pallipes,4,l_SOL20,0.00017841936575308746,Soil
-Austropotamobius pallipes,4,l_SOL21,0.00026968104899433384,Soil
-Austropotamobius pallipes,4,l_SOL22,0.00042354445107599273,Soil
-Austropotamobius pallipes,4,l_SOL23,0.0006148363546127565,Soil
-Austropotamobius pallipes,4,l_SOL24,8.586469706628537e-05,Soil
-Austropotamobius pallipes,4,l_SOL25,0.027216120764690474,Soil
-Austropotamobius pallipes,4,l_SOL26,0.03202539978708195,Soil
-Austropotamobius pallipes,4,l_SOL27,0.023776958740695794,Soil
-Austropotamobius pallipes,4,l_SOL28,0.0002073913880446818,Soil
-Austropotamobius pallipes,4,l_SOL29,0.0002100512492031428,Soil
-Austropotamobius pallipes,4,l_SOL3,0.02177629728539043,Soil
-Austropotamobius pallipes,4,l_SOL30,0.00026099598413208667,Soil
-Austropotamobius pallipes,4,l_SOL31,0.00033737537211582687,Soil
-Austropotamobius pallipes,4,l_SOL32,0.000133809295237006,Soil
-Austropotamobius pallipes,4,l_SOL33,0.008440336384644044,Soil
-Austropotamobius pallipes,4,l_SOL34,0.01696287155733661,Soil
-Austropotamobius pallipes,4,l_SOL35,0.023866552892681945,Soil
-Austropotamobius pallipes,4,l_SOL36,0.00013601728841644009,Soil
-Austropotamobius pallipes,4,l_SOL37,0.012710515293300206,Soil
-Austropotamobius pallipes,4,l_SOL38,0.008556736614416556,Soil
-Austropotamobius pallipes,4,l_SOL39,0.00891577693616395,Soil
-Austropotamobius pallipes,4,l_SOL4,0.00024726709164278946,Soil
-Austropotamobius pallipes,4,l_SOL40,0.0004840602073038834,Soil
-Austropotamobius pallipes,4,l_SOL41,0.00015858241249794636,Soil
-Austropotamobius pallipes,4,l_SOL42,0.00025176319077349646,Soil
-Austropotamobius pallipes,4,l_SOL43,0.0003596214596280472,Soil
-Austropotamobius pallipes,4,l_SOL44,0.0003123670248470266,Soil
-Austropotamobius pallipes,4,l_SOL45,5.747592001309729e-05,Soil
-Austropotamobius pallipes,4,l_SOL46,9.751739089561714e-05,Soil
-Austropotamobius pallipes,4,l_SOL47,0.0001305031252982981,Soil
-Austropotamobius pallipes,4,l_SOL48,0.0,Soil
-Austropotamobius pallipes,4,l_SOL5,9.778255692657767e-05,Soil
-Austropotamobius pallipes,4,l_SOL53,0.0004242495193526874,Soil
-Austropotamobius pallipes,4,l_SOL54,0.00015461622579484248,Soil
-Austropotamobius pallipes,4,l_SOL55,0.0006766529142423733,Soil
-Austropotamobius pallipes,4,l_SOL56,0.0011486805417935864,Soil
-Austropotamobius pallipes,4,l_SOL57,0.0010536678740950818,Soil
-Austropotamobius pallipes,4,l_SOL58,0.0005516741701206092,Soil
-Austropotamobius pallipes,4,l_SOL59,0.001815386444497654,Soil
-Austropotamobius pallipes,4,l_SOL6,7.591369151613207e-05,Soil
-Austropotamobius pallipes,4,l_SOL60,0.0002144636166285189,Soil
-Austropotamobius pallipes,4,l_SOL7,0.00015176008820033635,Soil
-Austropotamobius pallipes,4,l_SOL8,0.00011778986694649702,Soil
-Austropotamobius pallipes,4,l_SOL9,0.00020384298423230406,Soil
-Austropotamobius pallipes,4,l_TOP1,0.000534618489474468,Topography
-Austropotamobius pallipes,4,l_TOP10,0.0031192609742654786,Topography
-Austropotamobius pallipes,4,l_TOP101,0.02409579870260212,Topography
-Austropotamobius pallipes,4,l_TOP102,0.05242302999393736,Topography
-Austropotamobius pallipes,4,l_TOP103,0.00020852983442757992,Topography
-Austropotamobius pallipes,4,l_TOP104,0.0005333615181113117,Topography
-Austropotamobius pallipes,4,l_TOP105,6.60535489938112e-05,Topography
-Austropotamobius pallipes,4,l_TOP106,0.0006821386426919942,Topography
-Austropotamobius pallipes,4,l_TOP107,5.057229666891015e-05,Topography
-Austropotamobius pallipes,4,l_TOP108,0.0001146037428952821,Topography
-Austropotamobius pallipes,4,l_TOP109,0.017987725488236656,Topography
-Austropotamobius pallipes,4,l_TOP111,0.0001303475503246664,Topography
-Austropotamobius pallipes,4,l_TOP112,0.00022609260593300928,Topography
-Austropotamobius pallipes,4,l_TOP116,0.03530814670780832,Topography
-Austropotamobius pallipes,4,l_TOP118,0.0004597629018787325,Topography
-Austropotamobius pallipes,4,l_TOP12,0.0015091958280722705,Topography
-Austropotamobius pallipes,4,l_TOP125,0.00023437666784233984,Topography
-Austropotamobius pallipes,4,l_TOP126,0.00022659313657471492,Topography
-Austropotamobius pallipes,4,l_TOP127,5.451893404805207e-05,Topography
-Austropotamobius pallipes,4,l_TOP128,0.0009615180206246514,Topography
-Austropotamobius pallipes,4,l_TOP13,4.79191589772943e-05,Topography
-Austropotamobius pallipes,4,l_TOP132,0.0005790139057235245,Topography
-Austropotamobius pallipes,4,l_TOP133,1.9778342218275767e-05,Topography
-Austropotamobius pallipes,4,l_TOP134,0.0004109353227645095,Topography
-Austropotamobius pallipes,4,l_TOP135,0.0006521847006171525,Topography
-Austropotamobius pallipes,4,l_TOP136,0.0006067277488750863,Topography
-Austropotamobius pallipes,4,l_TOP137,0.00028657767853354564,Topography
-Austropotamobius pallipes,4,l_TOP138,0.0009821257245351935,Topography
-Austropotamobius pallipes,4,l_TOP139,0.0006581015037275435,Topography
-Austropotamobius pallipes,4,l_TOP14,0.00040374844782210177,Topography
-Austropotamobius pallipes,4,l_TOP140,0.0001928919100612956,Topography
-Austropotamobius pallipes,4,l_TOP141,0.0003334760852085712,Topography
-Austropotamobius pallipes,4,l_TOP142,0.0006138762993891403,Topography
-Austropotamobius pallipes,4,l_TOP143,0.0004473876997531315,Topography
-Austropotamobius pallipes,4,l_TOP144,0.0006678808166310547,Topography
-Austropotamobius pallipes,4,l_TOP15,0.00819592423499222,Topography
-Austropotamobius pallipes,4,l_TOP16,0.0001611871689107926,Topography
-Austropotamobius pallipes,4,l_TOP18,3.3198884120434554e-05,Topography
-Austropotamobius pallipes,4,l_TOP19,9.187628809029129e-05,Topography
-Austropotamobius pallipes,4,l_TOP2,0.00015914073592650704,Topography
-Austropotamobius pallipes,4,l_TOP20,0.00013663834472781155,Topography
-Austropotamobius pallipes,4,l_TOP22,0.00032648141156223735,Topography
-Austropotamobius pallipes,4,l_TOP23,0.00119727894208887,Topography
-Austropotamobius pallipes,4,l_TOP26,8.592394935000702e-05,Topography
-Austropotamobius pallipes,4,l_TOP27,0.0001084549449867811,Topography
-Austropotamobius pallipes,4,l_TOP28,0.00011458021836914657,Topography
-Austropotamobius pallipes,4,l_TOP32,9.319704428212279e-05,Topography
-Austropotamobius pallipes,4,l_TOP38,0.00016788159334216133,Topography
-Austropotamobius pallipes,4,l_TOP39,0.0001305635382760296,Topography
-Austropotamobius pallipes,4,l_TOP4,0.0009756712538628945,Topography
-Austropotamobius pallipes,4,l_TOP40,5.397125329856173e-05,Topography
+Austropotamobius pallipes,4,l_LAC21,0.00013814916517005768,Land Cover
+Austropotamobius pallipes,4,l_LAC3,4.9516146719958826e-05,Land Cover
+Austropotamobius pallipes,4,l_LAC4,2.363042269830111e-05,Land Cover
+Austropotamobius pallipes,4,l_LAC6,0.0005075709438890379,Land Cover
+Austropotamobius pallipes,4,l_LAC7,9.894702034145034e-05,Land Cover
+Austropotamobius pallipes,4,l_LAC9,0.00017073222233532004,Land Cover
+Austropotamobius pallipes,4,l_SOL1,0.007036196688997067,Soil
+Austropotamobius pallipes,4,l_SOL10,0.0009705429250864289,Soil
+Austropotamobius pallipes,4,l_SOL11,0.0003524640373346111,Soil
+Austropotamobius pallipes,4,l_SOL12,7.523269366094749e-05,Soil
+Austropotamobius pallipes,4,l_SOL13,0.0009937135298485344,Soil
+Austropotamobius pallipes,4,l_SOL14,0.0008383162838180541,Soil
+Austropotamobius pallipes,4,l_SOL15,0.0011904865156514538,Soil
+Austropotamobius pallipes,4,l_SOL16,5.064515829853221e-05,Soil
+Austropotamobius pallipes,4,l_SOL17,0.0012717309440463463,Soil
+Austropotamobius pallipes,4,l_SOL18,0.0013378041538384415,Soil
+Austropotamobius pallipes,4,l_SOL19,0.0011082028442836419,Soil
+Austropotamobius pallipes,4,l_SOL2,0.025083554810529148,Soil
+Austropotamobius pallipes,4,l_SOL20,0.00012126711530419474,Soil
+Austropotamobius pallipes,4,l_SOL21,0.0005870578533474369,Soil
+Austropotamobius pallipes,4,l_SOL22,0.00024405107197003186,Soil
+Austropotamobius pallipes,4,l_SOL23,0.0004139242566058859,Soil
+Austropotamobius pallipes,4,l_SOL24,0.00015302464117065374,Soil
+Austropotamobius pallipes,4,l_SOL25,0.026920659441479387,Soil
+Austropotamobius pallipes,4,l_SOL26,0.03529112422926244,Soil
+Austropotamobius pallipes,4,l_SOL27,0.04221884215596912,Soil
+Austropotamobius pallipes,4,l_SOL28,0.00017775184421282505,Soil
+Austropotamobius pallipes,4,l_SOL29,0.00019895334660211683,Soil
+Austropotamobius pallipes,4,l_SOL3,0.032482887108652436,Soil
+Austropotamobius pallipes,4,l_SOL30,0.0002384106307151503,Soil
+Austropotamobius pallipes,4,l_SOL31,0.0001988812268471218,Soil
+Austropotamobius pallipes,4,l_SOL32,0.00015768516707686568,Soil
+Austropotamobius pallipes,4,l_SOL33,0.012018923908251553,Soil
+Austropotamobius pallipes,4,l_SOL34,0.016741032558671178,Soil
+Austropotamobius pallipes,4,l_SOL35,0.022338739035097623,Soil
+Austropotamobius pallipes,4,l_SOL36,0.00023200461217255067,Soil
+Austropotamobius pallipes,4,l_SOL37,0.010147696550935214,Soil
+Austropotamobius pallipes,4,l_SOL38,0.007522621572788363,Soil
+Austropotamobius pallipes,4,l_SOL39,0.013982115870335115,Soil
+Austropotamobius pallipes,4,l_SOL4,0.00027993509149286833,Soil
+Austropotamobius pallipes,4,l_SOL40,0.0005067956477683124,Soil
+Austropotamobius pallipes,4,l_SOL41,0.0002996879839327909,Soil
+Austropotamobius pallipes,4,l_SOL42,0.00015873874831305365,Soil
+Austropotamobius pallipes,4,l_SOL43,0.00036474337453371193,Soil
+Austropotamobius pallipes,4,l_SOL44,0.00014817088575015295,Soil
+Austropotamobius pallipes,4,l_SOL45,3.5914824008232086e-05,Soil
+Austropotamobius pallipes,4,l_SOL46,3.79602917832953e-05,Soil
+Austropotamobius pallipes,4,l_SOL47,4.2803596781647005e-05,Soil
+Austropotamobius pallipes,4,l_SOL48,3.5669837379458146e-05,Soil
+Austropotamobius pallipes,4,l_SOL5,0.0001324316730672841,Soil
+Austropotamobius pallipes,4,l_SOL53,0.0006148921068817023,Soil
+Austropotamobius pallipes,4,l_SOL54,6.07631443693347e-05,Soil
+Austropotamobius pallipes,4,l_SOL55,0.0007588728444536678,Soil
+Austropotamobius pallipes,4,l_SOL56,0.0010778057746204733,Soil
+Austropotamobius pallipes,4,l_SOL57,0.0012588091738020373,Soil
+Austropotamobius pallipes,4,l_SOL58,0.0013489798802135329,Soil
+Austropotamobius pallipes,4,l_SOL59,0.0041356442673019965,Soil
+Austropotamobius pallipes,4,l_SOL6,6.617408528074402e-05,Soil
+Austropotamobius pallipes,4,l_SOL60,3.5203787229503605e-05,Soil
+Austropotamobius pallipes,4,l_SOL7,0.00022408197038863923,Soil
+Austropotamobius pallipes,4,l_SOL8,0.00010100737086558525,Soil
+Austropotamobius pallipes,4,l_SOL9,0.00011494133648097314,Soil
+Austropotamobius pallipes,4,l_TOP1,0.00016128175463097293,Topography
+Austropotamobius pallipes,4,l_TOP10,0.002937571466162973,Topography
+Austropotamobius pallipes,4,l_TOP101,0.012173996654187549,Topography
+Austropotamobius pallipes,4,l_TOP102,0.037404098817952494,Topography
+Austropotamobius pallipes,4,l_TOP103,0.00025472956330794134,Topography
+Austropotamobius pallipes,4,l_TOP104,0.001053869424413657,Topography
+Austropotamobius pallipes,4,l_TOP105,0.0003213855816539268,Topography
+Austropotamobius pallipes,4,l_TOP106,2.647740295584545e-05,Topography
+Austropotamobius pallipes,4,l_TOP107,0.00041217887685499364,Topography
+Austropotamobius pallipes,4,l_TOP108,0.0005159602533438497,Topography
+Austropotamobius pallipes,4,l_TOP109,0.017078831378279577,Topography
+Austropotamobius pallipes,4,l_TOP11,0.009024204255297022,Topography
+Austropotamobius pallipes,4,l_TOP111,0.00016127770684686092,Topography
+Austropotamobius pallipes,4,l_TOP112,8.20861335766946e-05,Topography
+Austropotamobius pallipes,4,l_TOP116,0.027310730574807107,Topography
+Austropotamobius pallipes,4,l_TOP118,0.0007958725877237684,Topography
+Austropotamobius pallipes,4,l_TOP12,0.002546063102368959,Topography
+Austropotamobius pallipes,4,l_TOP125,0.00015718589918063748,Topography
+Austropotamobius pallipes,4,l_TOP126,9.398859209691578e-05,Topography
+Austropotamobius pallipes,4,l_TOP127,8.149230626979624e-05,Topography
+Austropotamobius pallipes,4,l_TOP128,0.0009197224714658526,Topography
+Austropotamobius pallipes,4,l_TOP13,2.0775553061009784e-05,Topography
+Austropotamobius pallipes,4,l_TOP132,0.00026718661424584656,Topography
+Austropotamobius pallipes,4,l_TOP133,0.00018846884546170928,Topography
+Austropotamobius pallipes,4,l_TOP134,0.0006278738026672887,Topography
+Austropotamobius pallipes,4,l_TOP135,0.001340302302672293,Topography
+Austropotamobius pallipes,4,l_TOP136,0.0007279662426759806,Topography
+Austropotamobius pallipes,4,l_TOP137,0.0004453809986683268,Topography
+Austropotamobius pallipes,4,l_TOP138,0.0006335497084793701,Topography
+Austropotamobius pallipes,4,l_TOP139,0.0006422794102836781,Topography
+Austropotamobius pallipes,4,l_TOP14,0.00012955189979768785,Topography
+Austropotamobius pallipes,4,l_TOP140,0.0006716049344593055,Topography
+Austropotamobius pallipes,4,l_TOP141,0.00027958754096047594,Topography
+Austropotamobius pallipes,4,l_TOP142,0.0006510718632689689,Topography
+Austropotamobius pallipes,4,l_TOP143,0.000898487339753666,Topography
+Austropotamobius pallipes,4,l_TOP144,0.00033125928063913425,Topography
+Austropotamobius pallipes,4,l_TOP16,0.0005304053207982499,Topography
+Austropotamobius pallipes,4,l_TOP18,0.0001212904059662532,Topography
+Austropotamobius pallipes,4,l_TOP19,0.00014756906400800518,Topography
+Austropotamobius pallipes,4,l_TOP2,0.00023020242784978258,Topography
+Austropotamobius pallipes,4,l_TOP20,6.821875666061293e-05,Topography
+Austropotamobius pallipes,4,l_TOP22,0.0006293886371611052,Topography
+Austropotamobius pallipes,4,l_TOP23,0.00014986013376262582,Topography
+Austropotamobius pallipes,4,l_TOP26,0.00013413648232059915,Topography
+Austropotamobius pallipes,4,l_TOP27,6.790259034868853e-05,Topography
+Austropotamobius pallipes,4,l_TOP28,6.901911667596984e-05,Topography
+Austropotamobius pallipes,4,l_TOP32,0.00010828953270252961,Topography
+Austropotamobius pallipes,4,l_TOP38,4.177449273627548e-05,Topography
+Austropotamobius pallipes,4,l_TOP39,0.00010666542701477967,Topography
+Austropotamobius pallipes,4,l_TOP4,0.0003277353319575674,Topography
+Austropotamobius pallipes,4,l_TOP40,0.00014612372216549546,Topography
 Austropotamobius pallipes,4,l_TOP41,0.0,Topography
-Austropotamobius pallipes,4,l_TOP42,0.0015307457724636814,Topography
-Austropotamobius pallipes,4,l_TOP43,0.0005041310726112765,Topography
-Austropotamobius pallipes,4,l_TOP44,0.0035534868917637737,Topography
+Austropotamobius pallipes,4,l_TOP42,0.0014040135126327426,Topography
+Austropotamobius pallipes,4,l_TOP43,0.0022395887365823505,Topography
+Austropotamobius pallipes,4,l_TOP44,0.001247225678162578,Topography
 Austropotamobius pallipes,4,l_TOP45,0.0,Topography
-Austropotamobius pallipes,4,l_TOP46,0.0009232425455566511,Topography
-Austropotamobius pallipes,4,l_TOP47,0.0006710728935611632,Topography
-Austropotamobius pallipes,4,l_TOP48,0.0014467100082484474,Topography
-Austropotamobius pallipes,4,l_TOP49,0.0002833733666737271,Topography
-Austropotamobius pallipes,4,l_TOP50,0.0015591112002812265,Topography
-Austropotamobius pallipes,4,l_TOP51,0.0006762875116442363,Topography
-Austropotamobius pallipes,4,l_TOP52,0.0011692883037728577,Topography
-Austropotamobius pallipes,4,l_TOP56,0.00511186618188605,Topography
-Austropotamobius pallipes,4,l_TOP59,0.01076585765538478,Topography
-Austropotamobius pallipes,4,l_TOP6,0.0001402163759982317,Topography
-Austropotamobius pallipes,4,l_TOP61,0.0011652329354940175,Topography
-Austropotamobius pallipes,4,l_TOP62,0.003963652115960346,Topography
-Austropotamobius pallipes,4,l_TOP63,0.0034060355097938876,Topography
-Austropotamobius pallipes,4,l_TOP64,0.00019752536730224387,Topography
-Austropotamobius pallipes,4,l_TOP65,0.0001791266514585627,Topography
-Austropotamobius pallipes,4,l_TOP66,0.00024449623848657004,Topography
-Austropotamobius pallipes,4,l_TOP67,0.0010444012260060066,Topography
-Austropotamobius pallipes,4,l_TOP68,0.00029443233606525073,Topography
-Austropotamobius pallipes,4,l_TOP69,0.0005138915002663446,Topography
-Austropotamobius pallipes,4,l_TOP7,0.003560842476045388,Topography
-Austropotamobius pallipes,4,l_TOP70,0.0015531006983167523,Topography
-Austropotamobius pallipes,4,l_TOP71,0.003475445061105375,Topography
-Austropotamobius pallipes,4,l_TOP72,0.00010661319604569218,Topography
-Austropotamobius pallipes,4,l_TOP73,0.0004155440948866135,Topography
-Austropotamobius pallipes,4,l_TOP74,0.0022149572449334932,Topography
-Austropotamobius pallipes,4,l_TOP75,0.0018926506716935435,Topography
-Austropotamobius pallipes,4,l_TOP76,0.00015393675368049754,Topography
-Austropotamobius pallipes,4,l_TOP83,0.0003983759453273759,Topography
-Austropotamobius pallipes,4,l_TOP85,8.837230358516693e-05,Topography
-Austropotamobius pallipes,4,l_TOP86,0.0012598199520989827,Topography
-Austropotamobius pallipes,4,l_TOP87,0.01067261693531739,Topography
-Austropotamobius pallipes,4,l_TOP88,0.0003340021528527113,Topography
-Austropotamobius pallipes,4,l_TOP89,5.1703988006281283e-05,Topography
-Austropotamobius pallipes,4,l_TOP9,6.321621962229771e-05,Topography
-Austropotamobius pallipes,4,l_TOP90,0.0009360101035946993,Topography
-Austropotamobius pallipes,4,l_TOP91,0.0028642302196867564,Topography
-Austropotamobius pallipes,4,l_TOP92,0.0003792909480143907,Topography
-Austropotamobius pallipes,4,l_TOP93,0.0021781812692666085,Topography
-Austropotamobius pallipes,4,l_TOP97,0.0014306428263055242,Topography
-Austropotamobius pallipes,4,u_CLI11,0.0005016265258409579,Climate
-Austropotamobius pallipes,4,u_CLI15,0.028319843639180574,Climate
-Austropotamobius pallipes,4,u_CLI19,0.01692065253750094,Climate
-Austropotamobius pallipes,4,u_CLI23,0.003414912220301008,Climate
-Austropotamobius pallipes,4,u_CLI27,0.0229415899502629,Climate
-Austropotamobius pallipes,4,u_CLI3,0.001114849965180698,Climate
-Austropotamobius pallipes,4,u_CLI31,0.00022136240215483508,Climate
-Austropotamobius pallipes,4,u_CLI35,0.002214132723155509,Climate
-Austropotamobius pallipes,4,u_CLI39,0.014887979093221993,Climate
-Austropotamobius pallipes,4,u_CLI43,0.0010386794641915038,Climate
-Austropotamobius pallipes,4,u_CLI47,0.0003406788306928967,Climate
-Austropotamobius pallipes,4,u_CLI55,0.0002980006120630144,Climate
-Austropotamobius pallipes,4,u_CLI59,0.0002446264245728119,Climate
-Austropotamobius pallipes,4,u_CLI63,0.0007154383670747543,Climate
-Austropotamobius pallipes,4,u_CLI67,0.00027186478323044016,Climate
-Austropotamobius pallipes,4,u_CLI7,0.027745643390356237,Climate
-Austropotamobius pallipes,4,u_CLI71,0.0006847883214421474,Climate
-Austropotamobius pallipes,4,u_CLI75,0.00013798138468319458,Climate
-Austropotamobius pallipes,4,u_LAC1,5.416960667456812e-06,Land Cover
-Austropotamobius pallipes,4,u_LAC10,9.536597129682284e-05,Land Cover
-Austropotamobius pallipes,4,u_LAC11,2.869030037102734e-05,Land Cover
-Austropotamobius pallipes,4,u_LAC12,2.586841804106655e-05,Land Cover
-Austropotamobius pallipes,4,u_LAC13,0.00019515530632499713,Land Cover
-Austropotamobius pallipes,4,u_LAC15,2.6135750787558574e-05,Land Cover
-Austropotamobius pallipes,4,u_LAC18,5.840823409500748e-05,Land Cover
-Austropotamobius pallipes,4,u_LAC19,0.0004837570062874726,Land Cover
-Austropotamobius pallipes,4,u_LAC2,0.00023931408918172577,Land Cover
-Austropotamobius pallipes,4,u_LAC20,5.4522540545324055e-05,Land Cover
-Austropotamobius pallipes,4,u_LAC21,0.00013994761758921392,Land Cover
-Austropotamobius pallipes,4,u_LAC22,3.299378284521006e-06,Land Cover
-Austropotamobius pallipes,4,u_LAC3,0.00013977436483189024,Land Cover
-Austropotamobius pallipes,4,u_LAC4,0.0003474462485914552,Land Cover
-Austropotamobius pallipes,4,u_LAC6,0.0002846658296615035,Land Cover
-Austropotamobius pallipes,4,u_LAC7,0.00020368169348056276,Land Cover
-Austropotamobius pallipes,4,u_LAC8,7.586916786881203e-05,Land Cover
-Austropotamobius pallipes,4,u_LAC9,0.0005542037675540658,Land Cover
-Austropotamobius pallipes,4,u_SOL11,9.01528430164789e-05,Soil
-Austropotamobius pallipes,4,u_SOL15,0.0009992252961110414,Soil
-Austropotamobius pallipes,4,u_SOL19,0.0006115952063397435,Soil
-Austropotamobius pallipes,4,u_SOL23,0.00019981110436749573,Soil
-Austropotamobius pallipes,4,u_SOL27,0.008152828402817582,Soil
-Austropotamobius pallipes,4,u_SOL3,0.006475086829461051,Soil
-Austropotamobius pallipes,4,u_SOL31,8.241563389218033e-05,Soil
-Austropotamobius pallipes,4,u_SOL35,0.004577575596082548,Soil
-Austropotamobius pallipes,4,u_SOL39,0.004569806025769079,Soil
-Austropotamobius pallipes,4,u_SOL43,0.00011880494707211296,Soil
-Austropotamobius pallipes,4,u_SOL47,5.2858160629770425e-05,Soil
-Austropotamobius pallipes,4,u_SOL55,4.918711983761278e-05,Soil
-Austropotamobius pallipes,4,u_SOL59,0.0004301717763922956,Soil
-Austropotamobius pallipes,4,u_SOL7,4.119619397986529e-05,Soil
-Austropotamobius pallipes,4,u_TOP103,0.00022214916691437717,Topography
-Austropotamobius pallipes,4,u_TOP110,8.593634794174632e-05,Topography
-Austropotamobius pallipes,4,u_TOP112,0.00012263591322457296,Topography
-Austropotamobius pallipes,4,u_TOP113,0.00028636826035921347,Topography
-Austropotamobius pallipes,4,u_TOP126,0.0001308207496141636,Topography
-Austropotamobius pallipes,4,u_TOP135,0.00011135231807204814,Topography
-Austropotamobius pallipes,4,u_TOP139,0.00023301054668291394,Topography
-Austropotamobius pallipes,4,u_TOP143,0.000998191220870584,Topography
-Austropotamobius pallipes,4,u_TOP15,0.00014263275229049673,Topography
-Austropotamobius pallipes,4,u_TOP19,4.8122407103616874e-05,Topography
-Austropotamobius pallipes,4,u_TOP23,0.00014032325910935884,Topography
-Austropotamobius pallipes,4,u_TOP27,0.00011802882432716744,Topography
-Austropotamobius pallipes,4,u_TOP31,0.001387545781034106,Topography
-Austropotamobius pallipes,4,u_TOP35,0.00012185542983846679,Topography
-Austropotamobius pallipes,4,u_TOP39,0.0002201385965498145,Topography
-Austropotamobius pallipes,4,u_TOP43,0.0003311512759077021,Topography
-Austropotamobius pallipes,4,u_TOP47,7.728821696503915e-05,Topography
-Austropotamobius pallipes,4,u_TOP51,0.0011933558226326741,Topography
-Austropotamobius pallipes,4,u_TOP55,0.005815225427537209,Topography
-Austropotamobius pallipes,4,u_TOP59,0.0008792865681950053,Topography
-Austropotamobius pallipes,4,u_TOP67,0.00019648473034769378,Topography
-Austropotamobius pallipes,4,u_TOP7,0.0004108627643729356,Topography
-Austropotamobius pallipes,4,u_TOP79,0.000736354945427018,Topography
-Austropotamobius pallipes,4,u_TOP83,0.000250610299800542,Topography
-Austropotamobius pallipes,5,l_CLI1,0.004078791470126596,Climate
-Austropotamobius pallipes,5,l_CLI10,0.0036681037568995723,Climate
-Austropotamobius pallipes,5,l_CLI12,0.0001026221563430929,Climate
-Austropotamobius pallipes,5,l_CLI13,0.06860210091029698,Climate
-Austropotamobius pallipes,5,l_CLI16,0.0010564721766877924,Climate
-Austropotamobius pallipes,5,l_CLI17,0.0662568882035542,Climate
-Austropotamobius pallipes,5,l_CLI2,0.005950444168305235,Climate
-Austropotamobius pallipes,5,l_CLI22,0.015867577336383915,Climate
-Austropotamobius pallipes,5,l_CLI24,0.00038337915570928503,Climate
-Austropotamobius pallipes,5,l_CLI25,0.05526978057158655,Climate
-Austropotamobius pallipes,5,l_CLI28,0.00027160569127992746,Climate
-Austropotamobius pallipes,5,l_CLI30,0.0002114311771535243,Climate
-Austropotamobius pallipes,5,l_CLI32,8.114589751887709e-05,Climate
-Austropotamobius pallipes,5,l_CLI33,0.001938182360312613,Climate
-Austropotamobius pallipes,5,l_CLI36,0.0003340296853308257,Climate
-Austropotamobius pallipes,5,l_CLI39,0.05160827992065525,Climate
-Austropotamobius pallipes,5,l_CLI42,0.004625814087489408,Climate
-Austropotamobius pallipes,5,l_CLI45,0.0006687281310448252,Climate
-Austropotamobius pallipes,5,l_CLI5,0.07497844817789824,Climate
-Austropotamobius pallipes,5,l_CLI53,0.001669513029083276,Climate
-Austropotamobius pallipes,5,l_CLI56,0.000260359911677212,Climate
-Austropotamobius pallipes,5,l_CLI57,0.0004601206724479519,Climate
-Austropotamobius pallipes,5,l_CLI60,0.0003745563917379846,Climate
-Austropotamobius pallipes,5,l_CLI61,0.0006626509280644443,Climate
-Austropotamobius pallipes,5,l_CLI65,0.0010978339774750875,Climate
-Austropotamobius pallipes,5,l_CLI69,0.001196663540590855,Climate
-Austropotamobius pallipes,5,l_CLI72,6.587356979603437e-05,Climate
-Austropotamobius pallipes,5,l_CLI73,9.879079069751517e-05,Climate
-Austropotamobius pallipes,5,l_CLI76,0.00013805326941994722,Climate
-Austropotamobius pallipes,5,l_CLI8,0.0024266364548709645,Climate
-Austropotamobius pallipes,5,l_LAC1,2.437055754597861e-05,Land Cover
-Austropotamobius pallipes,5,l_LAC10,0.00015923832411165404,Land Cover
-Austropotamobius pallipes,5,l_LAC11,0.0,Land Cover
-Austropotamobius pallipes,5,l_LAC12,9.824729136789812e-06,Land Cover
-Austropotamobius pallipes,5,l_LAC13,0.00027607465835099304,Land Cover
-Austropotamobius pallipes,5,l_LAC15,0.0,Land Cover
+Austropotamobius pallipes,4,l_TOP46,0.000688777945420912,Topography
+Austropotamobius pallipes,4,l_TOP47,0.00016799983834414332,Topography
+Austropotamobius pallipes,4,l_TOP48,0.0015670398193185365,Topography
+Austropotamobius pallipes,4,l_TOP49,0.00041471136467253783,Topography
+Austropotamobius pallipes,4,l_TOP50,0.00037048793388620775,Topography
+Austropotamobius pallipes,4,l_TOP51,0.0021242386874668223,Topography
+Austropotamobius pallipes,4,l_TOP52,0.00169480195872451,Topography
+Austropotamobius pallipes,4,l_TOP56,0.003353313383193263,Topography
+Austropotamobius pallipes,4,l_TOP59,0.005811055164811625,Topography
+Austropotamobius pallipes,4,l_TOP6,0.00015993217844103557,Topography
+Austropotamobius pallipes,4,l_TOP61,0.0014551700332693332,Topography
+Austropotamobius pallipes,4,l_TOP62,0.0025917636992410335,Topography
+Austropotamobius pallipes,4,l_TOP63,0.0010963668661723423,Topography
+Austropotamobius pallipes,4,l_TOP64,8.624704076163723e-05,Topography
+Austropotamobius pallipes,4,l_TOP65,6.740036909436512e-05,Topography
+Austropotamobius pallipes,4,l_TOP66,0.0026089711080744464,Topography
+Austropotamobius pallipes,4,l_TOP67,0.0019202417131334265,Topography
+Austropotamobius pallipes,4,l_TOP68,0.0005438511509435474,Topography
+Austropotamobius pallipes,4,l_TOP69,0.0007546693627208282,Topography
+Austropotamobius pallipes,4,l_TOP7,0.003747589723310765,Topography
+Austropotamobius pallipes,4,l_TOP70,0.0013720784887300173,Topography
+Austropotamobius pallipes,4,l_TOP71,0.0019922532063533743,Topography
+Austropotamobius pallipes,4,l_TOP72,0.00020331141861838685,Topography
+Austropotamobius pallipes,4,l_TOP73,0.0014735644190738335,Topography
+Austropotamobius pallipes,4,l_TOP74,0.0008936382538124782,Topography
+Austropotamobius pallipes,4,l_TOP75,0.004597635455002372,Topography
+Austropotamobius pallipes,4,l_TOP76,0.00021121803681727684,Topography
+Austropotamobius pallipes,4,l_TOP83,0.0005397890439765074,Topography
+Austropotamobius pallipes,4,l_TOP85,0.0003220329580799755,Topography
+Austropotamobius pallipes,4,l_TOP86,0.0027186560611681464,Topography
+Austropotamobius pallipes,4,l_TOP87,0.005261033996374573,Topography
+Austropotamobius pallipes,4,l_TOP88,0.0002103501123091756,Topography
+Austropotamobius pallipes,4,l_TOP89,8.506397148143159e-05,Topography
+Austropotamobius pallipes,4,l_TOP9,7.720498551205369e-05,Topography
+Austropotamobius pallipes,4,l_TOP90,0.0007035374270074636,Topography
+Austropotamobius pallipes,4,l_TOP91,0.0041582546241436796,Topography
+Austropotamobius pallipes,4,l_TOP92,0.0008475071833823909,Topography
+Austropotamobius pallipes,4,l_TOP93,0.0027709770171227333,Topography
+Austropotamobius pallipes,4,l_TOP97,0.0017711441138886543,Topography
+Austropotamobius pallipes,4,u_CLI11,0.0002776129704632869,Climate
+Austropotamobius pallipes,4,u_CLI15,0.024767647995869193,Climate
+Austropotamobius pallipes,4,u_CLI19,0.011138454391327155,Climate
+Austropotamobius pallipes,4,u_CLI23,0.0029444400261192257,Climate
+Austropotamobius pallipes,4,u_CLI27,0.017323186851007456,Climate
+Austropotamobius pallipes,4,u_CLI3,0.0016878772789619637,Climate
+Austropotamobius pallipes,4,u_CLI31,0.0002232166224707865,Climate
+Austropotamobius pallipes,4,u_CLI35,0.0026485502343995253,Climate
+Austropotamobius pallipes,4,u_CLI39,0.010073827836472034,Climate
+Austropotamobius pallipes,4,u_CLI43,0.0031147798685318504,Climate
+Austropotamobius pallipes,4,u_CLI47,0.0006316364144523664,Climate
+Austropotamobius pallipes,4,u_CLI55,0.0003790815504380513,Climate
+Austropotamobius pallipes,4,u_CLI59,0.0003727276263805639,Climate
+Austropotamobius pallipes,4,u_CLI63,0.0006957373625726613,Climate
+Austropotamobius pallipes,4,u_CLI67,0.0002800736493850316,Climate
+Austropotamobius pallipes,4,u_CLI7,0.022792765998856282,Climate
+Austropotamobius pallipes,4,u_CLI71,0.0008592081804924386,Climate
+Austropotamobius pallipes,4,u_CLI75,0.00016021232841785638,Climate
+Austropotamobius pallipes,4,u_LAC1,7.502312754486294e-05,Land Cover
+Austropotamobius pallipes,4,u_LAC10,0.00012085998876046756,Land Cover
+Austropotamobius pallipes,4,u_LAC11,9.96659779168819e-06,Land Cover
+Austropotamobius pallipes,4,u_LAC12,6.368374883525737e-05,Land Cover
+Austropotamobius pallipes,4,u_LAC13,0.00021053527480527573,Land Cover
+Austropotamobius pallipes,4,u_LAC15,1.9608658923314308e-05,Land Cover
+Austropotamobius pallipes,4,u_LAC18,0.0010310872314826189,Land Cover
+Austropotamobius pallipes,4,u_LAC19,0.0003766603751262625,Land Cover
+Austropotamobius pallipes,4,u_LAC20,4.706084205769272e-05,Land Cover
+Austropotamobius pallipes,4,u_LAC21,0.0001559768287081207,Land Cover
+Austropotamobius pallipes,4,u_LAC22,6.973884046487056e-06,Land Cover
+Austropotamobius pallipes,4,u_LAC3,0.00015761158280072767,Land Cover
+Austropotamobius pallipes,4,u_LAC4,0.00013250622184482618,Land Cover
+Austropotamobius pallipes,4,u_LAC6,0.0004544228593361804,Land Cover
+Austropotamobius pallipes,4,u_LAC7,6.730400318900156e-05,Land Cover
+Austropotamobius pallipes,4,u_LAC8,1.649858443762517e-05,Land Cover
+Austropotamobius pallipes,4,u_LAC9,0.0004547407616746597,Land Cover
+Austropotamobius pallipes,4,u_SOL11,0.00013584224176723528,Soil
+Austropotamobius pallipes,4,u_SOL15,0.0006060651384663165,Soil
+Austropotamobius pallipes,4,u_SOL19,0.0008755974735101722,Soil
+Austropotamobius pallipes,4,u_SOL23,0.0002616229902085299,Soil
+Austropotamobius pallipes,4,u_SOL27,0.004581226093596261,Soil
+Austropotamobius pallipes,4,u_SOL3,0.006483983066267103,Soil
+Austropotamobius pallipes,4,u_SOL31,0.00013389101780542643,Soil
+Austropotamobius pallipes,4,u_SOL35,0.007695537155072047,Soil
+Austropotamobius pallipes,4,u_SOL39,0.004689893853759858,Soil
+Austropotamobius pallipes,4,u_SOL43,3.61284839679719e-05,Soil
+Austropotamobius pallipes,4,u_SOL47,0.00010545864909618249,Soil
+Austropotamobius pallipes,4,u_SOL55,0.00022532192310690987,Soil
+Austropotamobius pallipes,4,u_SOL59,0.0019232747008602967,Soil
+Austropotamobius pallipes,4,u_SOL7,0.00014980326194957363,Soil
+Austropotamobius pallipes,4,u_TOP103,0.0004027816417704984,Topography
+Austropotamobius pallipes,4,u_TOP110,0.00011864584940094478,Topography
+Austropotamobius pallipes,4,u_TOP112,0.00020032775434477814,Topography
+Austropotamobius pallipes,4,u_TOP113,0.0002338085414534216,Topography
+Austropotamobius pallipes,4,u_TOP114,0.0019182177316683763,Topography
+Austropotamobius pallipes,4,u_TOP126,0.00010692292286714923,Topography
+Austropotamobius pallipes,4,u_TOP135,0.00011272205651475964,Topography
+Austropotamobius pallipes,4,u_TOP139,0.00024475469183761635,Topography
+Austropotamobius pallipes,4,u_TOP143,0.000781268806913354,Topography
+Austropotamobius pallipes,4,u_TOP15,0.00045325895078178295,Topography
+Austropotamobius pallipes,4,u_TOP19,7.773094601844983e-05,Topography
+Austropotamobius pallipes,4,u_TOP23,6.268335542862861e-05,Topography
+Austropotamobius pallipes,4,u_TOP27,7.817079419568042e-05,Topography
+Austropotamobius pallipes,4,u_TOP35,8.595040320028912e-05,Topography
+Austropotamobius pallipes,4,u_TOP39,0.00012140751985903948,Topography
+Austropotamobius pallipes,4,u_TOP43,0.0005631944520056365,Topography
+Austropotamobius pallipes,4,u_TOP47,7.152803644231074e-05,Topography
+Austropotamobius pallipes,4,u_TOP51,0.00015503999919050816,Topography
+Austropotamobius pallipes,4,u_TOP55,0.003003772130496333,Topography
+Austropotamobius pallipes,4,u_TOP59,0.00028393490340101725,Topography
+Austropotamobius pallipes,4,u_TOP67,0.0008795421309453874,Topography
+Austropotamobius pallipes,4,u_TOP7,0.0003420941459401365,Topography
+Austropotamobius pallipes,4,u_TOP79,0.0005235228997055249,Topography
+Austropotamobius pallipes,4,u_TOP83,0.00023683846463672714,Topography
+Austropotamobius pallipes,5,l_CLI1,0.003820895198637519,Climate
+Austropotamobius pallipes,5,l_CLI10,0.00326054433270324,Climate
+Austropotamobius pallipes,5,l_CLI12,0.0001329583751523037,Climate
+Austropotamobius pallipes,5,l_CLI13,0.0550856063151656,Climate
+Austropotamobius pallipes,5,l_CLI16,0.0002667326649944246,Climate
+Austropotamobius pallipes,5,l_CLI17,0.06878505641631821,Climate
+Austropotamobius pallipes,5,l_CLI2,0.01186085736272576,Climate
+Austropotamobius pallipes,5,l_CLI22,0.018538078098329486,Climate
+Austropotamobius pallipes,5,l_CLI24,0.0003456887495621961,Climate
+Austropotamobius pallipes,5,l_CLI25,0.05283680049706108,Climate
+Austropotamobius pallipes,5,l_CLI28,0.00023722656216469996,Climate
+Austropotamobius pallipes,5,l_CLI30,0.00033014387937526073,Climate
+Austropotamobius pallipes,5,l_CLI32,0.00031207180710187603,Climate
+Austropotamobius pallipes,5,l_CLI33,0.002503428756008565,Climate
+Austropotamobius pallipes,5,l_CLI36,0.00012163337653957395,Climate
+Austropotamobius pallipes,5,l_CLI39,0.05477646898200451,Climate
+Austropotamobius pallipes,5,l_CLI42,0.004841444055794021,Climate
+Austropotamobius pallipes,5,l_CLI45,0.00078699565025392,Climate
+Austropotamobius pallipes,5,l_CLI5,0.08293932257634837,Climate
+Austropotamobius pallipes,5,l_CLI53,0.0014408187055438982,Climate
+Austropotamobius pallipes,5,l_CLI56,1.5574469091441713e-05,Climate
+Austropotamobius pallipes,5,l_CLI57,0.0005142721415504925,Climate
+Austropotamobius pallipes,5,l_CLI60,0.0002115823078862961,Climate
+Austropotamobius pallipes,5,l_CLI61,0.001344258610687102,Climate
+Austropotamobius pallipes,5,l_CLI65,0.001523401882764745,Climate
+Austropotamobius pallipes,5,l_CLI69,0.0016762458734149207,Climate
+Austropotamobius pallipes,5,l_CLI72,0.0001221916294805651,Climate
+Austropotamobius pallipes,5,l_CLI73,0.0002877123651575286,Climate
+Austropotamobius pallipes,5,l_CLI76,0.00012132824188049286,Climate
+Austropotamobius pallipes,5,l_CLI8,0.002686445928579704,Climate
+Austropotamobius pallipes,5,l_LAC1,2.2634015788633225e-05,Land Cover
+Austropotamobius pallipes,5,l_LAC10,0.00010871765793237524,Land Cover
+Austropotamobius pallipes,5,l_LAC11,4.6789900260044445e-05,Land Cover
+Austropotamobius pallipes,5,l_LAC12,0.0,Land Cover
+Austropotamobius pallipes,5,l_LAC13,0.0007584005101409434,Land Cover
+Austropotamobius pallipes,5,l_LAC15,6.486437240017761e-06,Land Cover
 Austropotamobius pallipes,5,l_LAC18,0.0,Land Cover
-Austropotamobius pallipes,5,l_LAC19,0.0008530841600761913,Land Cover
+Austropotamobius pallipes,5,l_LAC19,0.0006814880370446422,Land Cover
 Austropotamobius pallipes,5,l_LAC20,0.0,Land Cover
-Austropotamobius pallipes,5,l_LAC21,4.7116809299366625e-05,Land Cover
-Austropotamobius pallipes,5,l_LAC3,3.187300381632076e-06,Land Cover
-Austropotamobius pallipes,5,l_LAC4,2.939135149724295e-05,Land Cover
-Austropotamobius pallipes,5,l_LAC5,6.589192444730056e-06,Land Cover
-Austropotamobius pallipes,5,l_LAC6,0.00026815931433082506,Land Cover
-Austropotamobius pallipes,5,l_LAC7,8.446740532322154e-05,Land Cover
-Austropotamobius pallipes,5,l_LAC9,0.0002924416531096228,Land Cover
-Austropotamobius pallipes,5,l_SOL1,0.014267500256630155,Soil
-Austropotamobius pallipes,5,l_SOL10,0.00010630009359990243,Soil
-Austropotamobius pallipes,5,l_SOL11,0.00026793057590665954,Soil
-Austropotamobius pallipes,5,l_SOL12,7.620616170667983e-05,Soil
-Austropotamobius pallipes,5,l_SOL13,0.0017647720943830105,Soil
-Austropotamobius pallipes,5,l_SOL14,0.0010866816930064599,Soil
-Austropotamobius pallipes,5,l_SOL15,0.0006148428792198629,Soil
-Austropotamobius pallipes,5,l_SOL16,2.8116827409114344e-05,Soil
-Austropotamobius pallipes,5,l_SOL17,0.0016384063778779397,Soil
-Austropotamobius pallipes,5,l_SOL18,0.001599654656572515,Soil
-Austropotamobius pallipes,5,l_SOL19,0.0016692351756768275,Soil
-Austropotamobius pallipes,5,l_SOL2,0.022207083736405182,Soil
-Austropotamobius pallipes,5,l_SOL20,0.00019123730252895607,Soil
-Austropotamobius pallipes,5,l_SOL21,0.00021775337937565863,Soil
-Austropotamobius pallipes,5,l_SOL22,0.00023129615343345968,Soil
-Austropotamobius pallipes,5,l_SOL23,0.0009113760129141854,Soil
-Austropotamobius pallipes,5,l_SOL24,7.177026241624154e-05,Soil
-Austropotamobius pallipes,5,l_SOL25,0.027130164612619915,Soil
-Austropotamobius pallipes,5,l_SOL26,0.035279393997687716,Soil
-Austropotamobius pallipes,5,l_SOL27,0.04202298294761858,Soil
-Austropotamobius pallipes,5,l_SOL28,0.00018873202397947373,Soil
-Austropotamobius pallipes,5,l_SOL29,0.00031674939838606205,Soil
-Austropotamobius pallipes,5,l_SOL3,0.029968988775616597,Soil
-Austropotamobius pallipes,5,l_SOL30,0.00014537203178422085,Soil
-Austropotamobius pallipes,5,l_SOL31,0.0003666924931261913,Soil
-Austropotamobius pallipes,5,l_SOL32,6.664233239594468e-05,Soil
-Austropotamobius pallipes,5,l_SOL33,0.008046399392748595,Soil
-Austropotamobius pallipes,5,l_SOL34,0.011607891571208905,Soil
-Austropotamobius pallipes,5,l_SOL35,0.028064987275092178,Soil
-Austropotamobius pallipes,5,l_SOL36,0.00022645597491195772,Soil
-Austropotamobius pallipes,5,l_SOL37,0.010925452664885689,Soil
-Austropotamobius pallipes,5,l_SOL38,0.007642614294104466,Soil
-Austropotamobius pallipes,5,l_SOL39,0.011970569008495711,Soil
-Austropotamobius pallipes,5,l_SOL4,0.00025576438467324255,Soil
-Austropotamobius pallipes,5,l_SOL40,0.00013315979470959372,Soil
-Austropotamobius pallipes,5,l_SOL41,0.0002370250309547844,Soil
-Austropotamobius pallipes,5,l_SOL42,0.00012281403113440105,Soil
-Austropotamobius pallipes,5,l_SOL43,0.0003340097739443249,Soil
-Austropotamobius pallipes,5,l_SOL44,0.00017649547348829044,Soil
-Austropotamobius pallipes,5,l_SOL45,6.54986592577823e-05,Soil
-Austropotamobius pallipes,5,l_SOL46,4.749312121847339e-05,Soil
-Austropotamobius pallipes,5,l_SOL47,6.019663696806124e-05,Soil
-Austropotamobius pallipes,5,l_SOL48,3.184208269720868e-05,Soil
-Austropotamobius pallipes,5,l_SOL5,7.114267659388842e-05,Soil
-Austropotamobius pallipes,5,l_SOL53,0.00011541614780862807,Soil
-Austropotamobius pallipes,5,l_SOL54,4.08378355839725e-05,Soil
-Austropotamobius pallipes,5,l_SOL55,0.00013575532749766952,Soil
-Austropotamobius pallipes,5,l_SOL56,0.000114948751019718,Soil
-Austropotamobius pallipes,5,l_SOL57,0.0012711707232356962,Soil
-Austropotamobius pallipes,5,l_SOL58,0.0006931499612847397,Soil
-Austropotamobius pallipes,5,l_SOL59,0.0016926081123552494,Soil
-Austropotamobius pallipes,5,l_SOL6,6.886938377089544e-05,Soil
-Austropotamobius pallipes,5,l_SOL60,5.66093655116752e-05,Soil
-Austropotamobius pallipes,5,l_SOL7,8.227406996804745e-05,Soil
-Austropotamobius pallipes,5,l_SOL8,5.4147810216907375e-05,Soil
-Austropotamobius pallipes,5,l_SOL9,0.00015224542246583094,Soil
-Austropotamobius pallipes,5,l_TOP1,0.0003951102433648994,Topography
-Austropotamobius pallipes,5,l_TOP10,0.0020703781975310756,Topography
-Austropotamobius pallipes,5,l_TOP101,0.015516673329812922,Topography
-Austropotamobius pallipes,5,l_TOP102,0.04523499709460946,Topography
-Austropotamobius pallipes,5,l_TOP103,7.093635276131937e-05,Topography
-Austropotamobius pallipes,5,l_TOP104,0.0006751244671393932,Topography
-Austropotamobius pallipes,5,l_TOP105,0.0006065157216459344,Topography
-Austropotamobius pallipes,5,l_TOP106,4.604044849497849e-05,Topography
-Austropotamobius pallipes,5,l_TOP107,0.00014790506844073964,Topography
-Austropotamobius pallipes,5,l_TOP108,0.0005098274333279974,Topography
-Austropotamobius pallipes,5,l_TOP109,0.02174154718825904,Topography
-Austropotamobius pallipes,5,l_TOP111,0.00014144165975994098,Topography
-Austropotamobius pallipes,5,l_TOP112,0.0001225442618465961,Topography
-Austropotamobius pallipes,5,l_TOP116,0.03994977471342189,Topography
-Austropotamobius pallipes,5,l_TOP118,0.0006349999820387155,Topography
-Austropotamobius pallipes,5,l_TOP12,0.0012768374479316257,Topography
-Austropotamobius pallipes,5,l_TOP125,0.0001477876709216649,Topography
-Austropotamobius pallipes,5,l_TOP126,0.0001947964037217282,Topography
-Austropotamobius pallipes,5,l_TOP127,7.030167958252989e-05,Topography
-Austropotamobius pallipes,5,l_TOP128,0.0013071868759041072,Topography
-Austropotamobius pallipes,5,l_TOP13,9.571646436386419e-05,Topography
-Austropotamobius pallipes,5,l_TOP132,0.00037494864870298185,Topography
-Austropotamobius pallipes,5,l_TOP133,0.00016810807805905893,Topography
-Austropotamobius pallipes,5,l_TOP134,0.0005364514462165659,Topography
-Austropotamobius pallipes,5,l_TOP135,0.001423698469862014,Topography
-Austropotamobius pallipes,5,l_TOP136,0.0007102434669483897,Topography
-Austropotamobius pallipes,5,l_TOP137,0.0002133843341031792,Topography
-Austropotamobius pallipes,5,l_TOP138,0.0009470488305760902,Topography
-Austropotamobius pallipes,5,l_TOP139,0.0009360310387321603,Topography
-Austropotamobius pallipes,5,l_TOP14,0.0006188985374712526,Topography
-Austropotamobius pallipes,5,l_TOP140,0.0008286933876618492,Topography
-Austropotamobius pallipes,5,l_TOP141,0.0002854104911980935,Topography
-Austropotamobius pallipes,5,l_TOP142,0.0005336313387152537,Topography
-Austropotamobius pallipes,5,l_TOP143,0.0006080616282727882,Topography
-Austropotamobius pallipes,5,l_TOP144,0.0006729200080608819,Topography
-Austropotamobius pallipes,5,l_TOP15,0.001535009033446944,Topography
-Austropotamobius pallipes,5,l_TOP16,0.0004946190258045491,Topography
-Austropotamobius pallipes,5,l_TOP18,7.405004780087899e-05,Topography
-Austropotamobius pallipes,5,l_TOP19,0.00015931913273653918,Topography
-Austropotamobius pallipes,5,l_TOP2,0.00021860122247006273,Topography
-Austropotamobius pallipes,5,l_TOP20,0.0001290594069035087,Topography
-Austropotamobius pallipes,5,l_TOP22,0.0008013703987253204,Topography
-Austropotamobius pallipes,5,l_TOP23,0.0008530999295872029,Topography
-Austropotamobius pallipes,5,l_TOP26,6.435553014715383e-05,Topography
-Austropotamobius pallipes,5,l_TOP27,0.0001491446195814429,Topography
-Austropotamobius pallipes,5,l_TOP28,0.00011932372373411007,Topography
-Austropotamobius pallipes,5,l_TOP32,0.00010127994090354113,Topography
-Austropotamobius pallipes,5,l_TOP38,6.051945229175694e-05,Topography
-Austropotamobius pallipes,5,l_TOP39,0.00011907961991994643,Topography
-Austropotamobius pallipes,5,l_TOP4,0.0008158284762363311,Topography
-Austropotamobius pallipes,5,l_TOP40,0.00013375111578485812,Topography
+Austropotamobius pallipes,5,l_LAC21,0.00014389723812835743,Land Cover
+Austropotamobius pallipes,5,l_LAC3,0.0,Land Cover
+Austropotamobius pallipes,5,l_LAC4,9.912647601393141e-06,Land Cover
+Austropotamobius pallipes,5,l_LAC6,0.0001391918390532133,Land Cover
+Austropotamobius pallipes,5,l_LAC7,0.00016925432232613307,Land Cover
+Austropotamobius pallipes,5,l_LAC9,0.00020678304206833223,Land Cover
+Austropotamobius pallipes,5,l_SOL1,0.016527508366542234,Soil
+Austropotamobius pallipes,5,l_SOL10,0.0005710389687781908,Soil
+Austropotamobius pallipes,5,l_SOL11,0.0004728328720455765,Soil
+Austropotamobius pallipes,5,l_SOL12,8.265465839260814e-05,Soil
+Austropotamobius pallipes,5,l_SOL13,0.0007353226714485057,Soil
+Austropotamobius pallipes,5,l_SOL14,0.0012590875961744144,Soil
+Austropotamobius pallipes,5,l_SOL15,0.00036725365784999963,Soil
+Austropotamobius pallipes,5,l_SOL16,0.00011320910180185573,Soil
+Austropotamobius pallipes,5,l_SOL17,0.001514031914587438,Soil
+Austropotamobius pallipes,5,l_SOL18,0.001390235107609104,Soil
+Austropotamobius pallipes,5,l_SOL19,0.0014903877275877265,Soil
+Austropotamobius pallipes,5,l_SOL2,0.018871305831954087,Soil
+Austropotamobius pallipes,5,l_SOL20,7.018548245260572e-05,Soil
+Austropotamobius pallipes,5,l_SOL21,0.0004619122875000103,Soil
+Austropotamobius pallipes,5,l_SOL22,0.00034744928394870916,Soil
+Austropotamobius pallipes,5,l_SOL23,0.00033376865241302895,Soil
+Austropotamobius pallipes,5,l_SOL24,0.00019254795989625872,Soil
+Austropotamobius pallipes,5,l_SOL25,0.02542359149995342,Soil
+Austropotamobius pallipes,5,l_SOL26,0.033554831813703494,Soil
+Austropotamobius pallipes,5,l_SOL27,0.037208255870584094,Soil
+Austropotamobius pallipes,5,l_SOL28,0.00014474038954012336,Soil
+Austropotamobius pallipes,5,l_SOL29,0.0003038879749294173,Soil
+Austropotamobius pallipes,5,l_SOL3,0.024141216717565164,Soil
+Austropotamobius pallipes,5,l_SOL30,0.00034882263570903016,Soil
+Austropotamobius pallipes,5,l_SOL31,0.0002271859070470886,Soil
+Austropotamobius pallipes,5,l_SOL32,3.9797987877330854e-05,Soil
+Austropotamobius pallipes,5,l_SOL33,0.0047498200315073515,Soil
+Austropotamobius pallipes,5,l_SOL34,0.011338322586794078,Soil
+Austropotamobius pallipes,5,l_SOL35,0.01679470433887504,Soil
+Austropotamobius pallipes,5,l_SOL36,0.00029749134338661774,Soil
+Austropotamobius pallipes,5,l_SOL37,0.01675789325873862,Soil
+Austropotamobius pallipes,5,l_SOL38,0.008340075150941803,Soil
+Austropotamobius pallipes,5,l_SOL39,0.0068717766775028746,Soil
+Austropotamobius pallipes,5,l_SOL4,0.0001373015383202573,Soil
+Austropotamobius pallipes,5,l_SOL40,0.0003085674058066348,Soil
+Austropotamobius pallipes,5,l_SOL41,0.00020510484729250328,Soil
+Austropotamobius pallipes,5,l_SOL42,0.00027506299864084956,Soil
+Austropotamobius pallipes,5,l_SOL43,0.0001721256589499384,Soil
+Austropotamobius pallipes,5,l_SOL44,7.800683794816242e-05,Soil
+Austropotamobius pallipes,5,l_SOL45,8.386870818993823e-05,Soil
+Austropotamobius pallipes,5,l_SOL46,5.1386911879121406e-05,Soil
+Austropotamobius pallipes,5,l_SOL47,6.420406259736842e-05,Soil
+Austropotamobius pallipes,5,l_SOL48,3.450833085662499e-05,Soil
+Austropotamobius pallipes,5,l_SOL5,8.701784290431771e-05,Soil
+Austropotamobius pallipes,5,l_SOL53,0.0006862565322485291,Soil
+Austropotamobius pallipes,5,l_SOL54,7.580322761736051e-05,Soil
+Austropotamobius pallipes,5,l_SOL55,0.00045016593952521873,Soil
+Austropotamobius pallipes,5,l_SOL56,0.0011097521884313511,Soil
+Austropotamobius pallipes,5,l_SOL57,0.0010549943040879487,Soil
+Austropotamobius pallipes,5,l_SOL58,0.0013394750472382057,Soil
+Austropotamobius pallipes,5,l_SOL59,0.0024192399120940692,Soil
+Austropotamobius pallipes,5,l_SOL6,2.184575392866611e-05,Soil
+Austropotamobius pallipes,5,l_SOL60,0.00010800638141063293,Soil
+Austropotamobius pallipes,5,l_SOL7,0.00018100739837832743,Soil
+Austropotamobius pallipes,5,l_SOL8,0.00010165423115075035,Soil
+Austropotamobius pallipes,5,l_SOL9,0.0003269958307565895,Soil
+Austropotamobius pallipes,5,l_TOP1,0.00028293821691135546,Topography
+Austropotamobius pallipes,5,l_TOP10,0.0010114955326962648,Topography
+Austropotamobius pallipes,5,l_TOP101,0.010295111719059289,Topography
+Austropotamobius pallipes,5,l_TOP102,0.05399552361512009,Topography
+Austropotamobius pallipes,5,l_TOP103,0.00013446591424244608,Topography
+Austropotamobius pallipes,5,l_TOP104,0.000768767900681365,Topography
+Austropotamobius pallipes,5,l_TOP105,0.00045021379466283535,Topography
+Austropotamobius pallipes,5,l_TOP106,8.079580913280367e-05,Topography
+Austropotamobius pallipes,5,l_TOP107,0.00013415588328296872,Topography
+Austropotamobius pallipes,5,l_TOP108,0.0007062954741159219,Topography
+Austropotamobius pallipes,5,l_TOP109,0.01894325831857587,Topography
+Austropotamobius pallipes,5,l_TOP11,0.004706289659218374,Topography
+Austropotamobius pallipes,5,l_TOP111,0.0001918194530372606,Topography
+Austropotamobius pallipes,5,l_TOP112,0.0001093336492771706,Topography
+Austropotamobius pallipes,5,l_TOP116,0.031551487697539383,Topography
+Austropotamobius pallipes,5,l_TOP118,0.0007884046495981008,Topography
+Austropotamobius pallipes,5,l_TOP12,0.0029123064004844997,Topography
+Austropotamobius pallipes,5,l_TOP125,0.00034892575153533075,Topography
+Austropotamobius pallipes,5,l_TOP126,9.130874524331907e-05,Topography
+Austropotamobius pallipes,5,l_TOP127,7.020261753281364e-05,Topography
+Austropotamobius pallipes,5,l_TOP128,0.0008233450197036925,Topography
+Austropotamobius pallipes,5,l_TOP13,7.617574243656417e-05,Topography
+Austropotamobius pallipes,5,l_TOP132,0.0002701697772597117,Topography
+Austropotamobius pallipes,5,l_TOP133,0.00010688924321924639,Topography
+Austropotamobius pallipes,5,l_TOP134,0.0013628252636442718,Topography
+Austropotamobius pallipes,5,l_TOP135,0.001501919561560359,Topography
+Austropotamobius pallipes,5,l_TOP136,0.0009724679633734197,Topography
+Austropotamobius pallipes,5,l_TOP137,0.00028124132673553934,Topography
+Austropotamobius pallipes,5,l_TOP138,0.0005891712747724486,Topography
+Austropotamobius pallipes,5,l_TOP139,0.0004375355093632194,Topography
+Austropotamobius pallipes,5,l_TOP14,0.0001549174737854359,Topography
+Austropotamobius pallipes,5,l_TOP140,0.0005005201435882995,Topography
+Austropotamobius pallipes,5,l_TOP141,0.0008737228872327781,Topography
+Austropotamobius pallipes,5,l_TOP142,0.00013517978586729206,Topography
+Austropotamobius pallipes,5,l_TOP143,0.00036404539988175506,Topography
+Austropotamobius pallipes,5,l_TOP144,0.00036589312871749505,Topography
+Austropotamobius pallipes,5,l_TOP16,0.0002623269040245008,Topography
+Austropotamobius pallipes,5,l_TOP18,2.7939162872602816e-05,Topography
+Austropotamobius pallipes,5,l_TOP19,0.00015033341154222833,Topography
+Austropotamobius pallipes,5,l_TOP2,0.0002483135843685305,Topography
+Austropotamobius pallipes,5,l_TOP20,0.0001725155392615784,Topography
+Austropotamobius pallipes,5,l_TOP22,0.0004463778877701208,Topography
+Austropotamobius pallipes,5,l_TOP23,0.0002587492142782487,Topography
+Austropotamobius pallipes,5,l_TOP26,6.30407624230112e-05,Topography
+Austropotamobius pallipes,5,l_TOP27,1.9095709044743403e-05,Topography
+Austropotamobius pallipes,5,l_TOP28,7.253426153150287e-05,Topography
+Austropotamobius pallipes,5,l_TOP32,9.938820052812894e-05,Topography
+Austropotamobius pallipes,5,l_TOP38,6.334870142950277e-05,Topography
+Austropotamobius pallipes,5,l_TOP39,9.992107110375275e-05,Topography
+Austropotamobius pallipes,5,l_TOP4,0.0007417821469375261,Topography
+Austropotamobius pallipes,5,l_TOP40,0.00015439712911927215,Topography
 Austropotamobius pallipes,5,l_TOP41,0.0,Topography
-Austropotamobius pallipes,5,l_TOP42,0.0020249884105327386,Topography
-Austropotamobius pallipes,5,l_TOP43,0.0048399744328458194,Topography
-Austropotamobius pallipes,5,l_TOP44,0.00284689459065169,Topography
+Austropotamobius pallipes,5,l_TOP42,0.001103763234517217,Topography
+Austropotamobius pallipes,5,l_TOP43,0.002390526487727657,Topography
+Austropotamobius pallipes,5,l_TOP44,0.0007804769511737941,Topography
 Austropotamobius pallipes,5,l_TOP45,0.0,Topography
-Austropotamobius pallipes,5,l_TOP46,0.0009121200423900367,Topography
-Austropotamobius pallipes,5,l_TOP47,0.0009783455058299184,Topography
-Austropotamobius pallipes,5,l_TOP48,0.002279955792710578,Topography
-Austropotamobius pallipes,5,l_TOP49,0.0005822498961682391,Topography
-Austropotamobius pallipes,5,l_TOP50,0.0006963398602262246,Topography
-Austropotamobius pallipes,5,l_TOP51,0.0011785897101566699,Topography
-Austropotamobius pallipes,5,l_TOP52,0.0018172203203753142,Topography
-Austropotamobius pallipes,5,l_TOP56,0.0033062249248920752,Topography
-Austropotamobius pallipes,5,l_TOP59,0.004877787105481969,Topography
-Austropotamobius pallipes,5,l_TOP6,0.00022550297502661626,Topography
-Austropotamobius pallipes,5,l_TOP61,0.001612452030098447,Topography
-Austropotamobius pallipes,5,l_TOP62,0.0024420428717677736,Topography
-Austropotamobius pallipes,5,l_TOP63,0.0014713093823676114,Topography
-Austropotamobius pallipes,5,l_TOP64,0.00021476406510187985,Topography
-Austropotamobius pallipes,5,l_TOP65,8.80178687726191e-06,Topography
-Austropotamobius pallipes,5,l_TOP66,0.0013288804882504038,Topography
-Austropotamobius pallipes,5,l_TOP67,0.0022497082079569568,Topography
-Austropotamobius pallipes,5,l_TOP68,0.0006223305785857586,Topography
-Austropotamobius pallipes,5,l_TOP69,0.0011762874725831569,Topography
-Austropotamobius pallipes,5,l_TOP7,0.0022319665253626923,Topography
-Austropotamobius pallipes,5,l_TOP70,0.0019147008352853492,Topography
-Austropotamobius pallipes,5,l_TOP71,0.002552463342715854,Topography
-Austropotamobius pallipes,5,l_TOP72,0.0012026417875133392,Topography
-Austropotamobius pallipes,5,l_TOP73,0.0005037964802523051,Topography
-Austropotamobius pallipes,5,l_TOP74,0.001685349161369378,Topography
-Austropotamobius pallipes,5,l_TOP75,0.006094152387965444,Topography
-Austropotamobius pallipes,5,l_TOP76,0.00022740745511422755,Topography
-Austropotamobius pallipes,5,l_TOP83,0.0006445826124684552,Topography
-Austropotamobius pallipes,5,l_TOP85,0.00017396665986706565,Topography
-Austropotamobius pallipes,5,l_TOP86,0.0011809727428920532,Topography
-Austropotamobius pallipes,5,l_TOP87,0.0024048763017253637,Topography
-Austropotamobius pallipes,5,l_TOP88,0.00031750442732783965,Topography
-Austropotamobius pallipes,5,l_TOP89,0.00015633937978424832,Topography
-Austropotamobius pallipes,5,l_TOP9,9.87707111037951e-05,Topography
-Austropotamobius pallipes,5,l_TOP90,0.002412854977462557,Topography
-Austropotamobius pallipes,5,l_TOP91,0.0031063159648242527,Topography
-Austropotamobius pallipes,5,l_TOP92,0.0003602225497246627,Topography
-Austropotamobius pallipes,5,l_TOP93,0.0007834569329824018,Topography
-Austropotamobius pallipes,5,l_TOP97,0.0019023182416643492,Topography
-Austropotamobius pallipes,5,u_CLI11,0.0003818453691597193,Climate
-Austropotamobius pallipes,5,u_CLI15,0.02242196194900004,Climate
-Austropotamobius pallipes,5,u_CLI19,0.01399382782857155,Climate
-Austropotamobius pallipes,5,u_CLI23,0.0019838992663732324,Climate
-Austropotamobius pallipes,5,u_CLI27,0.026383574473745383,Climate
-Austropotamobius pallipes,5,u_CLI3,0.0010652496972542813,Climate
-Austropotamobius pallipes,5,u_CLI31,0.00011807255199344029,Climate
-Austropotamobius pallipes,5,u_CLI35,0.0018572599953073424,Climate
-Austropotamobius pallipes,5,u_CLI39,0.013022587878729147,Climate
-Austropotamobius pallipes,5,u_CLI43,0.0010834962681292946,Climate
-Austropotamobius pallipes,5,u_CLI47,0.000409234048063791,Climate
-Austropotamobius pallipes,5,u_CLI55,0.00014965555543384513,Climate
-Austropotamobius pallipes,5,u_CLI59,0.00014268278792448904,Climate
-Austropotamobius pallipes,5,u_CLI63,0.00028242979888301644,Climate
-Austropotamobius pallipes,5,u_CLI67,0.00017178703771230703,Climate
-Austropotamobius pallipes,5,u_CLI7,0.02520421836760165,Climate
-Austropotamobius pallipes,5,u_CLI71,0.00031306219674565164,Climate
-Austropotamobius pallipes,5,u_CLI75,0.00033171367161296877,Climate
-Austropotamobius pallipes,5,u_LAC1,1.4404446516252608e-05,Land Cover
-Austropotamobius pallipes,5,u_LAC10,9.744922456306031e-05,Land Cover
-Austropotamobius pallipes,5,u_LAC11,0.00017458706546943196,Land Cover
-Austropotamobius pallipes,5,u_LAC12,0.0,Land Cover
-Austropotamobius pallipes,5,u_LAC13,0.0001290707195626442,Land Cover
-Austropotamobius pallipes,5,u_LAC15,6.588993924186572e-06,Land Cover
-Austropotamobius pallipes,5,u_LAC18,0.00016806111571146773,Land Cover
-Austropotamobius pallipes,5,u_LAC19,0.0013500728799447517,Land Cover
-Austropotamobius pallipes,5,u_LAC2,0.00034832558204419607,Land Cover
-Austropotamobius pallipes,5,u_LAC20,8.31093803820499e-05,Land Cover
-Austropotamobius pallipes,5,u_LAC21,1.2333324039264036e-05,Land Cover
-Austropotamobius pallipes,5,u_LAC22,0.0,Land Cover
-Austropotamobius pallipes,5,u_LAC3,7.674305692735212e-05,Land Cover
-Austropotamobius pallipes,5,u_LAC4,0.0005809291662522407,Land Cover
-Austropotamobius pallipes,5,u_LAC6,0.00032624966749728273,Land Cover
-Austropotamobius pallipes,5,u_LAC7,6.111699155914613e-05,Land Cover
-Austropotamobius pallipes,5,u_LAC8,0.0,Land Cover
-Austropotamobius pallipes,5,u_LAC9,0.0008694703133046446,Land Cover
-Austropotamobius pallipes,5,u_SOL11,0.00015101739932098725,Soil
-Austropotamobius pallipes,5,u_SOL15,0.0004185893139129981,Soil
-Austropotamobius pallipes,5,u_SOL19,0.0007828007286827315,Soil
-Austropotamobius pallipes,5,u_SOL23,0.00028244551475523397,Soil
-Austropotamobius pallipes,5,u_SOL27,0.007147652615028381,Soil
-Austropotamobius pallipes,5,u_SOL3,0.0037513097698540724,Soil
-Austropotamobius pallipes,5,u_SOL31,9.877452341690539e-05,Soil
-Austropotamobius pallipes,5,u_SOL35,0.009393378802830534,Soil
-Austropotamobius pallipes,5,u_SOL39,0.003309359706459534,Soil
-Austropotamobius pallipes,5,u_SOL43,1.300278959087428e-05,Soil
-Austropotamobius pallipes,5,u_SOL47,4.822327061365964e-05,Soil
-Austropotamobius pallipes,5,u_SOL55,8.690814712485859e-05,Soil
-Austropotamobius pallipes,5,u_SOL59,0.0002918383332660125,Soil
-Austropotamobius pallipes,5,u_SOL7,4.4644628731171985e-05,Soil
-Austropotamobius pallipes,5,u_TOP103,0.00010656835165400468,Topography
-Austropotamobius pallipes,5,u_TOP110,8.437501447231045e-05,Topography
-Austropotamobius pallipes,5,u_TOP112,2.4357935901736586e-05,Topography
-Austropotamobius pallipes,5,u_TOP113,0.00042512778927436854,Topography
-Austropotamobius pallipes,5,u_TOP126,0.00023497013826031038,Topography
-Austropotamobius pallipes,5,u_TOP135,0.0002222019672438569,Topography
-Austropotamobius pallipes,5,u_TOP139,0.0003457559415058372,Topography
-Austropotamobius pallipes,5,u_TOP143,0.0007694710725874899,Topography
-Austropotamobius pallipes,5,u_TOP15,0.00016783504709626192,Topography
-Austropotamobius pallipes,5,u_TOP19,0.00024304854871206151,Topography
-Austropotamobius pallipes,5,u_TOP23,4.6617937398982335e-05,Topography
-Austropotamobius pallipes,5,u_TOP27,0.00014047288125665873,Topography
-Austropotamobius pallipes,5,u_TOP31,0.0008305493853152255,Topography
-Austropotamobius pallipes,5,u_TOP35,0.00019220549475407124,Topography
-Austropotamobius pallipes,5,u_TOP39,0.00014994850937949915,Topography
-Austropotamobius pallipes,5,u_TOP43,0.0003049636616397517,Topography
-Austropotamobius pallipes,5,u_TOP47,8.50835791993644e-05,Topography
-Austropotamobius pallipes,5,u_TOP51,0.00015680788463330006,Topography
-Austropotamobius pallipes,5,u_TOP55,0.007036686932557676,Topography
-Austropotamobius pallipes,5,u_TOP59,0.0002679822205022242,Topography
-Austropotamobius pallipes,5,u_TOP67,0.0004866741815426755,Topography
-Austropotamobius pallipes,5,u_TOP7,0.00029111110519481714,Topography
-Austropotamobius pallipes,5,u_TOP79,0.0008574988718713263,Topography
-Austropotamobius pallipes,5,u_TOP83,0.0004123062845708198,Topography
+Austropotamobius pallipes,5,l_TOP46,0.0015697920494753459,Topography
+Austropotamobius pallipes,5,l_TOP47,0.0011373097385349753,Topography
+Austropotamobius pallipes,5,l_TOP48,0.0009443693462074287,Topography
+Austropotamobius pallipes,5,l_TOP49,0.0009749595852101292,Topography
+Austropotamobius pallipes,5,l_TOP50,0.0019405218531689165,Topography
+Austropotamobius pallipes,5,l_TOP51,0.001365275005233266,Topography
+Austropotamobius pallipes,5,l_TOP52,0.0022512719257668868,Topography
+Austropotamobius pallipes,5,l_TOP56,0.003980146207166704,Topography
+Austropotamobius pallipes,5,l_TOP59,0.006448385769876009,Topography
+Austropotamobius pallipes,5,l_TOP6,0.00012310920792564124,Topography
+Austropotamobius pallipes,5,l_TOP61,0.0008732412397777908,Topography
+Austropotamobius pallipes,5,l_TOP62,0.0014104508860606749,Topography
+Austropotamobius pallipes,5,l_TOP63,0.002245282674032124,Topography
+Austropotamobius pallipes,5,l_TOP64,0.00030170919097926576,Topography
+Austropotamobius pallipes,5,l_TOP65,0.00025304036068443604,Topography
+Austropotamobius pallipes,5,l_TOP66,0.002034286983295417,Topography
+Austropotamobius pallipes,5,l_TOP67,0.0030600898979918035,Topography
+Austropotamobius pallipes,5,l_TOP68,0.0006408039073761016,Topography
+Austropotamobius pallipes,5,l_TOP69,0.00047110580441020087,Topography
+Austropotamobius pallipes,5,l_TOP7,0.0023142935141873423,Topography
+Austropotamobius pallipes,5,l_TOP70,0.0019579298600969075,Topography
+Austropotamobius pallipes,5,l_TOP71,0.0013685184743052186,Topography
+Austropotamobius pallipes,5,l_TOP72,0.0011027086859910864,Topography
+Austropotamobius pallipes,5,l_TOP73,0.0004124645492578713,Topography
+Austropotamobius pallipes,5,l_TOP74,0.003997607857940072,Topography
+Austropotamobius pallipes,5,l_TOP75,0.0068420552984959715,Topography
+Austropotamobius pallipes,5,l_TOP76,0.00026005515285556363,Topography
+Austropotamobius pallipes,5,l_TOP83,0.0005777758262983508,Topography
+Austropotamobius pallipes,5,l_TOP85,5.548821566428524e-05,Topography
+Austropotamobius pallipes,5,l_TOP86,0.0018186126393988044,Topography
+Austropotamobius pallipes,5,l_TOP87,0.003954535812159916,Topography
+Austropotamobius pallipes,5,l_TOP88,0.0010912136355174721,Topography
+Austropotamobius pallipes,5,l_TOP89,7.829788029759087e-05,Topography
+Austropotamobius pallipes,5,l_TOP9,2.7997645714141465e-05,Topography
+Austropotamobius pallipes,5,l_TOP90,0.0015153064890726378,Topography
+Austropotamobius pallipes,5,l_TOP91,0.006935605536402071,Topography
+Austropotamobius pallipes,5,l_TOP92,0.0006010582635133481,Topography
+Austropotamobius pallipes,5,l_TOP93,0.0013939043268828672,Topography
+Austropotamobius pallipes,5,l_TOP97,0.0021418770515405673,Topography
+Austropotamobius pallipes,5,u_CLI11,0.000334119406063751,Climate
+Austropotamobius pallipes,5,u_CLI15,0.023922939211747703,Climate
+Austropotamobius pallipes,5,u_CLI19,0.01656559366549486,Climate
+Austropotamobius pallipes,5,u_CLI23,0.0030834321645976776,Climate
+Austropotamobius pallipes,5,u_CLI27,0.033662021434004014,Climate
+Austropotamobius pallipes,5,u_CLI3,0.0014444032777908868,Climate
+Austropotamobius pallipes,5,u_CLI31,9.388325932079571e-05,Climate
+Austropotamobius pallipes,5,u_CLI35,0.0015992687785100113,Climate
+Austropotamobius pallipes,5,u_CLI39,0.01141433574917408,Climate
+Austropotamobius pallipes,5,u_CLI43,0.0009353314557946051,Climate
+Austropotamobius pallipes,5,u_CLI47,0.00035080559572884525,Climate
+Austropotamobius pallipes,5,u_CLI55,0.00033335121096555553,Climate
+Austropotamobius pallipes,5,u_CLI59,0.00023271172800930193,Climate
+Austropotamobius pallipes,5,u_CLI63,0.00044612274184354555,Climate
+Austropotamobius pallipes,5,u_CLI67,0.0004168859362322695,Climate
+Austropotamobius pallipes,5,u_CLI7,0.0187866068936954,Climate
+Austropotamobius pallipes,5,u_CLI71,0.0010422507724624779,Climate
+Austropotamobius pallipes,5,u_CLI75,0.00017772197682025003,Climate
+Austropotamobius pallipes,5,u_LAC1,7.540579665709586e-05,Land Cover
+Austropotamobius pallipes,5,u_LAC10,1.5467103125354257e-05,Land Cover
+Austropotamobius pallipes,5,u_LAC11,1.9195637204962347e-05,Land Cover
+Austropotamobius pallipes,5,u_LAC12,4.33983549224257e-05,Land Cover
+Austropotamobius pallipes,5,u_LAC13,0.00020903154257032253,Land Cover
+Austropotamobius pallipes,5,u_LAC15,3.1815813589513888e-06,Land Cover
+Austropotamobius pallipes,5,u_LAC18,8.043762462167154e-07,Land Cover
+Austropotamobius pallipes,5,u_LAC19,0.00036315726895339956,Land Cover
+Austropotamobius pallipes,5,u_LAC20,3.8373364340541915e-05,Land Cover
+Austropotamobius pallipes,5,u_LAC21,0.0004023387396972325,Land Cover
+Austropotamobius pallipes,5,u_LAC22,8.081346001714025e-06,Land Cover
+Austropotamobius pallipes,5,u_LAC3,0.00014892667382183228,Land Cover
+Austropotamobius pallipes,5,u_LAC4,0.00013147165786910793,Land Cover
+Austropotamobius pallipes,5,u_LAC6,0.0007782377137263642,Land Cover
+Austropotamobius pallipes,5,u_LAC7,0.00012334971053010795,Land Cover
+Austropotamobius pallipes,5,u_LAC8,3.8484465280868886e-05,Land Cover
+Austropotamobius pallipes,5,u_LAC9,0.0005178060121959858,Land Cover
+Austropotamobius pallipes,5,u_SOL11,0.00010879668234038758,Soil
+Austropotamobius pallipes,5,u_SOL15,0.0004250069769816846,Soil
+Austropotamobius pallipes,5,u_SOL19,0.0009177612838190009,Soil
+Austropotamobius pallipes,5,u_SOL23,0.0005373847892758674,Soil
+Austropotamobius pallipes,5,u_SOL27,0.006416571955164386,Soil
+Austropotamobius pallipes,5,u_SOL3,0.004851597654651591,Soil
+Austropotamobius pallipes,5,u_SOL31,0.00012250656281415388,Soil
+Austropotamobius pallipes,5,u_SOL35,0.011694225631415252,Soil
+Austropotamobius pallipes,5,u_SOL39,0.007226541883218072,Soil
+Austropotamobius pallipes,5,u_SOL43,1.2183629718582092e-05,Soil
+Austropotamobius pallipes,5,u_SOL47,7.451511693523661e-05,Soil
+Austropotamobius pallipes,5,u_SOL55,0.00010299862497194777,Soil
+Austropotamobius pallipes,5,u_SOL59,7.150009895319221e-05,Soil
+Austropotamobius pallipes,5,u_SOL7,3.975813188742384e-05,Soil
+Austropotamobius pallipes,5,u_TOP103,0.001043277736962363,Topography
+Austropotamobius pallipes,5,u_TOP110,8.775931218653653e-05,Topography
+Austropotamobius pallipes,5,u_TOP112,0.00025069064617938813,Topography
+Austropotamobius pallipes,5,u_TOP113,0.0003242060078982366,Topography
+Austropotamobius pallipes,5,u_TOP114,0.0018455764625974755,Topography
+Austropotamobius pallipes,5,u_TOP126,0.00021768612178427592,Topography
+Austropotamobius pallipes,5,u_TOP135,0.00019940898704870884,Topography
+Austropotamobius pallipes,5,u_TOP139,0.0003711464953065953,Topography
+Austropotamobius pallipes,5,u_TOP143,0.00048795958321685317,Topography
+Austropotamobius pallipes,5,u_TOP15,0.00045349005230123276,Topography
+Austropotamobius pallipes,5,u_TOP19,0.00011324722070926743,Topography
+Austropotamobius pallipes,5,u_TOP23,4.680606516928054e-05,Topography
+Austropotamobius pallipes,5,u_TOP27,7.412426442379462e-05,Topography
+Austropotamobius pallipes,5,u_TOP35,9.717377428315453e-05,Topography
+Austropotamobius pallipes,5,u_TOP39,7.051815352663112e-05,Topography
+Austropotamobius pallipes,5,u_TOP43,0.00024444656303153545,Topography
+Austropotamobius pallipes,5,u_TOP47,0.00012995153993463452,Topography
+Austropotamobius pallipes,5,u_TOP51,0.000851179134527457,Topography
+Austropotamobius pallipes,5,u_TOP55,0.012171251712452728,Topography
+Austropotamobius pallipes,5,u_TOP59,0.00034858658371414225,Topography
+Austropotamobius pallipes,5,u_TOP67,0.00029156026268723113,Topography
+Austropotamobius pallipes,5,u_TOP7,0.0005311008157760711,Topography
+Austropotamobius pallipes,5,u_TOP79,0.0003513990760349657,Topography
+Austropotamobius pallipes,5,u_TOP83,0.0002863591160809912,Topography

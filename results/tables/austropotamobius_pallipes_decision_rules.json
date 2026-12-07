@@ -2,44 +2,99 @@
   {
     "path": [
       [
-        "l_CLI13",
+        "l_CLI5",
         "<=",
-        457.8
+        6.95
       ],
       [
         "l_SOL18",
         "<=",
-        42.0
+        41.5
       ],
       [
-        "l_CLI33",
+        "u_TOP43",
         "<=",
-        18.8
+        18.4028
+      ],
+      [
+        "l_SOL27",
+        "<=",
+        1479.6786
+      ],
+      [
+        "u_TOP103",
+        "<=",
+        76.7475
       ]
     ],
-    "class": "non-native",
+    "class": "native",
     "n_samples": 1,
-    "native_count": 0,
-    "non_native_count": 1,
-    "native_pct": 0.0,
-    "non_native_pct": 100.0
+    "native_count": 1,
+    "non_native_count": 0,
+    "native_pct": 100.0,
+    "non_native_pct": 0.0
   },
   {
     "path": [
       [
-        "l_CLI13",
+        "l_CLI5",
         "<=",
-        457.8
+        6.95
       ],
       [
         "l_SOL18",
         "<=",
-        42.0
+        41.5
       ],
       [
-        "l_CLI33",
+        "u_TOP43",
+        "<=",
+        18.4028
+      ],
+      [
+        "l_SOL27",
+        "<=",
+        1479.6786
+      ],
+      [
+        "u_TOP103",
         ">",
-        18.8
+        76.7475
+      ]
+    ],
+    "class": "non-native",
+    "n_samples": 1,
+    "native_count": 0,
+    "non_native_count": 0,
+    "native_pct": 0.1,
+    "non_native_pct": 99.9
+  },
+  {
+    "path": [
+      [
+        "l_CLI5",
+        "<=",
+        6.95
+      ],
+      [
+        "l_SOL18",
+        "<=",
+        41.5
+      ],
+      [
+        "u_TOP43",
+        "<=",
+        18.4028
+      ],
+      [
+        "l_SOL27",
+        ">",
+        1479.6786
+      ],
+      [
+        "l_CLI53",
+        "<=",
+        34.9
       ]
     ],
     "class": "native",
@@ -52,14 +107,114 @@
   {
     "path": [
       [
-        "l_CLI13",
+        "l_CLI5",
         "<=",
-        457.8
+        6.95
+      ],
+      [
+        "l_SOL18",
+        "<=",
+        41.5
+      ],
+      [
+        "u_TOP43",
+        "<=",
+        18.4028
+      ],
+      [
+        "l_SOL27",
+        ">",
+        1479.6786
+      ],
+      [
+        "l_CLI53",
+        ">",
+        34.9
+      ]
+    ],
+    "class": "native",
+    "n_samples": 1,
+    "native_count": 1,
+    "non_native_count": 0,
+    "native_pct": 100.0,
+    "non_native_pct": 0.0
+  },
+  {
+    "path": [
+      [
+        "l_CLI5",
+        "<=",
+        6.95
+      ],
+      [
+        "l_SOL18",
+        "<=",
+        41.5
+      ],
+      [
+        "u_TOP43",
+        ">",
+        18.4028
+      ],
+      [
+        "u_LAC6",
+        "<=",
+        0.0134
+      ]
+    ],
+    "class": "native",
+    "n_samples": 1,
+    "native_count": 1,
+    "non_native_count": 0,
+    "native_pct": 100.0,
+    "non_native_pct": 0.0
+  },
+  {
+    "path": [
+      [
+        "l_CLI5",
+        "<=",
+        6.95
+      ],
+      [
+        "l_SOL18",
+        "<=",
+        41.5
+      ],
+      [
+        "u_TOP43",
+        ">",
+        18.4028
+      ],
+      [
+        "u_LAC6",
+        ">",
+        0.0134
+      ]
+    ],
+    "class": "native",
+    "n_samples": 1,
+    "native_count": 1,
+    "non_native_count": 0,
+    "native_pct": 100.0,
+    "non_native_pct": 0.0
+  },
+  {
+    "path": [
+      [
+        "l_CLI5",
+        "<=",
+        6.95
       ],
       [
         "l_SOL18",
         ">",
-        42.0
+        41.5
+      ],
+      [
+        "l_TOP72",
+        "<=",
+        451.0
       ]
     ],
     "class": "native",
@@ -72,29 +227,44 @@
   {
     "path": [
       [
-        "l_CLI13",
+        "l_CLI5",
+        "<=",
+        6.95
+      ],
+      [
+        "l_SOL18",
         ">",
-        457.8
+        41.5
+      ],
+      [
+        "l_TOP72",
+        ">",
+        451.0
+      ]
+    ],
+    "class": "native",
+    "n_samples": 1,
+    "native_count": 1,
+    "non_native_count": 0,
+    "native_pct": 100.0,
+    "non_native_pct": 0.0
+  },
+  {
+    "path": [
+      [
+        "l_CLI5",
+        ">",
+        6.95
       ],
       [
         "l_TOP109",
         "<=",
-        80.0
+        5700.5
       ],
       [
-        "l_CLI10",
+        "u_CLI63",
         "<=",
-        31.55
-      ],
-      [
-        "l_SOL23",
-        "<=",
-        23.1309
-      ],
-      [
-        "l_TOP47",
-        "<=",
-        11.2614
+        189.9512
       ]
     ],
     "class": "non-native",
@@ -107,29 +277,79 @@
   {
     "path": [
       [
-        "l_CLI13",
+        "l_CLI5",
         ">",
-        457.8
+        6.95
       ],
       [
         "l_TOP109",
         "<=",
-        80.0
+        5700.5
       ],
       [
-        "l_CLI10",
-        "<=",
-        31.55
-      ],
-      [
-        "l_SOL23",
-        "<=",
-        23.1309
-      ],
-      [
-        "l_TOP47",
+        "u_CLI63",
         ">",
-        11.2614
+        189.9512
+      ],
+      [
+        "l_TOP63",
+        "<=",
+        43.9584
+      ]
+    ],
+    "class": "native",
+    "n_samples": 1,
+    "native_count": 1,
+    "non_native_count": 0,
+    "native_pct": 100.0,
+    "non_native_pct": 0.0
+  },
+  {
+    "path": [
+      [
+        "l_CLI5",
+        ">",
+        6.95
+      ],
+      [
+        "l_TOP109",
+        "<=",
+        5700.5
+      ],
+      [
+        "u_CLI63",
+        ">",
+        189.9512
+      ],
+      [
+        "l_TOP63",
+        ">",
+        43.9584
+      ]
+    ],
+    "class": "native",
+    "n_samples": 1,
+    "native_count": 1,
+    "non_native_count": 0,
+    "native_pct": 100.0,
+    "non_native_pct": 0.0
+  },
+  {
+    "path": [
+      [
+        "l_CLI5",
+        ">",
+        6.95
+      ],
+      [
+        "l_TOP109",
+        ">",
+        5700.5
+      ],
+      [
+        "l_TOP19",
+        "<=",
+        78.4039
       ]
     ],
     "class": "non-native",
@@ -142,134 +362,19 @@
   {
     "path": [
       [
-        "l_CLI13",
+        "l_CLI5",
         ">",
-        457.8
-      ],
-      [
-        "l_TOP109",
-        "<=",
-        80.0
-      ],
-      [
-        "l_CLI10",
-        "<=",
-        31.55
-      ],
-      [
-        "l_SOL23",
-        ">",
-        23.1309
-      ]
-    ],
-    "class": "native",
-    "n_samples": 1,
-    "native_count": 1,
-    "non_native_count": 0,
-    "native_pct": 100.0,
-    "non_native_pct": 0.0
-  },
-  {
-    "path": [
-      [
-        "l_CLI13",
-        ">",
-        457.8
-      ],
-      [
-        "l_TOP109",
-        "<=",
-        80.0
-      ],
-      [
-        "l_CLI10",
-        ">",
-        31.55
-      ]
-    ],
-    "class": "native",
-    "n_samples": 1,
-    "native_count": 1,
-    "non_native_count": 0,
-    "native_pct": 100.0,
-    "non_native_pct": 0.0
-  },
-  {
-    "path": [
-      [
-        "l_CLI13",
-        ">",
-        457.8
+        6.95
       ],
       [
         "l_TOP109",
         ">",
-        80.0
+        5700.5
       ],
       [
-        "l_CLI69",
-        "<=",
-        518.0
-      ]
-    ],
-    "class": "native",
-    "n_samples": 1,
-    "native_count": 1,
-    "non_native_count": 0,
-    "native_pct": 100.0,
-    "non_native_pct": 0.0
-  },
-  {
-    "path": [
-      [
-        "l_CLI13",
+        "l_TOP19",
         ">",
-        457.8
-      ],
-      [
-        "l_TOP109",
-        ">",
-        80.0
-      ],
-      [
-        "l_CLI69",
-        ">",
-        518.0
-      ],
-      [
-        "l_TOP112",
-        "<=",
-        0.8582
-      ]
-    ],
-    "class": "non-native",
-    "n_samples": 1,
-    "native_count": 0,
-    "non_native_count": 1,
-    "native_pct": 0.0,
-    "non_native_pct": 100.0
-  },
-  {
-    "path": [
-      [
-        "l_CLI13",
-        ">",
-        457.8
-      ],
-      [
-        "l_TOP109",
-        ">",
-        80.0
-      ],
-      [
-        "l_CLI69",
-        ">",
-        518.0
-      ],
-      [
-        "l_TOP112",
-        ">",
-        0.8582
+        78.4039
       ]
     ],
     "class": "non-native",

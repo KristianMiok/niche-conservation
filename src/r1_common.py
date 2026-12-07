@@ -23,6 +23,7 @@ Positive class (1) = non-native, 0 = native.
 """
 from __future__ import annotations
 
+import os
 from pathlib import Path
 
 import numpy as np
@@ -41,7 +42,8 @@ from species_selector import apply_quality_filters, STATUS_NATIVE, STATUS_ALIEN,
 from data_preparation import handle_missing_values, remove_constant_variables, remove_highly_correlated
 from cross_species_comparison import classify_variable
 
-INPUT = "data/raw/combined_data_true_master.csv"
+# R2: the repaired master table v1 (src/r2_repair_master.py); override with GEOTRAITS_MASTER
+INPUT = os.environ.get("GEOTRAITS_MASTER", "data/raw/combined_data_true_master_repaired_v1.csv")
 CONFIG = "config/species_config.yaml"
 OUT = Path("results/revision")
 TABLES = OUT / "tables"

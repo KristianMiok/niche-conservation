@@ -1,331 +1,331 @@
 {
   "Pontastacus leptodactylus": {
     "species": "Pontastacus leptodactylus",
-    "n_native": 885,
-    "n_invasive": 820,
-    "n_features": 201,
+    "n_native": 863,
+    "n_invasive": 794,
+    "n_features": 200,
     "cv_scores": {
-      "accuracy_mean": 0.8363636363636363,
-      "accuracy_std": 0.01713975272281812,
-      "f1_mean": 0.8244168981191109,
-      "f1_std": 0.01783284394606046,
-      "roc_auc_mean": 0.9016742455560148,
-      "roc_auc_std": 0.010346145817139895
+      "accuracy_mean": 0.969828558948786,
+      "accuracy_std": 0.013489099939597847,
+      "f1_mean": 0.9676610800137265,
+      "f1_std": 0.01458187514950142,
+      "roc_auc_mean": 0.9957237488690625,
+      "roc_auc_std": 0.003088403687223416
     },
     "gini_by_type": {
-      "Climate": 41.08518234203721,
-      "Land Cover": 1.4371067714031036,
-      "Soil": 24.7979648951682,
-      "Topography": 32.6797459913915
+      "Climate": 54.83913033973228,
+      "Land Cover": 0.6946676192206356,
+      "Soil": 25.788164292154015,
+      "Topography": 18.678037748893072
     },
     "shap_by_type": {
-      "Climate": 48.69346625257153,
-      "Land Cover": 0.9717318447398022,
-      "Soil": 23.703086431433526,
-      "Topography": 26.63171547125514
+      "Climate": 57.72585454586735,
+      "Land Cover": 0.5984128924115361,
+      "Soil": 24.456689304738312,
+      "Topography": 17.21904325698279
     },
     "top_gini": [
       {
-        "variable": "l_CLI19",
-        "gini_importance": 0.048529676348030994
-      },
-      {
-        "variable": "l_CLI38",
-        "gini_importance": 0.04662747866107527
+        "variable": "l_CLI18",
+        "gini_importance": 0.07779143300599203
       },
       {
         "variable": "l_CLI14",
-        "gini_importance": 0.041389801240721905
+        "gini_importance": 0.07574594301925068
       },
       {
-        "variable": "l_TOP109",
-        "gini_importance": 0.03151369554230767
-      },
-      {
-        "variable": "l_CLI5",
-        "gini_importance": 0.028726581763134917
+        "variable": "l_CLI38",
+        "gini_importance": 0.06703232258379559
       },
       {
         "variable": "l_CLI26",
-        "gini_importance": 0.028574053310991755
+        "gini_importance": 0.059309992123721844
+      },
+      {
+        "variable": "l_TOP109",
+        "gini_importance": 0.048007327508164784
       },
       {
         "variable": "l_CLI53",
-        "gini_importance": 0.027775499908061104
+        "gini_importance": 0.037861369920160794
+      },
+      {
+        "variable": "l_SOL31",
+        "gini_importance": 0.0368812550173892
+      },
+      {
+        "variable": "l_SOL29",
+        "gini_importance": 0.03341853624175081
+      },
+      {
+        "variable": "l_CLI5",
+        "gini_importance": 0.03170747583445817
       },
       {
         "variable": "l_CLI57",
-        "gini_importance": 0.027577816019664053
-      },
-      {
-        "variable": "l_CLI1",
-        "gini_importance": 0.025382232840954838
-      },
-      {
-        "variable": "l_TOP102",
-        "gini_importance": 0.025344789083797493
+        "gini_importance": 0.0316306127363035
       }
     ],
     "top_shap": [
       {
         "variable": "l_CLI14",
-        "mean_abs_shap": 0.03020863842720132
+        "mean_abs_shap": 0.05419777816931231
       },
       {
-        "variable": "l_CLI19",
-        "mean_abs_shap": 0.02941322264485372
-      },
-      {
-        "variable": "l_CLI38",
-        "mean_abs_shap": 0.029142643849879735
-      },
-      {
-        "variable": "l_TOP109",
-        "mean_abs_shap": 0.024329654187033922
-      },
-      {
-        "variable": "l_CLI57",
-        "mean_abs_shap": 0.02064187048561152
-      },
-      {
-        "variable": "l_CLI53",
-        "mean_abs_shap": 0.02021534433935144
+        "variable": "l_CLI18",
+        "mean_abs_shap": 0.044280388704995934
       },
       {
         "variable": "l_CLI26",
-        "mean_abs_shap": 0.019967556027556732
+        "mean_abs_shap": 0.04312592392365948
       },
       {
-        "variable": "l_CLI5",
-        "mean_abs_shap": 0.019274289121911224
+        "variable": "l_CLI38",
+        "mean_abs_shap": 0.03864256039225793
       },
       {
-        "variable": "l_TOP102",
-        "mean_abs_shap": 0.016947225165042063
+        "variable": "l_TOP109",
+        "mean_abs_shap": 0.03563619836733366
       },
       {
-        "variable": "l_CLI1",
-        "mean_abs_shap": 0.01651313194840923
+        "variable": "l_CLI53",
+        "mean_abs_shap": 0.023032988956194628
+      },
+      {
+        "variable": "l_SOL31",
+        "mean_abs_shap": 0.0207227745636401
+      },
+      {
+        "variable": "l_CLI57",
+        "mean_abs_shap": 0.01973963923402393
+      },
+      {
+        "variable": "l_CLI30",
+        "mean_abs_shap": 0.019584716700664254
+      },
+      {
+        "variable": "l_SOL29",
+        "mean_abs_shap": 0.017821951865156584
       }
     ]
   },
   "Austropotamobius fulcisianus": {
     "species": "Austropotamobius fulcisianus",
-    "n_native": 227,
+    "n_native": 226,
     "n_invasive": 629,
     "n_features": 186,
     "cv_scores": {
-      "accuracy_mean": 0.9883040935672515,
-      "accuracy_std": 0.010461136736841134,
-      "f1_mean": 0.9920443691525943,
-      "f1_std": 0.007112883390572884,
-      "roc_auc_mean": 0.9991367839889577,
-      "roc_auc_std": 0.0008617176770356194
+      "accuracy_mean": 0.9894736842105264,
+      "accuracy_std": 0.004376207469911036,
+      "f1_mean": 0.9928413330803769,
+      "f1_std": 0.0029780584040673347,
+      "roc_auc_mean": 0.999033908442604,
+      "roc_auc_std": 0.0006986148193588136
     },
     "gini_by_type": {
-      "Climate": 54.99974485887235,
-      "Land Cover": 0.45918078147380453,
-      "Soil": 26.0017613018987,
-      "Topography": 18.539313057755162
+      "Climate": 53.942437974609156,
+      "Land Cover": 0.4137400267890274,
+      "Soil": 27.670688305258988,
+      "Topography": 17.97313369334284
     },
     "shap_by_type": {
-      "Climate": 57.49960919625745,
-      "Land Cover": 0.4328407530120317,
-      "Soil": 23.54930528984662,
-      "Topography": 18.518244760883892
+      "Climate": 57.29249076953613,
+      "Land Cover": 0.37739078009451477,
+      "Soil": 24.590195972082412,
+      "Topography": 17.73992247828694
     },
     "top_gini": [
       {
         "variable": "l_CLI10",
-        "gini_importance": 0.13587303280099775
-      },
-      {
-        "variable": "l_CLI69",
-        "gini_importance": 0.074896489977275
+        "gini_importance": 0.13344282947978392
       },
       {
         "variable": "l_CLI13",
-        "gini_importance": 0.06350435168021623
+        "gini_importance": 0.06731296329670955
       },
       {
         "variable": "l_CLI65",
-        "gini_importance": 0.059267043968554325
+        "gini_importance": 0.06071581981758804
       },
       {
-        "variable": "l_TOP102",
-        "gini_importance": 0.04786300204690411
+        "variable": "l_CLI69",
+        "gini_importance": 0.059794097900772655
       },
       {
         "variable": "l_CLI53",
-        "gini_importance": 0.04519037661081559
+        "gini_importance": 0.05779425444539338
       },
       {
         "variable": "l_CLI61",
-        "gini_importance": 0.042363642226227974
+        "gini_importance": 0.043249385691754474
+      },
+      {
+        "variable": "l_TOP102",
+        "gini_importance": 0.04052681835800353
       },
       {
         "variable": "l_TOP30",
-        "gini_importance": 0.035320623933954805
+        "gini_importance": 0.037295015010849523
       },
       {
-        "variable": "l_SOL27",
-        "gini_importance": 0.03055435595245341
+        "variable": "l_SOL25",
+        "gini_importance": 0.03153676618215746
       },
       {
         "variable": "l_SOL26",
-        "gini_importance": 0.02674627199354792
+        "gini_importance": 0.027997826753656353
       }
     ],
     "top_shap": [
       {
         "variable": "l_CLI10",
-        "mean_abs_shap": 0.09308065877180324
-      },
-      {
-        "variable": "l_CLI69",
-        "mean_abs_shap": 0.044917914749418426
+        "mean_abs_shap": 0.09273484262510219
       },
       {
         "variable": "l_CLI13",
-        "mean_abs_shap": 0.041101225393494756
+        "mean_abs_shap": 0.04072811347347379
+      },
+      {
+        "variable": "l_CLI69",
+        "mean_abs_shap": 0.03882004819834216
       },
       {
         "variable": "l_CLI65",
-        "mean_abs_shap": 0.033348371449384524
-      },
-      {
-        "variable": "l_TOP102",
-        "mean_abs_shap": 0.028307959165772972
+        "mean_abs_shap": 0.03659045254432254
       },
       {
         "variable": "l_CLI53",
-        "mean_abs_shap": 0.02714604984491797
+        "mean_abs_shap": 0.03298270207335848
+      },
+      {
+        "variable": "l_TOP102",
+        "mean_abs_shap": 0.021236927024814674
       },
       {
         "variable": "l_CLI61",
-        "mean_abs_shap": 0.021364128397526737
+        "mean_abs_shap": 0.021223716275386693
       },
       {
         "variable": "l_TOP30",
-        "mean_abs_shap": 0.019010177548432608
+        "mean_abs_shap": 0.018931737932749642
       },
       {
-        "variable": "l_SOL27",
-        "mean_abs_shap": 0.013418753277048478
+        "variable": "l_SOL25",
+        "mean_abs_shap": 0.013992736976429934
       },
       {
         "variable": "l_SOL26",
-        "mean_abs_shap": 0.012887971139720913
+        "mean_abs_shap": 0.013398779717009549
       }
     ]
   },
   "Austropotamobius pallipes": {
     "species": "Austropotamobius pallipes",
     "n_native": 2790,
-    "n_invasive": 231,
-    "n_features": 271,
+    "n_invasive": 227,
+    "n_features": 269,
     "cv_scores": {
-      "accuracy_mean": 0.9966892890372723,
-      "accuracy_std": 0.002094656548162572,
-      "f1_mean": 0.9778168068490649,
-      "f1_std": 0.014453163263710139,
-      "roc_auc_mean": 0.9998678709146913,
-      "roc_auc_std": 0.00013864220903669786
+      "accuracy_mean": 0.9960237444125948,
+      "accuracy_std": 0.0016868026707047717,
+      "f1_mean": 0.9732334581772785,
+      "f1_std": 0.011341878305380955,
+      "roc_auc_mean": 0.9997178501549703,
+      "roc_auc_std": 0.0002587434852910903
     },
     "gini_by_type": {
-      "Climate": 51.734867820858085,
-      "Land Cover": 0.5725615205106597,
-      "Soil": 27.85265119518176,
-      "Topography": 19.839919463449487
+      "Climate": 51.27023384990085,
+      "Land Cover": 0.3737689948665994,
+      "Soil": 28.908379355910814,
+      "Topography": 19.447617799321744
     },
     "shap_by_type": {
-      "Climate": 52.8094581293708,
-      "Land Cover": 1.1376101088268054,
-      "Soil": 23.80865912266947,
-      "Topography": 22.244272639132923
+      "Climate": 51.58212713840903,
+      "Land Cover": 1.0158441208879776,
+      "Soil": 23.520492384142347,
+      "Topography": 23.88153635656064
     },
     "top_gini": [
       {
-        "variable": "l_CLI5",
-        "gini_importance": 0.08466619454467973
-      },
-      {
-        "variable": "l_CLI13",
-        "gini_importance": 0.07502036544682537
-      },
-      {
         "variable": "l_CLI25",
-        "gini_importance": 0.06492759979683496
+        "gini_importance": 0.0907123060370724
+      },
+      {
+        "variable": "l_CLI5",
+        "gini_importance": 0.07792925299276897
       },
       {
         "variable": "l_CLI39",
-        "gini_importance": 0.06332411930822603
+        "gini_importance": 0.06603945601641253
       },
       {
         "variable": "l_CLI17",
-        "gini_importance": 0.06225077292312903
+        "gini_importance": 0.05956090537079173
+      },
+      {
+        "variable": "l_CLI13",
+        "gini_importance": 0.058872254099265414
       },
       {
         "variable": "l_TOP102",
-        "gini_importance": 0.04360107633604296
+        "gini_importance": 0.03976606220141138
       },
       {
-        "variable": "l_SOL26",
-        "gini_importance": 0.03693709486035198
+        "variable": "l_SOL25",
+        "gini_importance": 0.03361320099644674
+      },
+      {
+        "variable": "l_SOL3",
+        "gini_importance": 0.031614179938931744
       },
       {
         "variable": "l_SOL27",
-        "gini_importance": 0.03372142054883625
+        "gini_importance": 0.028138189412720803
       },
       {
-        "variable": "l_TOP116",
-        "gini_importance": 0.03144606585929563
-      },
-      {
-        "variable": "u_CLI15",
-        "gini_importance": 0.025831130878835307
+        "variable": "l_SOL26",
+        "gini_importance": 0.02810210464286177
       }
     ],
     "top_shap": [
       {
-        "variable": "l_CLI13",
-        "mean_abs_shap": 0.04385012454633002
+        "variable": "l_CLI25",
+        "mean_abs_shap": 0.0452202052878021
       },
       {
         "variable": "l_CLI5",
-        "mean_abs_shap": 0.041059952321061466
-      },
-      {
-        "variable": "l_CLI25",
-        "mean_abs_shap": 0.03819766051637626
+        "mean_abs_shap": 0.039099037974615614
       },
       {
         "variable": "l_CLI17",
-        "mean_abs_shap": 0.03455334543531235
+        "mean_abs_shap": 0.03168763460520737
       },
       {
         "variable": "l_CLI39",
-        "mean_abs_shap": 0.03200033955493158
+        "mean_abs_shap": 0.031332568260171986
+      },
+      {
+        "variable": "l_CLI13",
+        "mean_abs_shap": 0.03120734093707684
       },
       {
         "variable": "l_TOP102",
-        "mean_abs_shap": 0.02661197555942587
-      },
-      {
-        "variable": "l_SOL27",
-        "mean_abs_shap": 0.015332221719861655
+        "mean_abs_shap": 0.029231544494645417
       },
       {
         "variable": "l_TOP116",
-        "mean_abs_shap": 0.014889167163484165
+        "mean_abs_shap": 0.01454734990138906
       },
       {
-        "variable": "l_SOL26",
-        "mean_abs_shap": 0.01415437673033311
+        "variable": "l_SOL27",
+        "mean_abs_shap": 0.014027947732867084
       },
       {
-        "variable": "u_CLI15",
-        "mean_abs_shap": 0.011433878658398384
+        "variable": "l_SOL25",
+        "mean_abs_shap": 0.013044665720876746
+      },
+      {
+        "variable": "l_SOL3",
+        "mean_abs_shap": 0.012423459245108166
       }
     ]
   }

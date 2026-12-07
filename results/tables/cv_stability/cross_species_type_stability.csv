@@ -1,13 +1,13 @@
 species,type,mean_importance,sd_importance
-Pontastacus leptodactylus,Climate,40.812203180674146,0.4158933136504333
-Pontastacus leptodactylus,Topography,32.72610635473495,0.14297134122246036
-Pontastacus leptodactylus,Soil,25.005742179395718,0.25980929414161896
-Pontastacus leptodactylus,Land Cover,1.4559482851951933,0.07299829336947047
-Austropotamobius fulcisianus,Climate,53.97911957811991,1.5180865011223317
-Austropotamobius fulcisianus,Topography,18.53819394953497,1.7241842942459105
-Austropotamobius fulcisianus,Soil,26.967095100934145,2.290561845095361
-Austropotamobius fulcisianus,Land Cover,0.5155913714109829,0.07471700212027224
-Austropotamobius pallipes,Climate,47.66048767250872,2.4141436174977167
-Austropotamobius pallipes,Topography,21.72012093013954,2.1987919250786385
-Austropotamobius pallipes,Soil,30.00654611749376,2.6930304312611697
-Austropotamobius pallipes,Land Cover,0.6128452798579754,0.05118054010414385
+Pontastacus leptodactylus,Climate,54.58961085884905,0.7585985027239622
+Pontastacus leptodactylus,Topography,18.803242257550572,0.5820341479086636
+Pontastacus leptodactylus,Soil,25.974845925893863,0.5482271806375907
+Pontastacus leptodactylus,Land Cover,0.6323009577065214,0.040328821338978
+Austropotamobius fulcisianus,Climate,53.950837662722215,2.4285146165784286
+Austropotamobius fulcisianus,Topography,18.219934222389785,2.2245498007735125
+Austropotamobius fulcisianus,Soil,27.352666701766715,1.518189509013259
+Austropotamobius fulcisianus,Land Cover,0.476561413121287,0.037297518734786435
+Austropotamobius pallipes,Climate,48.51606738169978,0.37634298835247354
+Austropotamobius pallipes,Topography,21.579765132241867,1.2896383999188317
+Austropotamobius pallipes,Soil,29.464779041053546,1.2364648026880103
+Austropotamobius pallipes,Land Cover,0.43938844500480534,0.0921005699713011
